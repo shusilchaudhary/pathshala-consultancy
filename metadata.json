@@ -1,0 +1,10 @@
+{
+  "name": "Pathshala Education Consultancy",
+  "description": "Pathshala Education Consultancy (Pathsala Educational & Foundation) in Kathmandu, Nepal — study abroad guidance, test preparation, scholarships, and visa assistance.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
