@@ -18,7 +18,7 @@ export const metadata: Metadata = {
   description: 'Study in Luxembourg from Nepal 2026: tuition €400–800/year, living €1,000–1,800/mo. Luxembourg City, Esch. Work 15–40 hrs/week. 12-mo post-study. Free consultation.',
   keywords: 'study in luxembourg, study in luxembourg from nepal, study in luxembourg for nepali students, study in luxembourg for international students, cost of studying in luxembourg for international students, study and work in luxembourg, study in luxembourg scholarship, study in luxembourg without ielts, luxembourg student visa process for nepali students, total cost to study in luxembourg from nepal 2026, living cost in luxembourg for students from nepal, post study work visa in luxembourg for nepali students, cheapest universities in luxembourg for international students, study masters in luxembourg for nepali students',
   alternates: {
-    canonical: 'https://www.pathsala.edu.np/study-abroad/eur/luxembourg/',
+    canonical: 'https://www.pathshalaeducation.edu.np/study-abroad/eur/luxembourg/',
   },
   robots: {
     index: true,
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     type: 'article',
-    url: 'https://www.pathsala.edu.np/study-abroad/eur/luxembourg/',
+    url: 'https://www.pathshalaeducation.edu.np/study-abroad/eur/luxembourg/',
     title: 'Study in Luxembourg from Nepal 2026 | Cost, Visa & Work',
     description: 'Complete 2026 guide: study in Luxembourg, tuition, living costs, visa, post-study work. Luxembourg City, Esch-sur-Alzette. Free consultation for Nepali students.',
     siteName: 'Pathsala Education Consultancy',
@@ -185,8 +185,8 @@ export default function LuxembourgStudyPage() {
         description: luxembourgData.description,
         datePublished: '2026-02-17',
         dateModified: '2026-02-17',
-        author: { '@type': 'Organization', name: luxembourgData.author.name, url: 'https://www.pathsala.edu.np', description: luxembourgData.author.role },
-        publisher: { '@type': 'Organization', name: 'Pathsala Education Consultancy', logo: { '@type': 'ImageObject', url: 'https://www.pathsala.edu.np/assets/pathsala_01.jpeg' } },
+        author: { '@type': 'Organization', name: luxembourgData.author.name, url: 'https://www.pathshalaeducation.edu.np', description: luxembourgData.author.role },
+        publisher: { '@type': 'Organization', name: 'Pathsala Education Consultancy', logo: { '@type': 'ImageObject', url: 'https://www.pathshalaeducation.edu.np/assets/pathsala_01.jpeg' } },
       },
       {
         '@type': 'FAQPage',
@@ -210,16 +210,16 @@ export default function LuxembourgStudyPage() {
       {
         '@type': 'BreadcrumbList',
         itemListElement: [
-          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.pathsala.edu.np/' },
-          { '@type': 'ListItem', position: 2, name: 'Study Abroad', item: 'https://www.pathsala.edu.np/study-abroad/' },
-          { '@type': 'ListItem', position: 3, name: 'Europe', item: 'https://www.pathsala.edu.np/study-abroad/eur/' },
-          { '@type': 'ListItem', position: 4, name: 'Luxembourg', item: 'https://www.pathsala.edu.np/study-abroad/eur/luxembourg/' },
+          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.pathshalaeducation.edu.np/' },
+          { '@type': 'ListItem', position: 2, name: 'Study Abroad', item: 'https://www.pathshalaeducation.edu.np/study-abroad/' },
+          { '@type': 'ListItem', position: 3, name: 'Europe', item: 'https://www.pathshalaeducation.edu.np/study-abroad/eur/' },
+          { '@type': 'ListItem', position: 4, name: 'Luxembourg', item: 'https://www.pathshalaeducation.edu.np/study-abroad/eur/luxembourg/' },
         ],
       },
       {
         '@type': 'Organization',
         name: 'Pathsala Education Consultancy',
-        url: 'https://www.pathsala.edu.np',
+        url: 'https://www.pathshalaeducation.edu.np',
         description: 'QEAC certified study abroad consultancy for Nepali students since 2014. Expert guidance for study in Luxembourg from Nepal.',
         areaServed: { '@type': 'Country', name: 'Nepal' },
       },

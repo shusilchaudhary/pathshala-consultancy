@@ -17,12 +17,12 @@ export const metadata: Metadata = {
   description: 'Pathshala Education Consultancy (Pathsala Educational & Foundation) offers study abroad counselling, student visa assistance, IELTS/PTE prep, and scholarship guidance in Kathmandu.',
   keywords: 'pathshala education, pathshala consultancy, pathshala foundation, study abroad services nepal, student visa service kathmandu, IELTS coaching',
   alternates: {
-    canonical: 'https://www.pathsala.edu.np/services/',
+    canonical: 'https://www.pathshalaeducation.edu.np/services/',
   },
   openGraph: {
     title: 'Study Abroad Services | Pathshala Education Consultancy Nepal',
     description: 'Counselling, student visa assistance, IELTS/PTE test prep, and scholarship guidance by Pathshala Education.',
-    url: 'https://www.pathsala.edu.np/services/',
+    url: 'https://www.pathshalaeducation.edu.np/services/',
   },
 };
 
@@ -32,8 +32,8 @@ const servicesSchema = {
     {
       '@type': 'BreadcrumbList',
       itemListElement: [
-        { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.pathsala.edu.np/' },
-        { '@type': 'ListItem', position: 2, name: 'Services', item: 'https://www.pathsala.edu.np/services/' },
+        { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.pathshalaeducation.edu.np/' },
+        { '@type': 'ListItem', position: 2, name: 'Services', item: 'https://www.pathshalaeducation.edu.np/services/' },
       ],
     },
     {

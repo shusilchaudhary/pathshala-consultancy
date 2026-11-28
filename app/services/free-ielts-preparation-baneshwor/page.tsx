@@ -11,12 +11,12 @@ export const metadata: Metadata = {
   description: 'Free IELTS preparation classes in Baneshwor, Kathmandu. IELTS preparation without tuition fee. Best IELTS institute in Nepal. 4-week program, mock tests, speaking practice. Enroll now.',
   keywords: 'IELTS preparation classes in Nepal, free IELTS classes in Kathmandu, best IELTS institute in Nepal, IELTS preparation near Baneshwor, IELTS course fee in Nepal, IELTS classes near me Kathmandu',
   alternates: {
-    canonical: 'https://www.pathsala.edu.np/services/free-ielts-preparation-baneshwor/',
+    canonical: 'https://www.pathshalaeducation.edu.np/services/free-ielts-preparation-baneshwor/',
   },
   robots: { index: true, follow: true, 'max-snippet': -1, 'max-image-preview': 'large' },
   openGraph: {
     type: 'article',
-    url: 'https://www.pathsala.edu.np/services/free-ielts-preparation-baneshwor/',
+    url: 'https://www.pathshalaeducation.edu.np/services/free-ielts-preparation-baneshwor/',
     title: 'Free IELTS Classes in Baneshwor Kathmandu | No Tuition Fee - Pathsala',
     description: 'IELTS preparation without tuition fee. 4-week program near Baneshwor. Best IELTS institute in Nepal.',
     siteName: 'Pathsala Education Consultancy',
@@ -118,7 +118,7 @@ export default function FreeIELTSPreparationBaneshworPage() {
         provider: {
           '@type': 'Organization',
           name: 'Pathsala Education Consultancy',
-          url: 'https://www.pathsala.edu.np',
+          url: 'https://www.pathshalaeducation.edu.np',
           telephone: '+9779802377372',
         },
         areaServed: { '@type': 'City', name: 'Kathmandu', containedInPlace: { '@type': 'Country', name: 'Nepal' } },
@@ -128,7 +128,7 @@ export default function FreeIELTSPreparationBaneshworPage() {
         '@type': 'LocalBusiness',
         name: 'Pathsala Education Consultancy - Baneshwor',
         description: 'Free IELTS preparation classes. Best IELTS institute in Nepal. IELTS preparation near Baneshwor.',
-        url: 'https://www.pathsala.edu.np/services/free-ielts-preparation-baneshwor/',
+        url: 'https://www.pathshalaeducation.edu.np/services/free-ielts-preparation-baneshwor/',
         telephone: '+9779802377372',
         address: {
           '@type': 'PostalAddress',
@@ -156,9 +156,9 @@ export default function FreeIELTSPreparationBaneshworPage() {
       {
         '@type': 'BreadcrumbList',
         itemListElement: [
-          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.pathsala.edu.np/' },
-          { '@type': 'ListItem', position: 2, name: 'Services', item: 'https://www.pathsala.edu.np/services/' },
-          { '@type': 'ListItem', position: 3, name: 'Free IELTS Preparation Baneshwor', item: 'https://www.pathsala.edu.np/services/free-ielts-preparation-baneshwor/' },
+          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.pathshalaeducation.edu.np/' },
+          { '@type': 'ListItem', position: 2, name: 'Services', item: 'https://www.pathshalaeducation.edu.np/services/' },
+          { '@type': 'ListItem', position: 3, name: 'Free IELTS Preparation Baneshwor', item: 'https://www.pathshalaeducation.edu.np/services/free-ielts-preparation-baneshwor/' },
         ],
       },
     ],

@@ -33,7 +33,7 @@ export async function generateMetadata({ params }: { params: { slug: string } })
     title: `${post.title} | Pathsala Blog`,
     description: post.content.replace(/<[^>]*>/g, '').substring(0, 160) + '...',
     alternates: {
-      canonical: `https://www.pathsala.edu.np/blog/${post.slug}/`,
+      canonical: `https://www.pathshalaeducation.edu.np/blog/${post.slug}/`,
     },
     openGraph: {
       title: post.title,

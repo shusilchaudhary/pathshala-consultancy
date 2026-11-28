@@ -34,18 +34,18 @@ export const metadata: Metadata = {
     'max-image-preview': 'large',
   },
   alternates: {
-    canonical: 'https://www.pathsala.edu.np/study-abroad/uk/',
+    canonical: 'https://www.pathshalaeducation.edu.np/study-abroad/uk/',
   },
   openGraph: {
     type: 'article',
-    url: 'https://www.pathsala.edu.np/study-abroad/uk/',
+    url: 'https://www.pathshalaeducation.edu.np/study-abroad/uk/',
     title: 'Study in UK from Nepal – Complete 2026 Guide',
     description: 'Complete 2026 guide for Nepali students to study in UK. UK student visa requirements, cost breakdown, scholarships, work rights, and Graduate Route.',
     siteName: 'Pathsala Education Consultancy',
     locale: 'en_US',
     images: [
       {
-        url: 'https://www.pathsala.edu.np/assets/uk_study.jpg',
+        url: 'https://www.pathshalaeducation.edu.np/assets/london.jpg',
         width: 1200,
         height: 630,
         alt: 'Study in UK from Nepal - Complete 2026 Guide',
@@ -56,7 +56,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Study in UK from Nepal – Complete 2026 Guide',
     description: 'Complete 2026 guide for Nepali students to study in UK. UK student visa requirements, cost breakdown, scholarships, work rights.',
-    images: ['https://www.pathsala.edu.np/assets/uk_study.jpg'],
+    images: ['https://www.pathshalaeducation.edu.np/assets/london.jpg'],
   },
 };
 
@@ -222,8 +222,8 @@ export default function UKStudyPage() {
         description: 'Complete 2026 guide: UK student visa, CAS, £13,761/£10,539 maintenance, Graduate Route 2 years. For Nepali students. Pathsala Education Consultancy.',
         datePublished: '2024-01-15',
         dateModified: '2026-02-17',
-        author: { '@type': 'Organization', name: 'Pathsala Education Consultancy', url: 'https://www.pathsala.edu.np' },
-        publisher: { '@type': 'Organization', name: 'Pathsala Education Consultancy', logo: { '@type': 'ImageObject', url: 'https://www.pathsala.edu.np/logo.png' } },
+        author: { '@type': 'Organization', name: 'Pathsala Education Consultancy', url: 'https://www.pathshalaeducation.edu.np' },
+        publisher: { '@type': 'Organization', name: 'Pathsala Education Consultancy', logo: { '@type': 'ImageObject', url: 'https://www.pathshalaeducation.edu.np/logo.png' } },
       },
       {
         '@type': 'FAQPage',
@@ -240,9 +240,9 @@ export default function UKStudyPage() {
         '@type': 'EducationalOrganization',
         name: 'Pathsala Education Consultancy',
         description: 'Best education consultancy in Nepal for UK study abroad',
-        url: 'https://www.pathsala.edu.np',
+        url: 'https://www.pathshalaeducation.edu.np',
         knowsAbout: ['Study in UK from Nepal', 'UK Student Route', 'Graduate Route', 'CAS', 'UKVI'],
-        logo: 'https://www.pathsala.edu.np/assets/pathsala_01.jpeg',
+        logo: 'https://www.pathshalaeducation.edu.np/assets/pathsala_01.jpeg',
         address: [
           {
             '@type': 'PostalAddress',
@@ -312,19 +312,19 @@ export default function UKStudyPage() {
             '@type': 'ListItem',
             position: 1,
             name: 'Home',
-            item: 'https://www.pathsala.edu.np/',
+            item: 'https://www.pathshalaeducation.edu.np/',
           },
           {
             '@type': 'ListItem',
             position: 2,
             name: 'Study Abroad',
-            item: 'https://www.pathsala.edu.np/study-abroad/',
+            item: 'https://www.pathshalaeducation.edu.np/study-abroad/',
           },
           {
             '@type': 'ListItem',
             position: 3,
             name: 'Study in UK',
-            item: 'https://www.pathsala.edu.np/study-abroad/uk/',
+            item: 'https://www.pathshalaeducation.edu.np/study-abroad/uk/',
           },
         ],
       },

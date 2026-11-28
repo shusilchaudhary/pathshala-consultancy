@@ -10,9 +10,9 @@ export const metadata: Metadata = {
   title: 'Study in Latvia from Nepal 2026 | Cost, Visa & Work Guide',
   description: 'Study in Latvia from Nepal 2026: tuition €1,600–€6,000/year, living €400–700/mo. Riga. Work 20 hrs/week. 6-mo post-study. Schengen. Free consultation.',
   keywords: 'study in latvia, study in latvia from nepal, study in latvia for nepali students, latvia student visa, tuition fees latvia, living cost latvia',
-  alternates: { canonical: 'https://www.pathsala.edu.np/study-abroad/eur/latvia/' },
+  alternates: { canonical: 'https://www.pathshalaeducation.edu.np/study-abroad/eur/latvia/' },
   openGraph: {
-    url: 'https://www.pathsala.edu.np/study-abroad/eur/latvia/',
+    url: 'https://www.pathshalaeducation.edu.np/study-abroad/eur/latvia/',
     title: 'Study in Latvia from Nepal 2026 | Cost, Visa & Work Guide',
     description: 'Complete 2026 guide: study in Latvia, tuition, living costs, visa. Riga. Free consultation for Nepali students.',
   },
@@ -20,7 +20,7 @@ export const metadata: Metadata = {
 
 const latviaData = {
   country: 'Latvia',
-  heroImage: '/assets/latvia.jpg',
+  heroImage: '/assets/europe.jpg',
   lastUpdated: 'March 2026',
   stats: { universities: '50+', internationalStudents: '12,000+', englishPrograms: '200+', postStudy: '6 months' },
   author: { name: 'Pathsala Education Consultancy', role: 'QEAC & PIER Certified', expertise: 'Study abroad for Nepali students since 2014' },
@@ -48,10 +48,10 @@ export default function LatviaStudyPage() {
       { '@type': 'Article', headline: 'Study in Latvia from Nepal 2026', description: latviaData.stats, datePublished: '2026-03-01', author: { '@type': 'Organization', name: latviaData.author.name } },
       { '@type': 'FAQPage', mainEntity: latviaData.faqs.map((faq) => ({ '@type': 'Question', name: faq.question, acceptedAnswer: { '@type': 'Answer', text: faq.answer } })) },
       { '@type': 'BreadcrumbList', itemListElement: [
-        { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.pathsala.edu.np/' },
-        { '@type': 'ListItem', position: 2, name: 'Study Abroad', item: 'https://www.pathsala.edu.np/study-abroad/' },
-        { '@type': 'ListItem', position: 3, name: 'Europe', item: 'https://www.pathsala.edu.np/study-abroad/eur/' },
-        { '@type': 'ListItem', position: 4, name: 'Latvia', item: 'https://www.pathsala.edu.np/study-abroad/eur/latvia/' },
+        { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.pathshalaeducation.edu.np/' },
+        { '@type': 'ListItem', position: 2, name: 'Study Abroad', item: 'https://www.pathshalaeducation.edu.np/study-abroad/' },
+        { '@type': 'ListItem', position: 3, name: 'Europe', item: 'https://www.pathshalaeducation.edu.np/study-abroad/eur/' },
+        { '@type': 'ListItem', position: 4, name: 'Latvia', item: 'https://www.pathshalaeducation.edu.np/study-abroad/eur/latvia/' },
       ]},
     ],
   };
@@ -136,7 +136,7 @@ export default function LatviaStudyPage() {
       <section className="py-16 max-w-4xl mx-auto px-4">
         <h2 className="text-3xl font-bold text-[#001F3F] mb-6">Why Study in Latvia for Nepali Students?</h2>
         <p className="text-gray-700 mb-4">
-          <strong>Quick answer:</strong> Latvia offers affordable tuition (some bachelor programmes under €1,600/year), Bologna Process degrees, work 20 hrs/week, Schengen access. Riga is a historic Baltic capital. Compare with <Link href="/study-abroad/eur/lithuania/" className="text-blue-600 hover:underline">Lithuania</Link>, <Link href="/study-abroad/eur/slovakia/" className="text-blue-600 hover:underline">Slovakia</Link>, <Link href="/study-abroad/eur/poland/" className="text-blue-600 hover:underline">Poland</Link>.
+          <strong>Quick answer:</strong> Latvia offers affordable tuition (some bachelor programmes under €1,600/year), Bologna Process degrees, work 20 hrs/week, Schengen access. Riga is a historic Baltic capital. Compare with <Link href="/study-abroad/eur/lithuania/" className="text-blue-600 hover:underline">Lithuania</Link>, <Link href="/study-abroad/eur/slovakia/" className="text-blue-600 hover:underline">Slovakia</Link>.
         </p>
       </section>
 
@@ -222,7 +222,7 @@ export default function LatviaStudyPage() {
       <section className="py-16 bg-[#001F3F]">
         <div className="max-w-4xl mx-auto px-4 text-center">
           <p className="text-sm text-blue-300">
-            Compare: <Link href="/study-abroad/eur/lithuania/" className="underline hover:text-white">Lithuania</Link> · <Link href="/study-abroad/eur/slovakia/" className="underline hover:text-white">Slovakia</Link> · <Link href="/study-abroad/eur/poland/" className="underline hover:text-white">Poland</Link> · <Link href="/study-abroad/eur/" className="underline hover:text-white">All Europe</Link>
+            Compare: <Link href="/study-abroad/eur/lithuania/" className="underline hover:text-white">Lithuania</Link> · <Link href="/study-abroad/eur/slovakia/" className="underline hover:text-white">Slovakia</Link> · <Link href="/study-abroad/eur/" className="underline hover:text-white">All Europe</Link>
           </p>
         </div>
       </section>

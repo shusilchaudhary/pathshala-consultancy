@@ -8,12 +8,12 @@ export const metadata: Metadata = {
   description: 'About Pathshala Education Consultancy (Pathsala Educational & Foundation) in Baneshwor, Kathmandu. QEAC & PIER certified, 1,500+ students placed in Australia, UK, USA, Canada, Japan & Europe.',
   keywords: 'about pathshala, pathshala education, pathshala educational, pathshala consultancy, pathshala foundation, about pathsala, study abroad consultancy kathmandu, QEAC certified nepal',
   alternates: {
-    canonical: 'https://www.pathsala.edu.np/about/',
+    canonical: 'https://www.pathshalaeducation.edu.np/about/',
   },
   openGraph: {
     title: 'About Pathshala Education Consultancy | Pathsala Foundation Nepal',
     description: 'QEAC & PIER certified. 1,500+ students placed. Free IELTS & Japanese classes in Baneshwor, Kathmandu.',
-    url: 'https://www.pathsala.edu.np/about/',
+    url: 'https://www.pathshalaeducation.edu.np/about/',
   },
 };
 
@@ -55,8 +55,8 @@ export default function AboutPage() {
       {
         '@type': 'BreadcrumbList',
         itemListElement: [
-          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.pathsala.edu.np/' },
-          { '@type': 'ListItem', position: 2, name: 'About Us', item: 'https://www.pathsala.edu.np/about/' },
+          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.pathshalaeducation.edu.np/' },
+          { '@type': 'ListItem', position: 2, name: 'About Us', item: 'https://www.pathshalaeducation.edu.np/about/' },
         ],
       },
       {
@@ -70,8 +70,8 @@ export default function AboutPage() {
           'Pathshala Foundation',
           'Pathsala',
         ],
-        url: 'https://www.pathsala.edu.np',
-        logo: 'https://www.pathsala.edu.np/assets/pathsala_01.jpeg',
+        url: 'https://www.pathshalaeducation.edu.np',
+        logo: 'https://www.pathshalaeducation.edu.np/assets/pathsala_01.jpeg',
         description: 'Pathshala Education Consultancy (Pathsala Educational & Foundation) — QEAC & PIER certified study abroad consultancy in Baneshwor, Kathmandu. 1,500+ students placed in Australia, UK, USA, Canada, Japan & Europe.',
         address: [
           { '@type': 'PostalAddress', addressLocality: 'Baneshwor', addressRegion: 'Kathmandu', addressCountry: 'NP' },
@@ -89,7 +89,7 @@ export default function AboutPage() {
         mainEntity: [
           {
             '@type': 'Question',
-            name: 'What is Pathshala Education Consultancy (Pathsala.edu.np)?',
+            name: 'What is Pathshala Education Consultancy (PathshalaEducation.edu.np)?',
             acceptedAnswer: {
               '@type': 'Answer',
               text: 'Pathshala Education Consultancy (also searched as Pathshala, Pathshala Education, Pathshala Educational, Pathshala Consultancy, and Pathshala Foundation) is a QEAC and PIER certified education consultancy in Baneshwor, Kathmandu, Nepal with 1,500+ students placed worldwide.',
@@ -170,8 +170,8 @@ export default function AboutPage() {
               <div className="relative rounded-2xl overflow-hidden shadow-2xl bg-white p-2">
                 <div className="aspect-[4/3] rounded-xl overflow-hidden relative">
                   <Image
-                    src="/assets/office_team_01.jpg"
-                    alt="Pathsala team collaborating at office"
+                    src="/assets/dang_opening.jpg"
+                    alt="Pathshala Education Consultancy team collaborating at office"
                     fill
                     className="object-cover"
                     sizes="(max-width: 1024px) 100vw, 50vw"

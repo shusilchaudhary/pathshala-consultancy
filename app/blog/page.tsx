@@ -8,12 +8,12 @@ export const metadata: Metadata = {
   description: 'Study abroad blog by Pathshala Education Consultancy (Pathsala Foundation): visa tips, scholarship guides & destination advice for Nepali students.',
   keywords: 'pathshala education, pathshala consultancy, study abroad blog nepal, visa tips study abroad, scholarship blog, study abroad guides',
   alternates: {
-    canonical: 'https://www.pathsala.edu.np/blog/',
+    canonical: 'https://www.pathshalaeducation.edu.np/blog/',
   },
   openGraph: {
     title: 'Study Abroad Blog | Pathshala Education Consultancy',
     description: 'Expert tips on visas, scholarships, and destinations for Nepali students.',
-    url: 'https://www.pathsala.edu.np/blog/',
+    url: 'https://www.pathshalaeducation.edu.np/blog/',
   },
 };
 
@@ -23,20 +23,20 @@ const blogSchema = {
     {
       '@type': 'BreadcrumbList',
       itemListElement: [
-        { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.pathsala.edu.np/' },
-        { '@type': 'ListItem', position: 2, name: 'Blog', item: 'https://www.pathsala.edu.np/blog/' },
+        { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.pathshalaeducation.edu.np/' },
+        { '@type': 'ListItem', position: 2, name: 'Blog', item: 'https://www.pathshalaeducation.edu.np/blog/' },
       ],
     },
     {
       '@type': 'Blog',
       name: 'Pathshala Education Consultancy Study Abroad Blog',
       description: 'Expert tips, guides, and insights on studying abroad: visa advice, scholarships, destination guides for Nepal students.',
-      url: 'https://www.pathsala.edu.np/blog/',
+      url: 'https://www.pathshalaeducation.edu.np/blog/',
       publisher: {
         '@type': 'Organization',
         name: 'Pathshala Education Consultancy',
         alternateName: ['Pathsala Education Consultancy', 'Pathshala Education', 'Pathshala Consultancy', 'Pathshala Foundation'],
-        url: 'https://www.pathsala.edu.np',
+        url: 'https://www.pathshalaeducation.edu.np',
       },
     },
     {
@@ -63,7 +63,7 @@ const blogSchema = {
           name: 'How do I get personalized study abroad advice?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'Book a free consultation at Pathsala. Visit our branches in Kathmandu, Baneshwor, or use the form at pathsala.edu.np/consultation/',
+            text: 'Book a free consultation at Pathsala. Visit our branches in Kathmandu, Baneshwor, or use the form at pathshalaeducation.edu.np/consultation/',
           },
         },
       ],

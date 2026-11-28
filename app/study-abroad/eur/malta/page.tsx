@@ -19,7 +19,7 @@ export const metadata: Metadata = {
   description: 'Study in Malta from Nepal 2026: tuition €4k–13k/year, living €630–1,200/mo. Valletta, Msida. Work 20 hrs/week. 12-mo post-study. Free consultation.',
   keywords: 'study in malta, study in malta from nepal, study in malta for nepali students, study in malta for international students, benefits of studying in malta, why study in malta, study and work in malta, how much gap acceptable for study in malta, study in malta scholarship, malta student visa process for nepali students, total cost to study in malta from nepal 2026, living cost in malta for students from nepal, post study work visa in malta for nepali students, cheapest colleges in malta for international students, malta study visa success rate from nepal',
   alternates: {
-    canonical: 'https://www.pathsala.edu.np/study-abroad/eur/malta/',
+    canonical: 'https://www.pathshalaeducation.edu.np/study-abroad/eur/malta/',
   },
   robots: {
     index: true,
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     type: 'article',
-    url: 'https://www.pathsala.edu.np/study-abroad/eur/malta/',
+    url: 'https://www.pathshalaeducation.edu.np/study-abroad/eur/malta/',
     title: 'Study in Malta from Nepal 2026 | Cost, Visa & Work Guide',
     description: 'Complete 2026 guide: study in Malta, tuition, living costs, visa, post-study work. Valletta, Msida. Free consultation for Nepali students.',
     siteName: 'Pathsala Education Consultancy',
@@ -207,8 +207,8 @@ export default function MaltaStudyPage() {
         description: maltaData.description,
         datePublished: '2026-02-17',
         dateModified: '2026-02-17',
-        author: { '@type': 'Organization', name: maltaData.author.name, url: 'https://www.pathsala.edu.np', description: maltaData.author.role },
-        publisher: { '@type': 'Organization', name: 'Pathsala Education Consultancy', logo: { '@type': 'ImageObject', url: 'https://www.pathsala.edu.np/assets/pathsala_01.jpeg' } },
+        author: { '@type': 'Organization', name: maltaData.author.name, url: 'https://www.pathshalaeducation.edu.np', description: maltaData.author.role },
+        publisher: { '@type': 'Organization', name: 'Pathsala Education Consultancy', logo: { '@type': 'ImageObject', url: 'https://www.pathshalaeducation.edu.np/assets/pathsala_01.jpeg' } },
       },
       {
         '@type': 'FAQPage',
@@ -232,23 +232,23 @@ export default function MaltaStudyPage() {
       {
         '@type': 'EducationalOrganization',
         name: 'Pathsala Education Consultancy',
-        url: 'https://www.pathsala.edu.np',
+        url: 'https://www.pathshalaeducation.edu.np',
         description: 'Best education consultancy in Nepal for Malta study abroad',
         knowsAbout: ['Study in Malta from Nepal', 'Malta student visa', 'Identità Central Visa Unit', 'University of Malta MCAST', 'identita.gov.mt'],
       },
       {
         '@type': 'BreadcrumbList',
         itemListElement: [
-          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.pathsala.edu.np/' },
-          { '@type': 'ListItem', position: 2, name: 'Study Abroad', item: 'https://www.pathsala.edu.np/study-abroad/' },
-          { '@type': 'ListItem', position: 3, name: 'Europe', item: 'https://www.pathsala.edu.np/study-abroad/eur/' },
-          { '@type': 'ListItem', position: 4, name: 'Malta', item: 'https://www.pathsala.edu.np/study-abroad/eur/malta/' },
+          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.pathshalaeducation.edu.np/' },
+          { '@type': 'ListItem', position: 2, name: 'Study Abroad', item: 'https://www.pathshalaeducation.edu.np/study-abroad/' },
+          { '@type': 'ListItem', position: 3, name: 'Europe', item: 'https://www.pathshalaeducation.edu.np/study-abroad/eur/' },
+          { '@type': 'ListItem', position: 4, name: 'Malta', item: 'https://www.pathshalaeducation.edu.np/study-abroad/eur/malta/' },
         ],
       },
       {
         '@type': 'Organization',
         name: 'Pathsala Education Consultancy',
-        url: 'https://www.pathsala.edu.np',
+        url: 'https://www.pathshalaeducation.edu.np',
         description: 'QEAC & PIER certified study abroad consultancy for Nepali students since 2014. Expert guidance for study in Malta from Nepal.',
         areaServed: { '@type': 'Country', name: 'Nepal' },
       },
@@ -725,7 +725,7 @@ export default function MaltaStudyPage() {
             </a>
           </div>
           <p className="text-sm text-blue-300">
-            Compare: <Link href="/study-abroad/eur/cyprus/" className="underline hover:text-white">Cyprus</Link> · <Link href="/study-abroad/eur/denmark/" className="underline hover:text-white">Denmark</Link> · <Link href="/study-abroad/eur/finland/" className="underline hover:text-white">Finland</Link> · <Link href="/study-abroad/eur/norway/" className="underline hover:text-white">Norway</Link> · <Link href="/study-abroad/hungary/" className="underline hover:text-white">Hungary</Link> · <Link href="/study-abroad/eur/poland/" className="underline hover:text-white">Poland</Link> · <Link href="/study-abroad/eur/belgium/" className="underline hover:text-white">Belgium</Link> · <Link href="/study-abroad/romania/" className="underline hover:text-white">Romania</Link> · <Link href="/study-abroad/ireland/" className="underline hover:text-white">Ireland</Link> · <Link href="/study-abroad/uk/" className="underline hover:text-white">UK</Link> · <Link href="/study-abroad/aus/" className="underline hover:text-white">Australia</Link> · <Link href="/study-abroad/can/" className="underline hover:text-white">Canada</Link> · <Link href="/scholarships/" className="underline hover:text-white">Scholarships</Link>
+            Compare: <Link href="/study-abroad/eur/cyprus/" className="underline hover:text-white">Cyprus</Link> · <Link href="/study-abroad/eur/denmark/" className="underline hover:text-white">Denmark</Link> · <Link href="/study-abroad/eur/finland/" className="underline hover:text-white">Finland</Link> · <Link href="/study-abroad/eur/norway/" className="underline hover:text-white">Norway</Link> · <Link href="/study-abroad/hungary/" className="underline hover:text-white">Hungary</Link> · <Link href="/study-abroad/eur/belgium/" className="underline hover:text-white">Belgium</Link> · <Link href="/study-abroad/ireland/" className="underline hover:text-white">Ireland</Link> · <Link href="/study-abroad/uk/" className="underline hover:text-white">UK</Link> · <Link href="/study-abroad/aus/" className="underline hover:text-white">Australia</Link> · <Link href="/study-abroad/can/" className="underline hover:text-white">Canada</Link> · <Link href="/scholarships/" className="underline hover:text-white">Scholarships</Link>
           </p>
         </div>
       </section>
@@ -748,11 +748,7 @@ export default function MaltaStudyPage() {
             {' · '}
             <Link href="/study-abroad/hungary/" className="text-blue-600 font-semibold hover:underline">Hungary</Link>
             {' · '}
-            <Link href="/study-abroad/eur/poland/" className="text-blue-600 font-semibold hover:underline">Poland</Link>
-            {' · '}
             <Link href="/study-abroad/eur/belgium/" className="text-blue-600 font-semibold hover:underline">Belgium</Link>
-            {' · '}
-            <Link href="/study-abroad/romania/" className="text-blue-600 font-semibold hover:underline">Romania</Link>
             {' · '}
             <Link href="/study-abroad/ireland/" className="text-blue-600 font-semibold hover:underline">Ireland</Link>
             {' · '}

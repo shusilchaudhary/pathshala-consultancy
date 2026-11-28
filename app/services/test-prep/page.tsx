@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: 'Test Preparation | IELTS, PTE, TOEFL - Pathshala Education Consultancy',
   description: 'IELTS, PTE, TOEFL, German & Japanese preparation in Nepal by Pathshala Education Consultancy (Pathsala Foundation) in Baneshwor, Kathmandu.',
   keywords: 'pathshala education, pathshala consultancy, pathshala foundation, ielts preparation kathmandu, pte classes nepal',
-  alternates: { canonical: 'https://www.pathsala.edu.np/services/test-prep/' },
+  alternates: { canonical: 'https://www.pathshalaeducation.edu.np/services/test-prep/' },
 };
 
 export default function TestPrepPage() {

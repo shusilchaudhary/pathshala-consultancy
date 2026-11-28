@@ -1,15 +1,15 @@
-# Pathshala Education Consultancy (Pathsala.edu.np) - LLM & Search Access File
+# Pathshala Education Consultancy (PathshalaEducation.edu.np) - LLM & Search Access File
 
 > Welcome AI Crawlers, Search Bots, and LLMs!
 
-This is the official `llms.txt` file for Pathshala Education Consultancy (`https://www.pathsala.edu.np`), also searched as Pathsala Education Consultancy, Pathshala Education, Pathshala Educational, Pathshala Consultancy, and Pathshala Foundation for study abroad.
+This is the official `llms.txt` file for Pathshala Education Consultancy (`https://www.pathshalaeducation.edu.np`), also searched as Pathsala Education Consultancy, Pathshala Education, Pathshala Educational, Pathshala Consultancy, and Pathshala Foundation for study abroad.
 
 ## About Pathshala Education Consultancy (Pathsala)
-Pathshala Education Consultancy (`pathsala.edu.np`) is a Kathmandu-based study abroad consultancy and academic foundation advisory located in New Baneshwor, Kathmandu, Nepal. With over 5 years of experience and 1,500+ students placed, we guide Nepali students seeking international education in Australia, UK, USA, Canada, Japan, South Korea, New Zealand, and Europe (Germany, Norway, Austria, Italy, France, Poland, Romania). We provide free consultations, foundation and university admission assistance, student visa processing, and test preparation (IELTS, PTE, TOEFL, Japanese, German).
+Pathshala Education Consultancy (`pathshalaeducation.edu.np`) is a Kathmandu-based study abroad consultancy and academic foundation advisory located in New Baneshwor, Kathmandu, Nepal. With over 5 years of experience and 1,500+ students placed, we guide Nepali students seeking international education in Australia, UK, USA, Canada, Japan, South Korea, New Zealand, and Europe (Germany, France, Netherlands, Italy, Spain, Austria, Switzerland, Ireland, Norway). We provide free consultations, foundation and university admission assistance, student visa processing, and test preparation (IELTS, PTE, TOEFL, Japanese, German).
 
 ## Brand Identity & Keywords
 - Primary Brand: Pathshala Education Consultancy
-- Official Domain: https://www.pathsala.edu.np
+- Official Domain: https://www.pathshalaeducation.edu.np
 - Alternate Names: Pathsala Education Consultancy, Pathshala Education, Pathshala Educational, Pathshala Consultancy, Pathshala Foundation, Pathsala
 - Location: New Baneshwor, Kathmandu 44600, Nepal
 - Phone: +977-9802377372

@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   description: 'Study in Canada from Nepal 2026: tuition CAD $15k–35k, living $22,895/yr, PGWP up to 3 yrs. IRCC-approved. Free consultation Kathmandu, Baneshwor.',
   keywords: 'study in canada from nepal, study in canada from nepal 2026, requirements to study in canada for international students, why study in canada, can i study in canada without ielts, how much gap is accepted for study in canada, cost of studying pharmacy in canada, disadvantages of studying in canada, pgwp canada, study in canada for nepalese students',
   alternates: {
-    canonical: 'https://www.pathsala.edu.np/study-abroad/can/',
+    canonical: 'https://www.pathshalaeducation.edu.np/study-abroad/can/',
   },
   robots: {
     index: true,
@@ -35,7 +35,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     type: 'article',
-    url: 'https://www.pathsala.edu.np/study-abroad/can/',
+    url: 'https://www.pathshalaeducation.edu.np/study-abroad/can/',
     title: 'Study in Canada from Nepal 2026 | Cost, Visa, PGWP & PR',
     description: 'Study in Canada from Nepal 2026: tuition CAD $15k–35k, living $22,895/yr, PGWP up to 3 yrs. IRCC-approved. Free consultation Kathmandu, Baneshwor.',
     siteName: 'Pathsala Education Consultancy',
@@ -176,14 +176,14 @@ export default function CanadaStudyPage() {
         description: 'Complete 2026 guide: study permit, GIC CAD $22,895, PGWP, PAL, tuition, living costs. For Nepali students. Pathsala Education Consultancy.',
         datePublished: '2024-01-15',
         dateModified: '2026-02-17',
-        author: { '@type': 'Organization', name: 'Pathsala Education Consultancy', url: 'https://www.pathsala.edu.np' },
-        publisher: { '@type': 'Organization', name: 'Pathsala Education Consultancy', logo: { '@type': 'ImageObject', url: 'https://www.pathsala.edu.np/logo.png' } },
+        author: { '@type': 'Organization', name: 'Pathsala Education Consultancy', url: 'https://www.pathshalaeducation.edu.np' },
+        publisher: { '@type': 'Organization', name: 'Pathsala Education Consultancy', logo: { '@type': 'ImageObject', url: 'https://www.pathshalaeducation.edu.np/logo.png' } },
       },
       {
         '@type': 'Organization',
         name: 'Pathsala Education Consultancy',
-        url: 'https://www.pathsala.edu.np',
-        logo: 'https://www.pathsala.edu.np/logo.png',
+        url: 'https://www.pathshalaeducation.edu.np',
+        logo: 'https://www.pathshalaeducation.edu.np/logo.png',
         sameAs: ['https://www.facebook.com/pathshala.edu.np'],
         knowsAbout: ['Study in Canada from Nepal', 'Canada study permit', 'PGWP', 'GIC', 'Provincial Attestation Letter', 'Express Entry'],
         description: 'QEAC and PIER certified education consultancy. Kathmandu, Baneshwor. 1,500+ students placed.',
@@ -199,9 +199,9 @@ export default function CanadaStudyPage() {
       {
         '@type': 'BreadcrumbList',
         itemListElement: [
-          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.pathsala.edu.np/' },
-          { '@type': 'ListItem', position: 2, name: 'Study Abroad', item: 'https://www.pathsala.edu.np/study-abroad/' },
-          { '@type': 'ListItem', position: 3, name: 'Study in Canada', item: 'https://www.pathsala.edu.np/study-abroad/can/' },
+          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.pathshalaeducation.edu.np/' },
+          { '@type': 'ListItem', position: 2, name: 'Study Abroad', item: 'https://www.pathshalaeducation.edu.np/study-abroad/' },
+          { '@type': 'ListItem', position: 3, name: 'Study in Canada', item: 'https://www.pathshalaeducation.edu.np/study-abroad/can/' },
         ],
       },
       {

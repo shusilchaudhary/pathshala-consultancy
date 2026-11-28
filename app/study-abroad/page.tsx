@@ -8,12 +8,12 @@ export const metadata: Metadata = {
   description: 'Study abroad from Nepal with Pathshala Education Consultancy (Pathsala Educational & Foundation): Australia, UK, USA, Canada, Japan, Europe, New Zealand & South Korea.',
   keywords: 'pathshala, pathshala education, pathshala consultancy, pathshala foundation, study abroad from nepal, study in australia from nepal, study abroad consultancy nepal',
   alternates: {
-    canonical: 'https://www.pathsala.edu.np/study-abroad/',
+    canonical: 'https://www.pathshalaeducation.edu.np/study-abroad/',
   },
   openGraph: {
     title: 'Study Abroad from Nepal 2026 | Pathshala Education Consultancy',
     description: 'Study abroad guidance for 15+ countries from Pathshala Education Consultancy in Baneshwor, Kathmandu.',
-    url: 'https://www.pathsala.edu.np/study-abroad/',
+    url: 'https://www.pathshalaeducation.edu.np/study-abroad/',
   },
 };
 
@@ -23,8 +23,8 @@ const studyAbroadSchema = {
     {
       '@type': 'BreadcrumbList',
       itemListElement: [
-        { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.pathsala.edu.np/' },
-        { '@type': 'ListItem', position: 2, name: 'Study Abroad', item: 'https://www.pathsala.edu.np/study-abroad/' },
+        { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.pathshalaeducation.edu.np/' },
+        { '@type': 'ListItem', position: 2, name: 'Study Abroad', item: 'https://www.pathshalaeducation.edu.np/study-abroad/' },
       ],
     },
     {
@@ -33,14 +33,14 @@ const studyAbroadSchema = {
       description: 'Countries where Nepali students can study abroad: Australia, UK, USA, Canada, Japan, Europe, New Zealand, South Korea.',
       numberOfItems: 8,
       itemListElement: [
-        { '@type': 'ListItem', position: 1, name: 'Study in Australia', url: 'https://www.pathsala.edu.np/study-abroad/aus/' },
-        { '@type': 'ListItem', position: 2, name: 'Study in UK', url: 'https://www.pathsala.edu.np/study-abroad/uk/' },
-        { '@type': 'ListItem', position: 3, name: 'Study in USA', url: 'https://www.pathsala.edu.np/study-abroad/usa/' },
-        { '@type': 'ListItem', position: 4, name: 'Study in Canada', url: 'https://www.pathsala.edu.np/study-abroad/can/' },
-        { '@type': 'ListItem', position: 5, name: 'Study in Europe', url: 'https://www.pathsala.edu.np/study-abroad/eur/' },
-        { '@type': 'ListItem', position: 6, name: 'Study in Japan', url: 'https://www.pathsala.edu.np/study-abroad/jp/' },
-        { '@type': 'ListItem', position: 7, name: 'Study in New Zealand', url: 'https://www.pathsala.edu.np/study-abroad/nz/' },
-        { '@type': 'ListItem', position: 8, name: 'Study in South Korea', url: 'https://www.pathsala.edu.np/study-abroad/kr/' },
+        { '@type': 'ListItem', position: 1, name: 'Study in Australia', url: 'https://www.pathshalaeducation.edu.np/study-abroad/aus/' },
+        { '@type': 'ListItem', position: 2, name: 'Study in UK', url: 'https://www.pathshalaeducation.edu.np/study-abroad/uk/' },
+        { '@type': 'ListItem', position: 3, name: 'Study in USA', url: 'https://www.pathshalaeducation.edu.np/study-abroad/usa/' },
+        { '@type': 'ListItem', position: 4, name: 'Study in Canada', url: 'https://www.pathshalaeducation.edu.np/study-abroad/can/' },
+        { '@type': 'ListItem', position: 5, name: 'Study in Europe', url: 'https://www.pathshalaeducation.edu.np/study-abroad/eur/' },
+        { '@type': 'ListItem', position: 6, name: 'Study in Japan', url: 'https://www.pathshalaeducation.edu.np/study-abroad/jp/' },
+        { '@type': 'ListItem', position: 7, name: 'Study in New Zealand', url: 'https://www.pathshalaeducation.edu.np/study-abroad/nz/' },
+        { '@type': 'ListItem', position: 8, name: 'Study in South Korea', url: 'https://www.pathshalaeducation.edu.np/study-abroad/kr/' },
       ],
     },
     {
@@ -94,7 +94,7 @@ const destinations = [
     id: 'usa',
     name: 'USA',
     description: 'World-leading research universities and diverse programs. STEM OPT provides 3 years work authorization.',
-    image: '/assets/newyork.jpg',
+    image: '/assets/study_in_usa_01.jpg',
     highlights: ['STEM OPT 3 Years', 'Research Excellence', 'Diverse Programs'],
   },
   {
@@ -206,7 +206,7 @@ export default function StudyAbroadPage() {
             <Link href="/study-abroad/eur/finland/" className="bg-white border border-gray-200 text-gray-700 px-4 py-2 rounded-full text-sm font-semibold hover:bg-[#001F3F] hover:text-white hover:border-[#001F3F] transition-all shadow-sm">Finland</Link>
             <Link href="/study-abroad/eur/spain/" className="bg-white border border-gray-200 text-gray-700 px-4 py-2 rounded-full text-sm font-semibold hover:bg-[#001F3F] hover:text-white hover:border-[#001F3F] transition-all shadow-sm">Spain</Link>
             <Link href="/study-abroad/eur/italy/" className="bg-white border border-gray-200 text-gray-700 px-4 py-2 rounded-full text-sm font-semibold hover:bg-[#001F3F] hover:text-white hover:border-[#001F3F] transition-all shadow-sm">Italy</Link>
-            <Link href="/study-abroad/eur/poland/" className="bg-white border border-gray-200 text-gray-700 px-4 py-2 rounded-full text-sm font-semibold hover:bg-[#001F3F] hover:text-white hover:border-[#001F3F] transition-all shadow-sm">Poland</Link>
+            <Link href="/study-abroad/eur/fr/" className="bg-white border border-gray-200 text-gray-700 px-4 py-2 rounded-full text-sm font-semibold hover:bg-[#001F3F] hover:text-white hover:border-[#001F3F] transition-all shadow-sm">France</Link>
           </div>
         </div>
       </section>
@@ -266,7 +266,7 @@ export default function StudyAbroadPage() {
           <div className="space-y-8">
             <div>
               <h3 className="text-lg font-bold text-[#001F3F] mb-3">Which are the best countries to study abroad from Nepal?</h3>
-              <p className="text-gray-600 leading-relaxed">Australia, UK, USA, Canada, Japan, Europe (Germany, Netherlands, Finland, Spain, Italy, Poland), New Zealand, and South Korea. Each offers post-study work, scholarships, and quality education for Nepali students.</p>
+              <p className="text-gray-600 leading-relaxed">Australia, UK, USA, Canada, Japan, Europe (Germany, Netherlands, Finland, Spain, Italy, France), New Zealand, and South Korea. Each offers post-study work, scholarships, and quality education for Nepali students.</p>
             </div>
             <div>
               <h3 className="text-lg font-bold text-[#001F3F] mb-3">How do I choose a study abroad destination from Nepal?</h3>

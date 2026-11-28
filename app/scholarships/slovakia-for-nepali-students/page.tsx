@@ -11,7 +11,7 @@ export const metadata: Metadata = {
   description: 'Scholarship in Slovakia for Nepali students 2026: Government National Scholarship Programme, PhD €1,025/mo, Masters €620/mo. Study in Slovakia scholarship. Cost in NPR, visa steps. Free consultation.',
   keywords: 'scholarship in slovakia, scholarship in slovakia for nepali students, study in slovakia scholarship, full scholarship in slovakia for international students, government scholarship in slovakia, masters scholarship in slovakia, phd scholarship in slovakia',
   alternates: {
-    canonical: 'https://www.pathsala.edu.np/scholarships/slovakia-for-nepali-students/',
+    canonical: 'https://www.pathshalaeducation.edu.np/scholarships/slovakia-for-nepali-students/',
   },
   robots: {
     index: true,
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     type: 'article',
-    url: 'https://www.pathsala.edu.np/scholarships/slovakia-for-nepali-students/',
+    url: 'https://www.pathshalaeducation.edu.np/scholarships/slovakia-for-nepali-students/',
     title: 'Scholarship in Slovakia for Nepali Students 2026 | Government, PhD & Masters',
     description: 'National Scholarship Programme, PhD €1,025/mo. Cost in NPR, visa, residence permit. Nepal-specific guide.',
     siteName: 'Pathsala Education Consultancy',
@@ -114,8 +114,8 @@ export default function SlovakiaScholarshipsPage() {
         description: 'Government NSP, PhD €1,025/mo. Tuition €0–€3,500. Cost in NPR.',
         datePublished: '2026-02-26',
         dateModified: '2026-02-26',
-        author: { '@type': 'Organization', name: pageData.author.name, url: 'https://www.pathsala.edu.np' },
-        publisher: { '@type': 'Organization', name: 'Pathsala Education Consultancy', logo: { '@type': 'ImageObject', url: 'https://www.pathsala.edu.np/assets/pathsala_01.jpeg' } },
+        author: { '@type': 'Organization', name: pageData.author.name, url: 'https://www.pathshalaeducation.edu.np' },
+        publisher: { '@type': 'Organization', name: 'Pathsala Education Consultancy', logo: { '@type': 'ImageObject', url: 'https://www.pathshalaeducation.edu.np/assets/pathsala_01.jpeg' } },
       },
       {
         '@type': 'FAQPage',
@@ -128,9 +128,9 @@ export default function SlovakiaScholarshipsPage() {
       {
         '@type': 'BreadcrumbList',
         itemListElement: [
-          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.pathsala.edu.np/' },
-          { '@type': 'ListItem', position: 2, name: 'Scholarships', item: 'https://www.pathsala.edu.np/scholarships/' },
-          { '@type': 'ListItem', position: 3, name: 'Scholarship in Slovakia for Nepali Students', item: 'https://www.pathsala.edu.np/scholarships/slovakia-for-nepali-students/' },
+          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.pathshalaeducation.edu.np/' },
+          { '@type': 'ListItem', position: 2, name: 'Scholarships', item: 'https://www.pathshalaeducation.edu.np/scholarships/' },
+          { '@type': 'ListItem', position: 3, name: 'Scholarship in Slovakia for Nepali Students', item: 'https://www.pathshalaeducation.edu.np/scholarships/slovakia-for-nepali-students/' },
         ],
       },
     ],
@@ -415,9 +415,9 @@ export default function SlovakiaScholarshipsPage() {
         </div>
       </section>
 
-      {/* Slovakia vs Hungary vs Poland */}
+      {/* Slovakia vs Hungary vs Germany */}
       <section className="py-16 max-w-4xl mx-auto px-4">
-        <h2 className="text-3xl font-bold text-[#001F3F] mb-6">Slovakia vs Hungary vs Poland – Cost Difference</h2>
+        <h2 className="text-3xl font-bold text-[#001F3F] mb-6">Slovakia vs Hungary – Cost Difference</h2>
         <div className="overflow-x-auto">
           <table className="w-full bg-white rounded-xl shadow-sm text-sm">
             <thead>
@@ -431,12 +431,11 @@ export default function SlovakiaScholarshipsPage() {
             <tbody>
               <tr className="border-b"><td className="p-3 font-semibold">Slovakia</td><td className="p-3">€0–€3,500</td><td className="p-3">€500–€800</td><td className="p-3">NSP €620–€1,025/mo</td></tr>
               <tr className="border-b"><td className="p-3">Hungary</td><td className="p-3">€2,000–€8,000</td><td className="p-3">€400–€700</td><td className="p-3">Stipendium Hungaricum</td></tr>
-              <tr className="border-b"><td className="p-3">Poland</td><td className="p-3">€1,000–€5,000</td><td className="p-3">€400–€700</td><td className="p-3">NAWA, bilateral</td></tr>
             </tbody>
           </table>
         </div>
         <p className="text-gray-700 mt-4">
-          Slovakia offers low tuition and strong government scholarship in Slovakia. Hungary has Stipendium Hungaricum for full degree. Poland has NAWA. All three are affordable for scholarship in slovakia for nepali students. Source: scholarships.sk, studyinslovakia.saia.sk.
+          Slovakia offers low tuition and strong government scholarship in Slovakia. Hungary has Stipendium Hungaricum for full degree. Source: scholarships.sk, studyinslovakia.saia.sk.
         </p>
       </section>
 

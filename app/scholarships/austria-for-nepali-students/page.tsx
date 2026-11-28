@@ -11,7 +11,7 @@ export const metadata: Metadata = {
   description: 'Scholarship in Austria for Nepali students 2026: OeAD, Webster Vienna scholarships for international students. Scholarship in Austria for masters, post doc scholarship in Vienna. Cost in NPR, residence permit. Free consultation.',
   keywords: 'scholarship in austria, scholarship in austria for masters, masters in healthcare administration in austria with scholarships, post doc scholarship in vienna austria, webster vienna scholarships for international students',
   alternates: {
-    canonical: 'https://www.pathsala.edu.np/scholarships/austria-for-nepali-students/',
+    canonical: 'https://www.pathshalaeducation.edu.np/scholarships/austria-for-nepali-students/',
   },
   robots: {
     index: true,
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     type: 'article',
-    url: 'https://www.pathsala.edu.np/scholarships/austria-for-nepali-students/',
+    url: 'https://www.pathshalaeducation.edu.np/scholarships/austria-for-nepali-students/',
     title: 'Scholarship in Austria for Nepali Students 2026 | OeAD & Webster Vienna',
     description: 'Complete guide: scholarship in Austria, OeAD, residence permit, cost in NPR. Nepal-specific visa steps.',
     siteName: 'Pathsala Education Consultancy',
@@ -112,8 +112,8 @@ export default function AustriaScholarshipsPage() {
         description: 'OeAD, Webster Vienna, post-doc. Tuition €727/sem. Residence permit, cost in NPR.',
         datePublished: '2026-02-17',
         dateModified: '2026-02-17',
-        author: { '@type': 'Organization', name: pageData.author.name, url: 'https://www.pathsala.edu.np' },
-        publisher: { '@type': 'Organization', name: 'Pathsala Education Consultancy', logo: { '@type': 'ImageObject', url: 'https://www.pathsala.edu.np/assets/pathsala_01.jpeg' } },
+        author: { '@type': 'Organization', name: pageData.author.name, url: 'https://www.pathshalaeducation.edu.np' },
+        publisher: { '@type': 'Organization', name: 'Pathsala Education Consultancy', logo: { '@type': 'ImageObject', url: 'https://www.pathshalaeducation.edu.np/assets/pathsala_01.jpeg' } },
       },
       {
         '@type': 'FAQPage',
@@ -126,9 +126,9 @@ export default function AustriaScholarshipsPage() {
       {
         '@type': 'BreadcrumbList',
         itemListElement: [
-          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.pathsala.edu.np/' },
-          { '@type': 'ListItem', position: 2, name: 'Scholarships', item: 'https://www.pathsala.edu.np/scholarships/' },
-          { '@type': 'ListItem', position: 3, name: 'Scholarship in Austria for Nepali Students', item: 'https://www.pathsala.edu.np/scholarships/austria-for-nepali-students/' },
+          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.pathshalaeducation.edu.np/' },
+          { '@type': 'ListItem', position: 2, name: 'Scholarships', item: 'https://www.pathshalaeducation.edu.np/scholarships/' },
+          { '@type': 'ListItem', position: 3, name: 'Scholarship in Austria for Nepali Students', item: 'https://www.pathshalaeducation.edu.np/scholarships/austria-for-nepali-students/' },
         ],
       },
     ],

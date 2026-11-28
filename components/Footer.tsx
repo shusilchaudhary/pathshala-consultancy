@@ -36,14 +36,14 @@ const Footer: React.FC = () => {
             <div className="inline-block p-4 rounded-2xl" style={{ background: 'rgba(255,179,0,0.08)', border: '1px solid rgba(255,179,0,0.2)' }}>
               <Image
                 src="/assets/pathsala_01.jpeg"
-                alt="Pathshala Education Consultancy — Pathsala.edu.np"
+                alt="Pathshala Education Consultancy — PathshalaEducation.edu.np"
                 width={96}
                 height={96}
                 className="h-24 w-auto object-contain bg-white rounded-lg px-3"
               />
             </div>
             <p className="text-gray-400 text-sm leading-relaxed">
-              <strong className="text-white">Pathshala Education Consultancy</strong> (Pathsala Educational &amp; Study Abroad Foundation, <span className="text-gray-300">pathsala.edu.np</span>) is a leading consultancy in Nepal for Australia, UK, USA, Canada, Japan &amp; Europe.
+              <strong className="text-white">Pathshala Education Consultancy</strong> (Pathsala Educational &amp; Study Abroad Foundation, <span className="text-gray-300">pathshalaeducation.edu.np</span>) is a leading consultancy in Nepal for Australia, UK, USA, Canada, Japan &amp; Europe.
             </p>
             <div className="flex gap-3">
               <a href="https://www.facebook.com/pathshala.edu.np" target="_blank" rel="noopener noreferrer"
@@ -103,9 +103,6 @@ const Footer: React.FC = () => {
                 { href: '/study-abroad/usa/', label: 'USA' },
                 { href: '/study-abroad/eur/', label: 'Europe Hub' },
                 { href: '/study-abroad/eur/germany/', label: 'Study in Germany' },
-                { href: '/study-abroad/romania/', label: 'Study in Romania' },
-                { href: '/study-abroad/eur/poland/', label: 'Study in Poland' },
-                { href: '/study-abroad/eur/estonia/', label: 'Estonia' },
                 { href: '/study-abroad/jp/', label: 'Japan' },
                 { href: '/study-abroad/nz/', label: 'New Zealand' },
                 { href: '/study-abroad/kr/', label: 'South Korea' },
@@ -155,7 +152,7 @@ const Footer: React.FC = () => {
         {/* Bottom bar */}
         <div className="pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-gray-500 font-medium"
           style={{ borderTop: '1px solid rgba(255,179,0,0.15)' }}>
-          <p>© 2026 Pathshala Education Consultancy (Pathsala.edu.np) — Study Abroad Consultancy &amp; Academic Foundation in Nepal. All rights reserved.</p>
+          <p>© 2026 Pathshala Education Consultancy (PathshalaEducation.edu.np) — Study Abroad Consultancy &amp; Academic Foundation in Nepal. All rights reserved.</p>
           <div className="flex gap-6">
             <Link href="#" prefetch={false} className="hover:text-white transition-colors duration-200">Privacy Policy</Link>
             <Link href="#" prefetch={false} className="hover:text-white transition-colors duration-200">Terms of Service</Link>

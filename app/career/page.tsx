@@ -7,12 +7,12 @@ export const metadata: Metadata = {
   description: 'Join Pathsala Nepal. Open positions: Content Creator, Europe Counsellor. Kathmandu. Apply for study abroad consultancy jobs.',
   keywords: 'education consultancy jobs nepal, study abroad jobs kathmandu, pathsala careers, education counsellor jobs',
   alternates: {
-    canonical: 'https://www.pathsala.edu.np/career/',
+    canonical: 'https://www.pathshalaeducation.edu.np/career/',
   },
   openGraph: {
     title: 'Careers | Pathsala Education Consultancy Nepal',
     description: 'Content Creator & Europe Counsellor openings. Kathmandu-based.',
-    url: 'https://www.pathsala.edu.np/career/',
+    url: 'https://www.pathshalaeducation.edu.np/career/',
   },
 };
 
@@ -22,8 +22,8 @@ const careerSchema = {
     {
       '@type': 'BreadcrumbList',
       itemListElement: [
-        { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.pathsala.edu.np/' },
-        { '@type': 'ListItem', position: 2, name: 'Careers', item: 'https://www.pathsala.edu.np/career/' },
+        { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.pathshalaeducation.edu.np/' },
+        { '@type': 'ListItem', position: 2, name: 'Careers', item: 'https://www.pathshalaeducation.edu.np/career/' },
       ],
     },
     {
@@ -39,7 +39,7 @@ const careerSchema = {
             description: 'Create engaging content for social media, blog, and digital platforms. Develop videos, reels, and written content to showcase study abroad opportunities.',
             datePosted: '2024-01-01',
             employmentType: 'FULL_TIME',
-            hiringOrganization: { '@type': 'Organization', name: 'Pathsala Education Consultancy', url: 'https://www.pathsala.edu.np' },
+            hiringOrganization: { '@type': 'Organization', name: 'Pathsala Education Consultancy', url: 'https://www.pathshalaeducation.edu.np' },
             jobLocation: { '@type': 'Place', address: { '@type': 'PostalAddress', addressLocality: 'Kathmandu', addressCountry: 'NP' } },
           },
         },
@@ -52,7 +52,7 @@ const careerSchema = {
             description: 'Guide students through study abroad options in Europe. Advise on universities, scholarships (DAAD, Erasmus+, Stipendium Hungaricum), visa requirements.',
             datePosted: '2024-01-01',
             employmentType: 'FULL_TIME',
-            hiringOrganization: { '@type': 'Organization', name: 'Pathsala Education Consultancy', url: 'https://www.pathsala.edu.np' },
+            hiringOrganization: { '@type': 'Organization', name: 'Pathsala Education Consultancy', url: 'https://www.pathshalaeducation.edu.np' },
             jobLocation: { '@type': 'Place', address: { '@type': 'PostalAddress', addressLocality: 'Kathmandu', addressCountry: 'NP' } },
           },
         },

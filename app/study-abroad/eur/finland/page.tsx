@@ -17,7 +17,7 @@ export const metadata: Metadata = {
   description: 'Study in Finland from Nepal 2026: tuition €8k–20k/year, living €800–1,200/mo. University scholarships. Helsinki, Tampere, Turku. Work 30 hrs/week. 2-year post-study. Free consultation.',
   keywords: 'study in finland, study in finland from nepal, study in finland without ielts, study in finland cost, study in finland for free, study and work in finland, study bachelor in finland, study in finland consultancy in nepal, study in finland for international students, finland student visa process for nepali students, tuition fees in finland for nepali students 2026, living cost in finland for students from nepal, scholarship in finland for nepali students 2026, post study work permit in finland for nepali students, cheapest universities in finland for international students, study masters in finland for nepali students',
   alternates: {
-    canonical: 'https://www.pathsala.edu.np/study-abroad/eur/finland/',
+    canonical: 'https://www.pathshalaeducation.edu.np/study-abroad/eur/finland/',
   },
   robots: {
     index: true,
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     type: 'article',
-    url: 'https://www.pathsala.edu.np/study-abroad/eur/finland/',
+    url: 'https://www.pathshalaeducation.edu.np/study-abroad/eur/finland/',
     title: 'Study in Finland from Nepal 2026 | Cost, Visa & Scholarships',
     description: 'Complete 2026 guide: study in Finland, tuition, living costs, university scholarships, residence permit. Helsinki, Tampere, Turku. Free consultation for Nepali students.',
     siteName: 'Pathsala Education Consultancy',
@@ -191,8 +191,8 @@ export default function FinlandStudyPage() {
         description: finlandData.description,
         datePublished: '2026-02-17',
         dateModified: '2026-02-17',
-        author: { '@type': 'Organization', name: finlandData.author.name, url: 'https://www.pathsala.edu.np', description: finlandData.author.role },
-        publisher: { '@type': 'Organization', name: 'Pathsala Education Consultancy', logo: { '@type': 'ImageObject', url: 'https://www.pathsala.edu.np/assets/pathsala_01.jpeg' } },
+        author: { '@type': 'Organization', name: finlandData.author.name, url: 'https://www.pathshalaeducation.edu.np', description: finlandData.author.role },
+        publisher: { '@type': 'Organization', name: 'Pathsala Education Consultancy', logo: { '@type': 'ImageObject', url: 'https://www.pathshalaeducation.edu.np/assets/pathsala_01.jpeg' } },
       },
       {
         '@type': 'FAQPage',
@@ -216,23 +216,23 @@ export default function FinlandStudyPage() {
       {
         '@type': 'EducationalOrganization',
         name: 'Pathsala Education Consultancy',
-        url: 'https://www.pathsala.edu.np',
+        url: 'https://www.pathshalaeducation.edu.np',
         description: 'Best education consultancy in Nepal for Finland study abroad',
         knowsAbout: ['Study in Finland from Nepal', 'Enter Finland residence permit', 'VFS Kathmandu Finland', 'studyinfo.fi joint application', 'University of Helsinki Aalto Tampere'],
       },
       {
         '@type': 'BreadcrumbList',
         itemListElement: [
-          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.pathsala.edu.np/' },
-          { '@type': 'ListItem', position: 2, name: 'Study Abroad', item: 'https://www.pathsala.edu.np/study-abroad/' },
-          { '@type': 'ListItem', position: 3, name: 'Europe', item: 'https://www.pathsala.edu.np/study-abroad/eur/' },
-          { '@type': 'ListItem', position: 4, name: 'Finland', item: 'https://www.pathsala.edu.np/study-abroad/eur/finland/' },
+          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.pathshalaeducation.edu.np/' },
+          { '@type': 'ListItem', position: 2, name: 'Study Abroad', item: 'https://www.pathshalaeducation.edu.np/study-abroad/' },
+          { '@type': 'ListItem', position: 3, name: 'Europe', item: 'https://www.pathshalaeducation.edu.np/study-abroad/eur/' },
+          { '@type': 'ListItem', position: 4, name: 'Finland', item: 'https://www.pathshalaeducation.edu.np/study-abroad/eur/finland/' },
         ],
       },
       {
         '@type': 'Organization',
         name: 'Pathsala Education Consultancy',
-        url: 'https://www.pathsala.edu.np',
+        url: 'https://www.pathshalaeducation.edu.np',
         description: 'QEAC certified study abroad consultancy for Nepali students since 2014. Expert guidance for study in Finland from Nepal.',
         areaServed: { '@type': 'Country', name: 'Nepal' },
       },
@@ -705,7 +705,7 @@ export default function FinlandStudyPage() {
               <Phone size={20} /> WhatsApp
             </a>
           </div>
-          <p className="text-sm text-blue-300">Compare: <Link href="/study-abroad/eur/sweden/" className="underline hover:text-white">Sweden</Link> · <Link href="/study-abroad/eur/denmark/" className="underline hover:text-white">Denmark</Link> · <Link href="/study-abroad/eur/netherlands/" className="underline hover:text-white">Netherlands</Link> · <Link href="/study-abroad/eur/germany/" className="underline hover:text-white">Germany</Link> · <Link href="/study-abroad/hungary/" className="underline hover:text-white">Hungary</Link> · <Link href="/study-abroad/eur/poland/" className="underline hover:text-white">Poland</Link> · <Link href="/study-abroad/eur/belgium/" className="underline hover:text-white">Belgium</Link> · <Link href="/study-abroad/romania/" className="underline hover:text-white">Romania</Link> · <Link href="/study-abroad/ireland/" className="underline hover:text-white">Ireland</Link> · <Link href="/study-abroad/uk/" className="underline hover:text-white">UK</Link> · <Link href="/study-abroad/aus/" className="underline hover:text-white">Australia</Link> · <Link href="/study-abroad/can/" className="underline hover:text-white">Canada</Link> · <Link href="/scholarships/" className="underline hover:text-white">Scholarships</Link></p>
+          <p className="text-sm text-blue-300">Compare: <Link href="/study-abroad/eur/sweden/" className="underline hover:text-white">Sweden</Link> · <Link href="/study-abroad/eur/denmark/" className="underline hover:text-white">Denmark</Link> · <Link href="/study-abroad/eur/netherlands/" className="underline hover:text-white">Netherlands</Link> · <Link href="/study-abroad/eur/germany/" className="underline hover:text-white">Germany</Link> · <Link href="/study-abroad/hungary/" className="underline hover:text-white">Hungary</Link> · <Link href="/study-abroad/eur/belgium/" className="underline hover:text-white">Belgium</Link> · <Link href="/study-abroad/ireland/" className="underline hover:text-white">Ireland</Link> · <Link href="/study-abroad/uk/" className="underline hover:text-white">UK</Link> · <Link href="/study-abroad/aus/" className="underline hover:text-white">Australia</Link> · <Link href="/study-abroad/can/" className="underline hover:text-white">Canada</Link> · <Link href="/scholarships/" className="underline hover:text-white">Scholarships</Link></p>
         </div>
       </section>
 
@@ -721,11 +721,7 @@ export default function FinlandStudyPage() {
             {' · '}
             <Link href="/study-abroad/hungary/" className="text-blue-600 font-semibold hover:underline">Hungary</Link>
             {' · '}
-            <Link href="/study-abroad/eur/poland/" className="text-blue-600 font-semibold hover:underline">Poland</Link>
-            {' · '}
             <Link href="/study-abroad/eur/belgium/" className="text-blue-600 font-semibold hover:underline">Belgium</Link>
-            {' · '}
-            <Link href="/study-abroad/romania/" className="text-blue-600 font-semibold hover:underline">Romania</Link>
             {' · '}
             <Link href="/study-abroad/ireland/" className="text-blue-600 font-semibold hover:underline">Ireland</Link>
             {' · '}

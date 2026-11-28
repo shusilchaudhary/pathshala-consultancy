@@ -9,8 +9,8 @@ import { MetadataRoute } from 'next';
 export const dynamic = 'force-static';
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = 'https://www.pathsala.edu.np';
-  const now = new Date('2026-11-25');
+  const baseUrl = 'https://www.pathshalaeducation.edu.np';
+  const now = new Date('2026-11-27');
 
   const corePages = [
     { path: '/', priority: 1.0, freq: 'daily' },
@@ -37,7 +37,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/scholarships/austria-for-nepali-students/',
     '/scholarships/italy-for-nepali-students/',
     '/scholarships/slovakia-for-nepali-students/',
-    '/scholarships/romania-for-nepali-students/',
     '/scholarships/japan-for-nepali-students/',
     '/scholarships/new-zealand-for-nepali-students/',
     '/scholarships/south-korea-for-nepali-students/',
@@ -45,7 +44,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/scholarships/germany/',
     '/scholarships/italy/',
     '/scholarships/norway/',
-    '/scholarships/romania/',
     '/scholarships/slovakia/',
     '/scholarships/usa/',
   ];
@@ -65,7 +63,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/study-abroad/ireland/',
     '/study-abroad/hungary/',
     '/study-abroad/czech-republic/',
-    '/study-abroad/romania/',
   ];
 
   const eurCountryPages = [
@@ -77,14 +74,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/study-abroad/eur/netherlands/',
     '/study-abroad/eur/spain/',
     '/study-abroad/eur/portugal/',
-    '/study-abroad/eur/poland/',
     '/study-abroad/eur/sweden/',
     '/study-abroad/eur/denmark/',
     '/study-abroad/eur/finland/',
     '/study-abroad/eur/switzerland/',
     '/study-abroad/eur/belgium/',
     '/study-abroad/eur/luxembourg/',
-    '/study-abroad/eur/estonia/',
     '/study-abroad/eur/latvia/',
     '/study-abroad/eur/cyprus/',
     '/study-abroad/eur/malta/',

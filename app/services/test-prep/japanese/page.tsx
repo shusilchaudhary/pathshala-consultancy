@@ -26,12 +26,12 @@ export const metadata: Metadata = {
   keywords:
     'Japanese language classes in Nepal, JLPT preparation Nepal, Japanese language course in Nepal, Japanese language institute in Nepal, N5 Japanese course in Nepal, N4 Japanese course Nepal, Japanese language course fee in Nepal, learn Japanese for study in Japan, JLPT exam preparation Nepal, Japanese language training near me, Japanese language for Japan student visa',
   alternates: {
-    canonical: 'https://www.pathsala.edu.np/services/test-prep/japanese/',
+    canonical: 'https://www.pathshalaeducation.edu.np/services/test-prep/japanese/',
   },
   robots: { index: true, follow: true, 'max-snippet': -1, 'max-image-preview': 'large' },
   openGraph: {
     type: 'article',
-    url: 'https://www.pathsala.edu.np/services/test-prep/japanese/',
+    url: 'https://www.pathshalaeducation.edu.np/services/test-prep/japanese/',
     title: 'Japanese Language Classes Nepal | JLPT Preparation – Pathsala',
         description: 'Japanese language classes in Nepal. JLPT preparation Nepal. Free N4 N5 Japanese at Baneshwor by Prajwal sir.',
         siteName: 'Pathsala Education Consultancy',
@@ -166,8 +166,8 @@ export default function JapaneseLanguagePage() {
     '@graph': [
       {
         '@type': 'WebPage',
-        '@id': 'https://www.pathsala.edu.np/services/test-prep/japanese/#webpage',
-        url: 'https://www.pathsala.edu.np/services/test-prep/japanese/',
+        '@id': 'https://www.pathshalaeducation.edu.np/services/test-prep/japanese/#webpage',
+        url: 'https://www.pathshalaeducation.edu.np/services/test-prep/japanese/',
         name: 'Japanese Language Classes in Nepal | JLPT Preparation – Pathsala',
         description: 'Japanese language classes in Nepal. JLPT preparation Nepal. N5–N3. Free N4 N5 at Baneshwor by Prajwal sir.',
         datePublished: '2025-01-15',
@@ -175,7 +175,7 @@ export default function JapaneseLanguagePage() {
         publisher: {
           '@type': 'Organization',
           name: 'Pathsala Education Consultancy',
-          url: 'https://www.pathsala.edu.np',
+          url: 'https://www.pathshalaeducation.edu.np',
         },
       },
       {
@@ -185,7 +185,7 @@ export default function JapaneseLanguagePage() {
         provider: {
           '@type': 'Organization',
           name: 'Pathsala Education Consultancy',
-          url: 'https://www.pathsala.edu.np',
+          url: 'https://www.pathshalaeducation.edu.np',
           telephone: '+9779802377372',
         },
         areaServed: { '@type': 'City', name: 'Kathmandu', containedInPlace: { '@type': 'Country', name: 'Nepal' } },
@@ -193,10 +193,10 @@ export default function JapaneseLanguagePage() {
       },
       {
         '@type': 'LocalBusiness',
-        '@id': 'https://www.pathsala.edu.np/#baneshwor-japanese',
+        '@id': 'https://www.pathshalaeducation.edu.np/#baneshwor-japanese',
         name: 'Pathsala Education Consultancy - Japanese Language Institute in Nepal',
         description: 'Japanese language classes in Nepal. JLPT preparation Nepal. Free N4 N5 at Baneshwor by Prajwal sir.',
-        url: 'https://www.pathsala.edu.np/services/test-prep/japanese/',
+        url: 'https://www.pathshalaeducation.edu.np/services/test-prep/japanese/',
         telephone: '+9779802377372',
         email: 'info@pathsala.edu.np',
         address: {
@@ -236,10 +236,10 @@ export default function JapaneseLanguagePage() {
       {
         '@type': 'BreadcrumbList',
         itemListElement: [
-          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.pathsala.edu.np/' },
-          { '@type': 'ListItem', position: 2, name: 'Services', item: 'https://www.pathsala.edu.np/services/' },
-          { '@type': 'ListItem', position: 3, name: 'Test Prep', item: 'https://www.pathsala.edu.np/services/test-prep/' },
-          { '@type': 'ListItem', position: 4, name: 'Japanese Language', item: 'https://www.pathsala.edu.np/services/test-prep/japanese/' },
+          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.pathshalaeducation.edu.np/' },
+          { '@type': 'ListItem', position: 2, name: 'Services', item: 'https://www.pathshalaeducation.edu.np/services/' },
+          { '@type': 'ListItem', position: 3, name: 'Test Prep', item: 'https://www.pathshalaeducation.edu.np/services/test-prep/' },
+          { '@type': 'ListItem', position: 4, name: 'Japanese Language', item: 'https://www.pathshalaeducation.edu.np/services/test-prep/japanese/' },
         ],
       },
     ],

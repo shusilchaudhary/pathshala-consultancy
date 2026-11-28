@@ -17,7 +17,7 @@ export const metadata: Metadata = {
   description: 'Study in Belgium from Nepal 2026: tuition €835–8,000, living €700–1,250/mo. VFS New Delhi (no visa in Kathmandu). ARES scholarship. Work 650 hrs/yr. 12‑mo post-study. Free consultation Kathmandu.',
   keywords: 'study in belgium, study in belgium from nepal, study in belgium for international students, study in belgium for nepali students, study in belgium from nepal consultancy, study in belgium in english, study in belgium in english bachelor, study master in belgium in english, study nursing in belgium in english, study in belgium without ielts, belgium student visa process for nepali students, tuition fees in belgium for nepali students 2026, living cost in belgium for students from nepal, masters in belgium for nepali students requirements, scholarship in belgium for nepali students 2026, belgium student visa success rate from nepal, cheapest universities in belgium for international students',
   alternates: {
-    canonical: 'https://www.pathsala.edu.np/study-abroad/eur/belgium/',
+    canonical: 'https://www.pathshalaeducation.edu.np/study-abroad/eur/belgium/',
   },
   robots: {
     index: true,
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     type: 'article',
-    url: 'https://www.pathsala.edu.np/study-abroad/eur/belgium/',
+    url: 'https://www.pathshalaeducation.edu.np/study-abroad/eur/belgium/',
     title: 'Study in Belgium from Nepal 2026 | Cost, Visa & Scholarships',
     description: 'Complete 2026 guide: study in Belgium, tuition, living costs, ARES scholarship, work rules. Brussels, Leuven, Ghent. Free consultation for Nepali students.',
     siteName: 'Pathsala Education Consultancy',
@@ -198,8 +198,8 @@ export default function BelgiumStudyPage() {
         description: belgiumData.description,
         datePublished: '2026-02-17',
         dateModified: '2026-02-17',
-        author: { '@type': 'Organization', name: belgiumData.author.name, url: 'https://www.pathsala.edu.np', description: belgiumData.author.role },
-        publisher: { '@type': 'Organization', name: 'Pathsala Education Consultancy', logo: { '@type': 'ImageObject', url: 'https://www.pathsala.edu.np/assets/pathsala_01.jpeg' } },
+        author: { '@type': 'Organization', name: belgiumData.author.name, url: 'https://www.pathshalaeducation.edu.np', description: belgiumData.author.role },
+        publisher: { '@type': 'Organization', name: 'Pathsala Education Consultancy', logo: { '@type': 'ImageObject', url: 'https://www.pathshalaeducation.edu.np/assets/pathsala_01.jpeg' } },
       },
       {
         '@type': 'FAQPage',
@@ -223,16 +223,16 @@ export default function BelgiumStudyPage() {
       {
         '@type': 'BreadcrumbList',
         itemListElement: [
-          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.pathsala.edu.np/' },
-          { '@type': 'ListItem', position: 2, name: 'Study Abroad', item: 'https://www.pathsala.edu.np/study-abroad/' },
-          { '@type': 'ListItem', position: 3, name: 'Europe', item: 'https://www.pathsala.edu.np/study-abroad/eur/' },
-          { '@type': 'ListItem', position: 4, name: 'Belgium', item: 'https://www.pathsala.edu.np/study-abroad/eur/belgium/' },
+          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.pathshalaeducation.edu.np/' },
+          { '@type': 'ListItem', position: 2, name: 'Study Abroad', item: 'https://www.pathshalaeducation.edu.np/study-abroad/' },
+          { '@type': 'ListItem', position: 3, name: 'Europe', item: 'https://www.pathshalaeducation.edu.np/study-abroad/eur/' },
+          { '@type': 'ListItem', position: 4, name: 'Belgium', item: 'https://www.pathshalaeducation.edu.np/study-abroad/eur/belgium/' },
         ],
       },
       {
         '@type': 'EducationalOrganization',
         name: 'Pathsala Education Consultancy',
-        url: 'https://www.pathsala.edu.np',
+        url: 'https://www.pathshalaeducation.edu.np',
         description: 'Best education consultancy in Nepal for Belgium study abroad',
         knowsAbout: ['Study in Belgium from Nepal', 'VFS New Delhi Belgium visa', 'ARES scholarship', 'KU Leuven Ghent', 'Nepal International Clinic Kathmandu'],
       },
@@ -720,7 +720,7 @@ export default function BelgiumStudyPage() {
               <Phone size={20} /> WhatsApp
             </a>
           </div>
-          <p className="text-sm text-blue-300">Compare: <Link href="/study-abroad/eur/netherlands/" className="underline hover:text-white">Netherlands</Link> · <Link href="/study-abroad/eur/germany/" className="underline hover:text-white">Germany</Link> · <Link href="/study-abroad/eur/fr/" className="underline hover:text-white">France</Link> · <Link href="/study-abroad/eur/luxembourg/" className="underline hover:text-white">Luxembourg</Link> · <Link href="/study-abroad/eur/poland/" className="underline hover:text-white">Poland</Link> · <Link href="/study-abroad/hungary/" className="underline hover:text-white">Hungary</Link> · <Link href="/study-abroad/uk/" className="underline hover:text-white">UK</Link> · <Link href="/study-abroad/ireland/" className="underline hover:text-white">Ireland</Link> · <Link href="/study-abroad/aus/" className="underline hover:text-white">Australia</Link> · <Link href="/study-abroad/can/" className="underline hover:text-white">Canada</Link> · <Link href="/scholarships/" className="underline hover:text-white">Scholarships</Link></p>
+          <p className="text-sm text-blue-300">Compare: <Link href="/study-abroad/eur/netherlands/" className="underline hover:text-white">Netherlands</Link> · <Link href="/study-abroad/eur/germany/" className="underline hover:text-white">Germany</Link> · <Link href="/study-abroad/eur/fr/" className="underline hover:text-white">France</Link> · <Link href="/study-abroad/eur/luxembourg/" className="underline hover:text-white">Luxembourg</Link> · <Link href="/study-abroad/hungary/" className="underline hover:text-white">Hungary</Link> · <Link href="/study-abroad/uk/" className="underline hover:text-white">UK</Link> · <Link href="/study-abroad/ireland/" className="underline hover:text-white">Ireland</Link> · <Link href="/study-abroad/aus/" className="underline hover:text-white">Australia</Link> · <Link href="/study-abroad/can/" className="underline hover:text-white">Canada</Link> · <Link href="/scholarships/" className="underline hover:text-white">Scholarships</Link></p>
         </div>
       </section>
 
@@ -736,11 +736,7 @@ export default function BelgiumStudyPage() {
             {' · '}
             <Link href="/study-abroad/eur/luxembourg/" className="text-blue-600 font-semibold hover:underline">Luxembourg</Link>
             {' · '}
-            <Link href="/study-abroad/eur/poland/" className="text-blue-600 font-semibold hover:underline">Poland</Link>
-            {' · '}
             <Link href="/study-abroad/hungary/" className="text-blue-600 font-semibold hover:underline">Hungary</Link>
-            {' · '}
-            <Link href="/study-abroad/romania/" className="text-blue-600 font-semibold hover:underline">Romania</Link>
             {' · '}
             <Link href="/study-abroad/ireland/" className="text-blue-600 font-semibold hover:underline">Ireland</Link>
             {' · '}

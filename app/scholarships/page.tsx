@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   description: 'Scholarships for Nepali students 2026 by Pathshala Education Consultancy (Pathsala Foundation): Chevening UK, Australia Awards, MEXT Japan, KGSP Korea, DAAD Germany & Fulbright USA.',
   keywords: 'pathshala education, pathshala consultancy, pathshala foundation, scholarships for nepali students, study abroad scholarships nepal, chevening scholarship nepal, australia awards nepal, DAAD scholarship nepal, fulbright nepal',
   alternates: {
-    canonical: 'https://www.pathsala.edu.np/scholarships/',
+    canonical: 'https://www.pathshalaeducation.edu.np/scholarships/',
   },
   robots: {
     index: true,
@@ -19,8 +19,8 @@ export const metadata: Metadata = {
   openGraph: {
     type: 'article',
     title: 'Scholarships for Nepali Students 2026 | Germany, Norway, USA, Austria, Italy',
-    description: 'DAAD, Norwegian Quota, Fulbright, OeAD, DSU Italy, Romanian govt. scholarship. Amounts, deadlines, and eligibility for all countries.',
-    url: 'https://www.pathsala.edu.np/scholarships/',
+    description: 'DAAD, Norwegian Quota, Fulbright, OeAD, and DSU Italy scholarships. Amounts, deadlines, and eligibility for Nepali students.',
+    url: 'https://www.pathshalaeducation.edu.np/scholarships/',
     siteName: 'Pathsala Education Consultancy',
     publishedTime: '2026-02-01',
     modifiedTime: '2026-03-07',
@@ -33,17 +33,17 @@ const scholarshipsSchema = {
     {
       '@type': 'Article',
       headline: 'Scholarships for Nepali Students 2026 – Complete Country Guide',
-      description: 'DAAD Germany, Norwegian Quota Scheme, Fulbright USA, OeAD Austria, DSU Italy, Romanian government scholarship. Amounts, deadlines, eligibility.',
+      description: 'DAAD Germany, Norwegian Quota Scheme, Fulbright USA, OeAD Austria, DSU Italy scholarships. Amounts, deadlines, eligibility.',
       datePublished: '2026-02-01',
       dateModified: '2026-03-07',
-      author: { '@type': 'Organization', name: 'Pathsala Education Consultancy', url: 'https://www.pathsala.edu.np' },
-      publisher: { '@type': 'Organization', name: 'Pathsala Education Consultancy', logo: { '@type': 'ImageObject', url: 'https://www.pathsala.edu.np/assets/pathsala_01.jpeg' } },
+      author: { '@type': 'Organization', name: 'Pathsala Education Consultancy', url: 'https://www.pathshalaeducation.edu.np' },
+      publisher: { '@type': 'Organization', name: 'Pathsala Education Consultancy', logo: { '@type': 'ImageObject', url: 'https://www.pathshalaeducation.edu.np/assets/pathsala_01.jpeg' } },
     },
     {
       '@type': 'BreadcrumbList',
       itemListElement: [
-        { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.pathsala.edu.np/' },
-        { '@type': 'ListItem', position: 2, name: 'Scholarships', item: 'https://www.pathsala.edu.np/scholarships/' },
+        { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.pathshalaeducation.edu.np/' },
+        { '@type': 'ListItem', position: 2, name: 'Scholarships', item: 'https://www.pathshalaeducation.edu.np/scholarships/' },
       ],
     },
     {
@@ -54,7 +54,7 @@ const scholarshipsSchema = {
           name: 'What scholarships can Nepali students get for study abroad in 2026?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'Top scholarships for Nepali students in 2026: DAAD (Germany, Master\'s/PhD, up to €1,200/month), Norwegian Quota Scheme (full tuition + NOK 12,000/month), Fulbright USA (full funding, April 30 deadline), OeAD Ernst Mach Austria (research stays, Feb 1 deadline), Italian DSU (€7,000+ cash + tuition waiver), Romanian Government (tuition + accommodation + stipend), Slovak NSP (PhD €1,025/month mobility).',
+            text: 'Top scholarships for Nepali students in 2026: DAAD (Germany, Master\'s/PhD, up to €1,200/month), Norwegian Quota Scheme (full tuition + NOK 12,000/month), Fulbright USA (full funding, April 30 deadline), OeAD Ernst Mach Austria (research stays, Feb 1 deadline), Italian DSU (€7,000+ cash + tuition waiver), Slovak NSP (PhD €1,025/month mobility).',
           },
         },
         {
@@ -62,7 +62,7 @@ const scholarshipsSchema = {
           name: 'Which country scholarship is easiest to get for Nepali students?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'Romania and Italy are relatively more accessible for Nepali students. Romanian Government scholarship (apply March) offers full tuition + accommodation + stipend. Italian DSU covers up to €7,000+ cash for eligible students. Germany DAAD is competitive but prestigious. Norway Quota is selective but fully funded.',
+            text: 'Italy and Germany are widely accessible for eligible Nepali students. Italian DSU covers up to €7,000+ cash plus tuition waiver for qualifying students. Germany DAAD is competitive but prestigious, and public universities charge zero tuition. Norway Quota is selective but fully funded.',
           },
         },
         {
@@ -70,7 +70,7 @@ const scholarshipsSchema = {
           name: 'Does Pathsala help with scholarship applications for Nepali students?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'Yes. Pathsala Education Consultancy (since 2014) provides profile assessment, scholarship matching, application support, SOP/essay guidance, document preparation, and interview coaching for scholarships in Germany, Norway, USA, Austria, Italy, Slovakia, and Romania. Free consultation available in Kathmandu (Baneshwor), Dang, and Itahari.',
+            text: 'Yes. Pathsala Education Consultancy (since 2014) provides profile assessment, scholarship matching, application support, SOP/essay guidance, document preparation, and interview coaching for scholarships in Australia, UK, Canada, USA, Germany, Norway, Austria, Italy, Japan, and South Korea. Free consultation available in Kathmandu (Baneshwor).',
           },
         },
         {
@@ -272,7 +272,7 @@ export default function ScholarshipsPage() {
       <section className="py-16 bg-slate-50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <h2 className="text-3xl font-bold text-[#001F3F] mb-4 text-center">Which Country Scholarship Suits You? – Quick Comparison</h2>
-          <p className="text-gray-600 text-center mb-8 max-w-2xl mx-auto">Compare tuition fees, living costs, flagship scholarships, and work rights across all 7 countries at a glance. All costs converted to NPR for Nepali students.</p>
+          <p className="text-gray-600 text-center mb-8 max-w-2xl mx-auto">Compare tuition fees, living costs, flagship scholarships, and work rights across top Tier-1 countries at a glance. All costs converted to NPR for Nepali students.</p>
           <div className="overflow-x-auto">
             <table className="w-full bg-white rounded-2xl shadow-sm text-sm">
               <thead>
@@ -326,21 +326,13 @@ export default function ScholarshipsPage() {
                   <td className="p-3">20 hrs/week</td>
                   <td className="p-3">Bachelor&apos;s, Master&apos;s, PhD</td>
                 </tr>
-                <tr className="border-b hover:bg-blue-50 transition-colors">
-                  <td className="p-3 font-semibold"><Link href="/scholarships/slovakia-for-nepali-students/" className="text-blue-600 hover:underline">Slovakia</Link></td>
+                <tr className="hover:bg-blue-50 transition-colors">
+                  <td className="p-3 font-semibold rounded-bl-2xl"><Link href="/scholarships/slovakia-for-nepali-students/" className="text-blue-600 hover:underline">Slovakia</Link></td>
                   <td className="p-3">€0–3,500</td>
                   <td className="p-3">€500–800 (~NPR 72k–1.14L)</td>
                   <td className="p-3">NSP: PhD €1,025/mo (mobility)</td>
                   <td className="p-3">20 hrs/week</td>
-                  <td className="p-3">Budget EU education</td>
-                </tr>
-                <tr className="hover:bg-blue-50 transition-colors">
-                  <td className="p-3 font-semibold rounded-bl-2xl"><Link href="/scholarships/romania-for-nepali-students/" className="text-blue-600 hover:underline">Romania</Link></td>
-                  <td className="p-3">€400–9,000</td>
-                  <td className="p-3">~€600 (~NPR 86k)</td>
-                  <td className="p-3">Govt: tuition + dorm + stipend</td>
-                  <td className="p-3">4 hrs/day</td>
-                  <td className="p-3 rounded-br-2xl">Budget, EU entry, Law/IT</td>
+                  <td className="p-3 rounded-br-2xl">Budget EU education</td>
                 </tr>
               </tbody>
             </table>
@@ -356,19 +348,19 @@ export default function ScholarshipsPage() {
           <div className="space-y-6">
             <div className="border-b pb-4">
               <p className="font-semibold text-[#001F3F] mb-2">What scholarships can Nepali students get in 2026?</p>
-              <p className="text-gray-600 text-sm">Top scholarships include: <strong>DAAD</strong> (Germany – up to €1,200/month, Master&apos;s/PhD), <strong>Norwegian Quota Scheme</strong> (full tuition + NOK 12,000/month), <strong>Fulbright</strong> (USA – fully funded, April 30 deadline), <strong>OeAD Ernst Mach</strong> (Austria – research stays, Feb 1 deadline), <strong>Italian DSU</strong> (up to €7,000+ cash + tuition waiver), <strong>Romanian Government</strong> (full tuition + accommodation + stipend), and <strong>Slovak NSP</strong> (PhD €1,025/month mobility). See country pages above for full details.</p>
+              <p className="text-gray-600 text-sm">Top scholarships include: <strong>DAAD</strong> (Germany – up to €1,200/month, Master&apos;s/PhD), <strong>Norwegian Quota Scheme</strong> (full tuition + NOK 12,000/month), <strong>Fulbright</strong> (USA – fully funded, April 30 deadline), <strong>OeAD Ernst Mach</strong> (Austria – research stays, Feb 1 deadline), <strong>Italian DSU</strong> (up to €7,000+ cash + tuition waiver), and <strong>Slovak NSP</strong> (PhD €1,025/month mobility). See country pages above for full details.</p>
             </div>
             <div className="border-b pb-4">
               <p className="font-semibold text-[#001F3F] mb-2">Which country is easiest for Nepali students to get a scholarship?</p>
-              <p className="text-gray-600 text-sm"><strong>Romania and Italy</strong> are generally most accessible. Romania&apos;s government scholarship has a straightforward application (apply by March) requiring a 7/10 minimum grade. Italy&apos;s DSU is income-based and open to all nationalities – Nepal&apos;s low-HDI status makes most Nepali students eligible. <Link href="/scholarships/romania-for-nepali-students/" className="text-blue-600 hover:underline font-medium">Romania</Link> | <Link href="/scholarships/italy-for-nepali-students/" className="text-blue-600 hover:underline font-medium">Italy</Link></p>
+              <p className="text-gray-600 text-sm"><strong>Italy and Germany</strong> are popular choices for cost-effective study. Italy&apos;s DSU is income-based and open to international applicants – Nepal&apos;s eligibility makes many Nepali students qualify, while Germany&apos;s public universities offer zero tuition. <Link href="/scholarships/germany-for-nepali-students/" className="text-blue-600 hover:underline font-medium">Germany</Link> | <Link href="/scholarships/italy-for-nepali-students/" className="text-blue-600 hover:underline font-medium">Italy</Link></p>
             </div>
             <div className="border-b pb-4">
               <p className="font-semibold text-[#001F3F] mb-2">Can I study abroad for free from Nepal?</p>
-              <p className="text-gray-600 text-sm">Yes. Germany&apos;s public universities charge zero tuition fees. Norway&apos;s Quota Scheme covers full tuition + living stipend. Romania&apos;s government scholarship covers tuition + accommodation. Italy&apos;s DSU waives tuition and pays cash. USA graduate assistantships offer full tuition waivers + monthly stipends. Contact Pathsala for personalised scholarship matching based on your academic profile.</p>
+              <p className="text-gray-600 text-sm">Yes. Germany&apos;s public universities charge zero tuition fees. Norway&apos;s Quota Scheme covers full tuition + living stipend. Italy&apos;s DSU waives tuition and pays cash. USA graduate assistantships offer full tuition waivers + monthly stipends. Contact Pathsala for personalised scholarship matching based on your academic profile.</p>
             </div>
             <div className="border-b pb-4">
               <p className="font-semibold text-[#001F3F] mb-2">What GPA is required for study abroad scholarships from Nepal?</p>
-              <p className="text-gray-600 text-sm">Minimum GPA varies: <strong>DAAD Germany</strong>: 60%+ (First Division); <strong>Fulbright USA</strong>: 3.0/4.0 (60%+ equivalent); <strong>BI Presidential Norway</strong>: Grade A (ECTS); <strong>Webster Vienna Austria</strong>: 3.0–3.5/4.0 GPA; <strong>Romanian government</strong>: 7/10 minimum average. Italian DSU is income-based rather than GPA-based.</p>
+              <p className="text-gray-600 text-sm">Minimum GPA varies: <strong>DAAD Germany</strong>: 60%+ (First Division); <strong>Fulbright USA</strong>: 3.0/4.0 (60%+ equivalent); <strong>BI Presidential Norway</strong>: Grade A (ECTS); <strong>Webster Vienna Austria</strong>: 3.0–3.5/4.0 GPA. Italian DSU is income-based rather than GPA-based.</p>
             </div>
             <div>
               <p className="font-semibold text-[#001F3F] mb-2">Does Pathsala help Nepali students with scholarship applications?</p>

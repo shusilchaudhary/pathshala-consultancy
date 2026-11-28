@@ -11,7 +11,7 @@ export const metadata: Metadata = {
   description: 'Online counselling for Nepali students planning study abroad in 2026. Free virtual consultation, profile evaluation, scholarship guidance. Best education consultancy in Kathmandu. Book now.',
   keywords: 'online counselling study abroad nepal, study abroad consultancy kathmandu, free consultation study abroad nepal, virtual counselling nepal students, study abroad counselling online',
   alternates: {
-    canonical: 'https://www.pathsala.edu.np/services/online-counselling/',
+    canonical: 'https://www.pathshalaeducation.edu.np/services/online-counselling/',
   },
   robots: {
     index: true,
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     type: 'article',
-    url: 'https://www.pathsala.edu.np/services/online-counselling/',
+    url: 'https://www.pathshalaeducation.edu.np/services/online-counselling/',
     title: 'Online Counselling for Study Abroad | Free Consultation Nepal - Pathsala',
     description: 'Virtual study abroad counselling for Nepali students. Profile evaluation, scholarship guidance. Free 15-min call. Book now.',
     siteName: 'Pathsala Education Consultancy',
@@ -66,11 +66,11 @@ const pageData = {
     },
     {
       question: 'Does online counselling cover scholarship guidance?',
-      answer: 'Yes. We cover DAAD (Germany), Norwegian Quota, Italian Government, Romanian Government, OeAD (Austria), and university-specific scholarships. We assess your eligibility and suggest where to apply. Scholarship deadlines vary—booking early helps.',
+      answer: 'Yes. We cover DAAD (Germany), Norwegian Quota, Italian Government, OeAD (Austria), and university-specific scholarships. We assess your eligibility and suggest where to apply. Scholarship deadlines vary—booking early helps.',
     },
     {
       question: 'Which countries do you counsel for from Nepal?',
-      answer: 'Australia, UK, USA, Canada, Germany, Norway, Austria, Italy, Romania, Slovakia, Japan, South Korea, New Zealand, and more. We specialise in affordable options (e.g. Germany tuition-free, Italy DSU, Romania government scholarship) for Nepali students.',
+      answer: 'Australia, UK, USA, Canada, Germany, France, Netherlands, Norway, Austria, Italy, Japan, South Korea, New Zealand, and more. We specialise in both Tier-1 destinations and affordable public options (e.g. Germany tuition-free, Italy DSU) for Nepali students.',
     },
     {
       question: 'Is online counselling as effective as in-person?',
@@ -78,7 +78,7 @@ const pageData = {
     },
     {
       question: 'What is the best time to book counselling for 2026 intake?',
-      answer: 'For September/autumn 2026: book by Dec 2025–March 2026. Scholarship deadlines (e.g. DAAD, Romanian Govt) often fall Jan–April. Early counselling helps with test prep (IELTS/PTE), document prep, and application timelines.',
+      answer: 'For September/autumn 2026: book by Dec 2025–March 2026. Scholarship deadlines (e.g. DAAD, Fulbright) often fall Jan–April. Early counselling helps with test prep (IELTS/PTE), document prep, and application timelines.',
     },
     {
       question: 'Do you offer counselling in Nepali?',
@@ -106,8 +106,8 @@ export default function OnlineCounsellingPage() {
         provider: {
           '@type': 'Organization',
           name: 'Pathsala Education Consultancy',
-          url: 'https://www.pathsala.edu.np',
-          logo: 'https://www.pathsala.edu.np/assets/pathsala_01.jpeg',
+          url: 'https://www.pathshalaeducation.edu.np',
+          logo: 'https://www.pathshalaeducation.edu.np/assets/pathsala_01.jpeg',
         },
         areaServed: { '@type': 'Country', name: 'Nepal' },
         serviceType: 'Education Counselling',
@@ -123,9 +123,9 @@ export default function OnlineCounsellingPage() {
       {
         '@type': 'BreadcrumbList',
         itemListElement: [
-          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.pathsala.edu.np/' },
-          { '@type': 'ListItem', position: 2, name: 'Services', item: 'https://www.pathsala.edu.np/services/' },
-          { '@type': 'ListItem', position: 3, name: 'Online Counselling', item: 'https://www.pathsala.edu.np/services/online-counselling/' },
+          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.pathshalaeducation.edu.np/' },
+          { '@type': 'ListItem', position: 2, name: 'Services', item: 'https://www.pathshalaeducation.edu.np/services/' },
+          { '@type': 'ListItem', position: 3, name: 'Online Counselling', item: 'https://www.pathshalaeducation.edu.np/services/online-counselling/' },
         ],
       },
     ],
@@ -171,13 +171,13 @@ export default function OnlineCounsellingPage() {
         <div className="max-w-4xl mx-auto px-4">
           <h2 className="text-lg font-bold text-[#001F3F] mb-4">Quick Answer</h2>
           <p className="text-gray-700 mb-4">
-            <strong>Online counselling for study abroad from Nepal:</strong> Virtual one-on-one sessions with certified counsellors. Free 15–20 min first consultation. Covers profile evaluation, country/course selection, scholarship guidance (DAAD, Norway, Italy, Romania, etc.). Book via website or WhatsApp. Ideal for 2026 intake—book 12–18 months ahead. Parents welcome. Available in Nepali and English. QEAC certified. High visa success for genuine applicants.
+            <strong>Online counselling for study abroad from Nepal:</strong> Virtual one-on-one sessions with certified counsellors. Free 15–20 min first consultation. Covers profile evaluation, country/course selection, scholarship guidance (DAAD, Norway, Italy, Austria, etc.). Book via website or WhatsApp. Ideal for 2026 intake—book 12–18 months ahead. Parents welcome. Available in Nepali and English. QEAC certified. High visa success for genuine applicants.
           </p>
           <h3 className="text-base font-bold text-[#001F3F] mb-2">Key Facts</h3>
           <ul className="text-gray-700 text-sm space-y-1 list-disc list-inside">
             <li>Free first consultation (15–20 min)</li>
             <li>Profile evaluation & destination guidance</li>
-            <li>Scholarship advice (Germany, Norway, Italy, Romania, etc.)</li>
+            <li>Scholarship advice (Germany, Norway, Italy, Austria, etc.)</li>
             <li>Book via /consultation/ or WhatsApp +977 9802377372</li>
             <li>QEAC certified · High visa success for genuine applicants</li>
           </ul>
@@ -214,7 +214,7 @@ export default function OnlineCounsellingPage() {
             { title: 'Profile Evaluation', desc: 'Academic background, test scores, work experience, and goals assessed' },
             { title: 'Destination Guidance', desc: 'Australia, UK, USA, Canada, Germany, Norway, Italy, Japan & more' },
             { title: 'Course Selection', desc: 'Right programme and university based on your profile and budget' },
-            { title: 'Scholarship Advice', desc: 'DAAD, Norwegian Quota, Italian DSU, Romanian Govt, university awards' },
+            { title: 'Scholarship Advice', desc: 'DAAD, Norwegian Quota, Italian DSU, Fulbright, university awards' },
             { title: 'Timeline & Roadmap', desc: 'When to apply, take IELTS/PTE, prepare documents for 2026 intake' },
             { title: 'Visa & Documentation', desc: 'Overview of requirements; full support available via our visa service' },
           ].map((item, i) => (
@@ -277,7 +277,7 @@ export default function OnlineCounsellingPage() {
         <h2 className="text-3xl font-bold text-[#001F3F] mb-6">Who Is Online Counselling For?</h2>
         <ul className="space-y-4 text-gray-700">
           <li className="flex gap-3"><CheckCircle2 className="text-green-600 shrink-0" size={20} /> <span><strong>Nepali students</strong> planning 2026 intake (Bachelor, Master, PhD)</span></li>
-          <li className="flex gap-3"><CheckCircle2 className="text-green-600 shrink-0" size={20} /> <span><strong>Scholarship seekers</strong> targeting Germany, Norway, Italy, Romania, Austria</span></li>
+          <li className="flex gap-3"><CheckCircle2 className="text-green-600 shrink-0" size={20} /> <span><strong>Scholarship seekers</strong> targeting Germany, Norway, Italy, Austria</span></li>
           <li className="flex gap-3"><CheckCircle2 className="text-green-600 shrink-0" size={20} /> <span><strong>Parents</strong> who want to understand costs, visa, and safety</span></li>
           <li className="flex gap-3"><CheckCircle2 className="text-green-600 shrink-0" size={20} /> <span><strong>Students outside Kathmandu</strong> (Pokhara, Biratnagar, etc.) who prefer virtual sessions</span></li>
           <li className="flex gap-3"><CheckCircle2 className="text-green-600 shrink-0" size={20} /> <span><strong>Early planners</strong> (12–18 months before target intake)</span></li>

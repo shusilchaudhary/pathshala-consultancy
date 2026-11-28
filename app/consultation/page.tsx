@@ -12,12 +12,12 @@ export const metadata: Metadata = {
   description: 'Book a free study abroad consultation with Pathshala Education Consultancy (Pathsala Educational & Foundation) in Baneshwor, Kathmandu for Australia, UK, USA, Canada & Europe.',
   keywords: 'pathshala, pathshala education, pathshala consultancy, pathshala foundation, free consultation study abroad nepal, study abroad consultation kathmandu, book consultation pathsala',
   alternates: {
-    canonical: 'https://www.pathsala.edu.np/consultation/',
+    canonical: 'https://www.pathshalaeducation.edu.np/consultation/',
   },
   openGraph: {
     title: 'Free Study Abroad Consultation | Pathshala Education Consultancy',
     description: 'Book free consultation with Pathshala Education (Pathsala) in Baneshwor, Kathmandu. Expert guidance for Australia, UK, USA, Canada & Japan.',
-    url: 'https://www.pathsala.edu.np/consultation/',
+    url: 'https://www.pathshalaeducation.edu.np/consultation/',
   },
 };
 
@@ -27,8 +27,8 @@ const consultationSchema = {
     {
       '@type': 'BreadcrumbList',
       itemListElement: [
-        { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.pathsala.edu.np/' },
-        { '@type': 'ListItem', position: 2, name: 'Book Free Consultation', item: 'https://www.pathsala.edu.np/consultation/' },
+        { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.pathshalaeducation.edu.np/' },
+        { '@type': 'ListItem', position: 2, name: 'Book Free Consultation', item: 'https://www.pathshalaeducation.edu.np/consultation/' },
       ],
     },
     {

@@ -17,13 +17,13 @@ export const metadata: Metadata = {
     'study abroad nepal',
   ],
   alternates: {
-    canonical: 'https://www.pathsala.edu.np/',
+    canonical: 'https://www.pathshalaeducation.edu.np/',
   },
   openGraph: {
     title: 'Pathshala Education Consultancy Nepal | Pathsala Foundation',
     description:
       'Pathshala Education (Pathsala Educational Consultancy & Foundation) in Kathmandu. 1,500+ students placed in Australia, UK, USA, Canada, Japan & Europe.',
-    url: 'https://www.pathsala.edu.np/',
+    url: 'https://www.pathshalaeducation.edu.np/',
   },
 };
 
@@ -32,7 +32,7 @@ const homepageSchema = {
   '@graph': [
     {
       '@type': ['EducationalOrganization', 'Organization'],
-      '@id': 'https://www.pathsala.edu.np/#organization',
+      '@id': 'https://www.pathshalaeducation.edu.np/#organization',
       name: 'Pathshala Education Consultancy',
       alternateName: [
         'Pathsala Education Consultancy',
@@ -43,10 +43,10 @@ const homepageSchema = {
         'Pathshala Foundation',
         'Pathsala',
       ],
-      url: 'https://www.pathsala.edu.np',
-      logo: 'https://www.pathsala.edu.np/assets/pathsala_01.jpeg',
+      url: 'https://www.pathshalaeducation.edu.np',
+      logo: 'https://www.pathshalaeducation.edu.np/assets/pathsala_01.jpeg',
       description:
-        'Pathshala Education Consultancy (pathsala.edu.np) — Nepal study abroad consultancy and academic foundation guidance for Australia, UK, USA, Canada, Japan & Europe.',
+        'Pathshala Education Consultancy (pathshalaeducation.edu.np) — Nepal study abroad consultancy and academic foundation guidance for Australia, UK, USA, Canada, Japan & Europe.',
       address: {
         '@type': 'PostalAddress',
         streetAddress: 'Baneshwor',
@@ -66,7 +66,7 @@ const homepageSchema = {
     },
     {
       '@type': 'LocalBusiness',
-      '@id': 'https://www.pathsala.edu.np/#localbusiness',
+      '@id': 'https://www.pathshalaeducation.edu.np/#localbusiness',
       name: 'Pathshala Education Consultancy',
       alternateName: [
         'Pathsala Education Consultancy',
@@ -74,8 +74,8 @@ const homepageSchema = {
         'Pathshala Consultancy',
         'Pathshala Foundation',
       ],
-      image: 'https://www.pathsala.edu.np/assets/pathsala_01.jpeg',
-      url: 'https://www.pathsala.edu.np',
+      image: 'https://www.pathshalaeducation.edu.np/assets/pathsala_01.jpeg',
+      url: 'https://www.pathshalaeducation.edu.np',
       priceRange: 'Free consultation',
       address: {
         '@type': 'PostalAddress',
@@ -98,8 +98,8 @@ const homepageSchema = {
     },
     {
       '@type': 'WebSite',
-      '@id': 'https://www.pathsala.edu.np/#website',
-      url: 'https://www.pathsala.edu.np',
+      '@id': 'https://www.pathshalaeducation.edu.np/#website',
+      url: 'https://www.pathshalaeducation.edu.np',
       name: 'Pathshala Education Consultancy',
       alternateName: [
         'Pathsala Education Consultancy',
@@ -110,17 +110,17 @@ const homepageSchema = {
       ],
       description:
         'Pathshala Education Consultancy (Pathsala) — Nepal study abroad consultancy and academic foundation guidance. 1,500+ students placed.',
-      publisher: { '@id': 'https://www.pathsala.edu.np/#organization' },
+      publisher: { '@id': 'https://www.pathshalaeducation.edu.np/#organization' },
     },
     {
       '@type': 'FAQPage',
       mainEntity: [
         {
           '@type': 'Question',
-          name: 'Are Pathshala Education, Pathshala Educational Consultancy, Pathshala Foundation, and Pathsala.edu.np the same?',
+          name: 'Are Pathshala Education, Pathshala Educational Consultancy, Pathshala Foundation, and PathshalaEducation.edu.np the same?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'Yes. Pathshala Education Consultancy (commonly searched as Pathshala, Pathshala Education, Pathshala Educational, Pathshala Consultancy, and Pathshala Foundation for study abroad) operates its official website at pathsala.edu.np in Baneshwor, Kathmandu, Nepal.',
+            text: 'Yes. Pathshala Education Consultancy (commonly searched as Pathshala, Pathshala Education, Pathshala Educational, Pathshala Consultancy, and Pathshala Foundation for study abroad) operates its official website at pathshalaeducation.edu.np in Baneshwor, Kathmandu, Nepal.',
           },
         },
         {

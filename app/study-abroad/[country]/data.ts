@@ -139,7 +139,7 @@ export const countryData: Record<string, CountryData> = {
   usa: {
     name: 'USA',
     slug: 'usa',
-    heroImage: '/assets/newyork.jpg',
+    heroImage: '/assets/study_in_usa_01.jpg',
     description: 'The USA offers diverse educational opportunities with world-leading research facilities and flexible curriculum options.',
     metaTitle: 'Study in USA from Nepal 2026 | F1 Visa & STEM OPT Guide',
     metaDescription: 'Study in USA from Nepal 2026. Expert F1 visa guidance, STEM OPT extension, university selection & scholarship assistance. High visa success for genuine applicants.',

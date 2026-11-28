@@ -22,7 +22,7 @@ export const metadata: Metadata = {
   description: 'Study in Italy from Nepal 2026: DSU €7,000+ cash, tuition €1,000–5,000, proof €6,100–7,000. DoV, CIMEA, Italian Embassy Kathmandu. 500+ English programmes. Free consultation Kathmandu.',
   keywords: 'study in italy, study in italy from nepal, study in italy requirements, study in italy scholarships, free study in italy for international students, study in italy for nepali students, study in italy without ielts, why study in italy, study culinary arts in italy, study in italy consultancy in nepal, DSU scholarship Italy, Declaration of Value Italy, Italy student visa Nepal',
   alternates: {
-    canonical: 'https://www.pathsala.edu.np/study-abroad/eur/italy/',
+    canonical: 'https://www.pathshalaeducation.edu.np/study-abroad/eur/italy/',
   },
   robots: {
     index: true,
@@ -32,7 +32,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     type: 'article',
-    url: 'https://www.pathsala.edu.np/study-abroad/eur/italy/',
+    url: 'https://www.pathshalaeducation.edu.np/study-abroad/eur/italy/',
     title: 'Study in Italy from Nepal 2026 | Scholarships, Cost & DSU Guide',
     description: 'Complete 2026 guide: study in Italy, DSU regional scholarships, tuition, living costs, study in Italy without IELTS. Compare with Germany and Spain.',
     siteName: 'Pathsala Education Consultancy',
@@ -194,14 +194,14 @@ export default function ItalyStudyPage() {
         description: italyData.description,
         datePublished: '2026-02-17',
         dateModified: '2026-02-17',
-        author: { '@type': 'Organization', name: italyData.author.name, url: 'https://www.pathsala.edu.np', description: italyData.author.role },
-        publisher: { '@type': 'Organization', name: 'Pathsala Education Consultancy', logo: { '@type': 'ImageObject', url: 'https://www.pathsala.edu.np/assets/pathsala_01.jpeg' } },
+        author: { '@type': 'Organization', name: italyData.author.name, url: 'https://www.pathshalaeducation.edu.np', description: italyData.author.role },
+        publisher: { '@type': 'Organization', name: 'Pathsala Education Consultancy', logo: { '@type': 'ImageObject', url: 'https://www.pathshalaeducation.edu.np/assets/pathsala_01.jpeg' } },
       },
       {
         '@type': 'EducationalOrganization',
         name: 'Pathsala Education Consultancy',
         description: 'Best education consultancy in Nepal for Italy study abroad',
-        url: 'https://www.pathsala.edu.np',
+        url: 'https://www.pathshalaeducation.edu.np',
         knowsAbout: ['Study in Italy from Nepal', 'DSU scholarship', 'Declaration of Value', 'CIMEA', 'Permesso di Soggiorno', 'Study in Italy without IELTS'],
       },
       {
@@ -226,10 +226,10 @@ export default function ItalyStudyPage() {
       {
         '@type': 'BreadcrumbList',
         itemListElement: [
-          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.pathsala.edu.np/' },
-          { '@type': 'ListItem', position: 2, name: 'Study Abroad', item: 'https://www.pathsala.edu.np/study-abroad/' },
-          { '@type': 'ListItem', position: 3, name: 'Europe', item: 'https://www.pathsala.edu.np/study-abroad/eur/' },
-          { '@type': 'ListItem', position: 4, name: 'Italy', item: 'https://www.pathsala.edu.np/study-abroad/eur/italy/' },
+          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.pathshalaeducation.edu.np/' },
+          { '@type': 'ListItem', position: 2, name: 'Study Abroad', item: 'https://www.pathshalaeducation.edu.np/study-abroad/' },
+          { '@type': 'ListItem', position: 3, name: 'Europe', item: 'https://www.pathshalaeducation.edu.np/study-abroad/eur/' },
+          { '@type': 'ListItem', position: 4, name: 'Italy', item: 'https://www.pathshalaeducation.edu.np/study-abroad/eur/italy/' },
         ],
       },
     ],

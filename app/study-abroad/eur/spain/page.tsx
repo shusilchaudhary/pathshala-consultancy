@@ -22,7 +22,7 @@ export const metadata: Metadata = {
   description: 'Study in Spain from Nepal 2026: tuition €2,700–9,300, proof €7,200 (IPREM), TIE visa. 800+ English programmes, 30 hrs work. Spain student visa via New Delhi. Free consultation Kathmandu.',
   keywords: 'study in spain for international student, study in spain from nepal 2026 detail guide, study in spain requirements, cost of studying in spain, study in spain in english, spain student visa, academic percentage require to study in spain, do i need to know spanish to study in spain, cost of studying architecture in spain, high performance computing study in spain',
   alternates: {
-    canonical: 'https://www.pathsala.edu.np/study-abroad/eur/spain/',
+    canonical: 'https://www.pathshalaeducation.edu.np/study-abroad/eur/spain/',
   },
   robots: {
     index: true,
@@ -32,7 +32,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     type: 'article',
-    url: 'https://www.pathsala.edu.np/study-abroad/eur/spain/',
+    url: 'https://www.pathshalaeducation.edu.np/study-abroad/eur/spain/',
     title: 'Study in Spain from Nepal 2026 | Cost, Visa & English Programs',
     description: 'Complete 2026 guide: study in Spain from Nepal, tuition, living costs, Spain student visa, 800+ English programs. Compare with Germany and France.',
     siteName: 'Pathsala Education Consultancy',
@@ -180,14 +180,14 @@ export default function SpainStudyPage() {
         description: spainData.description,
         datePublished: '2026-02-17',
         dateModified: '2026-02-17',
-        author: { '@type': 'Organization', name: spainData.author.name, url: 'https://www.pathsala.edu.np', description: spainData.author.role },
-        publisher: { '@type': 'Organization', name: 'Pathsala Education Consultancy', logo: { '@type': 'ImageObject', url: 'https://www.pathsala.edu.np/assets/pathsala_01.jpeg' } },
+        author: { '@type': 'Organization', name: spainData.author.name, url: 'https://www.pathshalaeducation.edu.np', description: spainData.author.role },
+        publisher: { '@type': 'Organization', name: 'Pathsala Education Consultancy', logo: { '@type': 'ImageObject', url: 'https://www.pathshalaeducation.edu.np/assets/pathsala_01.jpeg' } },
       },
       {
         '@type': 'EducationalOrganization',
         name: 'Pathsala Education Consultancy',
         description: 'Best education consultancy in Nepal for Spain study abroad',
-        url: 'https://www.pathsala.edu.np',
+        url: 'https://www.pathshalaeducation.edu.np',
         knowsAbout: ['Study in Spain from Nepal', 'UNED', 'PCE', 'IPREM', 'TIE', 'Spain student visa', 'Study in Spain in English'],
       },
       {
@@ -212,10 +212,10 @@ export default function SpainStudyPage() {
       {
         '@type': 'BreadcrumbList',
         itemListElement: [
-          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.pathsala.edu.np/' },
-          { '@type': 'ListItem', position: 2, name: 'Study Abroad', item: 'https://www.pathsala.edu.np/study-abroad/' },
-          { '@type': 'ListItem', position: 3, name: 'Europe', item: 'https://www.pathsala.edu.np/study-abroad/eur/' },
-          { '@type': 'ListItem', position: 4, name: 'Spain', item: 'https://www.pathsala.edu.np/study-abroad/eur/spain/' },
+          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.pathshalaeducation.edu.np/' },
+          { '@type': 'ListItem', position: 2, name: 'Study Abroad', item: 'https://www.pathshalaeducation.edu.np/study-abroad/' },
+          { '@type': 'ListItem', position: 3, name: 'Europe', item: 'https://www.pathshalaeducation.edu.np/study-abroad/eur/' },
+          { '@type': 'ListItem', position: 4, name: 'Spain', item: 'https://www.pathshalaeducation.edu.np/study-abroad/eur/spain/' },
         ],
       },
     ],

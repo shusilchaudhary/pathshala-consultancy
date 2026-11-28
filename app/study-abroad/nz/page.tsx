@@ -30,11 +30,11 @@ export const metadata: Metadata = {
     'max-image-preview': 'large',
   },
   alternates: {
-    canonical: 'https://www.pathsala.edu.np/study-abroad/nz/',
+    canonical: 'https://www.pathshalaeducation.edu.np/study-abroad/nz/',
   },
   openGraph: {
     type: 'article',
-    url: 'https://www.pathsala.edu.np/study-abroad/nz/',
+    url: 'https://www.pathshalaeducation.edu.np/study-abroad/nz/',
     title: 'Study in New Zealand from Nepal – 2026 Complete Guide',
     description: 'Complete 2026 guide: NZ visa, cost, IELTS, scholarships. Free consultation in Kathmandu.',
     siteName: 'Pathsala Education Consultancy',
@@ -198,14 +198,14 @@ export default function NewZealandStudyPage() {
         description: 'Complete 2026 guide: NZ visa $850, living NZD $20,000/yr, IELTS, Manaaki Scholarships. For Nepali students. Pathsala Education Consultancy.',
         datePublished: '2024-01-15',
         dateModified: '2026-02-17',
-        author: { '@type': 'Organization', name: 'Pathsala Education Consultancy', url: 'https://www.pathsala.edu.np' },
-        publisher: { '@type': 'Organization', name: 'Pathsala Education Consultancy', logo: { '@type': 'ImageObject', url: 'https://www.pathsala.edu.np/logo.png' } },
+        author: { '@type': 'Organization', name: 'Pathsala Education Consultancy', url: 'https://www.pathshalaeducation.edu.np' },
+        publisher: { '@type': 'Organization', name: 'Pathsala Education Consultancy', logo: { '@type': 'ImageObject', url: 'https://www.pathshalaeducation.edu.np/logo.png' } },
       },
       {
         '@type': 'EducationalOrganization',
         name: 'Pathsala Education Consultancy',
         description: 'Best education consultancy in Nepal for New Zealand study abroad',
-        url: 'https://www.pathsala.edu.np',
+        url: 'https://www.pathshalaeducation.edu.np',
         knowsAbout: ['Study in New Zealand from Nepal', 'NZ student visa', 'Immigration NZ', 'NZQA', 'Manaaki scholarships'],
       },
       {
@@ -219,9 +219,9 @@ export default function NewZealandStudyPage() {
       {
         '@type': 'BreadcrumbList',
         itemListElement: [
-          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.pathsala.edu.np/' },
-          { '@type': 'ListItem', position: 2, name: 'Study Abroad', item: 'https://www.pathsala.edu.np/study-abroad/' },
-          { '@type': 'ListItem', position: 3, name: 'Study in New Zealand', item: 'https://www.pathsala.edu.np/study-abroad/nz/' },
+          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.pathshalaeducation.edu.np/' },
+          { '@type': 'ListItem', position: 2, name: 'Study Abroad', item: 'https://www.pathshalaeducation.edu.np/study-abroad/' },
+          { '@type': 'ListItem', position: 3, name: 'Study in New Zealand', item: 'https://www.pathshalaeducation.edu.np/study-abroad/nz/' },
         ],
       },
       {

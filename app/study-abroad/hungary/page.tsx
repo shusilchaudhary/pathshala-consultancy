@@ -17,7 +17,7 @@ export const metadata: Metadata = {
   description: 'Study in Hungary from Nepal 2026: tuition €1,700–10,800, living €350–700/mo. Honorary Consulate Kathmandu (Jhamsikhel). Stipendium Hungaricum. Work 30 hrs/week. 9‑mo post-study. Free consultation Kathmandu.',
   keywords: 'study in hungary, study in hungary from nepal, study in hungary for international students, study in hungary scholarship, can nepali student afford to study in hungary, cost of studying mechanical engineering in hungary, engineering studies in hungary, how much cost to study in hungary, pros and cons of studying in hungary, reasons to study in hungary, hungary student visa process for nepali students, tuition fees in hungary for nepali students 2026, living cost in hungary for students from nepal, study in hungary without ielts from nepal, stypendium hungaricum scholarship for nepali students, mechanical engineering in hungary for nepali students, nursing study in hungary for international students, hungary student visa success rate from nepal',
   alternates: {
-    canonical: 'https://www.pathsala.edu.np/study-abroad/hungary/',
+    canonical: 'https://www.pathshalaeducation.edu.np/study-abroad/hungary/',
   },
   robots: {
     index: true,
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     type: 'article',
-    url: 'https://www.pathsala.edu.np/study-abroad/hungary/',
+    url: 'https://www.pathshalaeducation.edu.np/study-abroad/hungary/',
     title: 'Study in Hungary from Nepal 2026 | Cost, Visa & Scholarship',
     description: 'Complete 2026 guide: study in Hungary, tuition, living costs, Stipendium Hungaricum, work rules. Budapest, Debrecen. Free consultation for Nepali students.',
     siteName: 'Pathsala Education Consultancy',
@@ -201,8 +201,8 @@ export default function HungaryStudyPage() {
         description: hungaryData.description,
         datePublished: '2026-02-17',
         dateModified: '2026-02-17',
-        author: { '@type': 'Organization', name: hungaryData.author.name, url: 'https://www.pathsala.edu.np', description: hungaryData.author.role },
-        publisher: { '@type': 'Organization', name: 'Pathsala Education Consultancy', logo: { '@type': 'ImageObject', url: 'https://www.pathsala.edu.np/assets/pathsala_01.jpeg' } },
+        author: { '@type': 'Organization', name: hungaryData.author.name, url: 'https://www.pathshalaeducation.edu.np', description: hungaryData.author.role },
+        publisher: { '@type': 'Organization', name: 'Pathsala Education Consultancy', logo: { '@type': 'ImageObject', url: 'https://www.pathshalaeducation.edu.np/assets/pathsala_01.jpeg' } },
       },
       {
         '@type': 'FAQPage',
@@ -226,16 +226,16 @@ export default function HungaryStudyPage() {
       {
         '@type': 'BreadcrumbList',
         itemListElement: [
-          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.pathsala.edu.np/' },
-          { '@type': 'ListItem', position: 2, name: 'Study Abroad', item: 'https://www.pathsala.edu.np/study-abroad/' },
-          { '@type': 'ListItem', position: 3, name: 'Europe', item: 'https://www.pathsala.edu.np/study-abroad/eur/' },
-          { '@type': 'ListItem', position: 4, name: 'Hungary', item: 'https://www.pathsala.edu.np/study-abroad/hungary/' },
+          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.pathshalaeducation.edu.np/' },
+          { '@type': 'ListItem', position: 2, name: 'Study Abroad', item: 'https://www.pathshalaeducation.edu.np/study-abroad/' },
+          { '@type': 'ListItem', position: 3, name: 'Europe', item: 'https://www.pathshalaeducation.edu.np/study-abroad/eur/' },
+          { '@type': 'ListItem', position: 4, name: 'Hungary', item: 'https://www.pathshalaeducation.edu.np/study-abroad/hungary/' },
         ],
       },
       {
         '@type': 'EducationalOrganization',
         name: 'Pathsala Education Consultancy',
-        url: 'https://www.pathsala.edu.np',
+        url: 'https://www.pathshalaeducation.edu.np',
         description: 'Best education consultancy in Nepal for Hungary study abroad',
         knowsAbout: ['Study in Hungary from Nepal', 'Honorary Consulate Kathmandu Jhamsikhel', 'Stipendium Hungaricum', 'BME Semmelweis Szeged', 'Hungary student visa Nepal'],
       },
@@ -344,7 +344,7 @@ export default function HungaryStudyPage() {
       <section className="py-16 max-w-4xl mx-auto px-4">
         <h2 className="text-3xl font-bold text-[#001F3F] mb-6">What Are the Reasons to Study in Hungary?</h2>
         <p className="text-lg text-gray-700 mb-4 font-medium">
-          <strong>Quick answer:</strong> Reasons to study in Hungary: 550+ English programmes, affordable tuition, Stipendium Hungaricum scholarship, work 30 hrs/week, 9-month post-study permit, Schengen access. Budapest and Debrecen. Compare with <Link href="/study-abroad/eur/germany/" className="text-blue-600 hover:underline">Germany</Link>, <Link href="/study-abroad/eur/poland/" className="text-blue-600 hover:underline">Poland</Link>, <Link href="/study-abroad/czech-republic/" className="text-blue-600 hover:underline">Czech Republic</Link>.
+          <strong>Quick answer:</strong> Reasons to study in Hungary: 550+ English programmes, affordable tuition, Stipendium Hungaricum scholarship, work 30 hrs/week, 9-month post-study permit, Schengen access. Budapest and Debrecen. Compare with <Link href="/study-abroad/eur/germany/" className="text-blue-600 hover:underline">Germany</Link>, <Link href="/study-abroad/czech-republic/" className="text-blue-600 hover:underline">Czech Republic</Link>.
         </p>
         <p className="text-gray-700 mb-4">
           Study in Hungary for international students offers strong engineering, medicine, and nursing programmes. Nepali students from Kathmandu, Baneshwor, Lalitpur, and across Nepal choose Hungary for affordable EU education. Mechanical engineering in Hungary for Nepali students at BME is highly regarded; nursing study in Hungary for international students is available at Semmelweis, Szeged, Széchenyi.
@@ -709,7 +709,7 @@ export default function HungaryStudyPage() {
               <Phone size={20} /> WhatsApp
             </a>
           </div>
-          <p className="text-sm text-blue-300">Compare: <Link href="/study-abroad/eur/germany/" className="underline hover:text-white">Germany</Link> · <Link href="/study-abroad/eur/poland/" className="underline hover:text-white">Poland</Link> · <Link href="/study-abroad/czech-republic/" className="underline hover:text-white">Czech Republic</Link> · <Link href="/study-abroad/romania/" className="underline hover:text-white">Romania</Link> · <Link href="/study-abroad/uk/" className="underline hover:text-white">UK</Link> · <Link href="/scholarships/" className="underline hover:text-white">Scholarships</Link></p>
+          <p className="text-sm text-blue-300">Compare: <Link href="/study-abroad/eur/germany/" className="underline hover:text-white">Germany</Link> · <Link href="/study-abroad/czech-republic/" className="underline hover:text-white">Czech Republic</Link> · <Link href="/study-abroad/uk/" className="underline hover:text-white">UK</Link> · <Link href="/scholarships/" className="underline hover:text-white">Scholarships</Link></p>
         </div>
       </section>
 
@@ -719,11 +719,7 @@ export default function HungaryStudyPage() {
           <p className="text-gray-600 mb-4">
             <Link href="/study-abroad/eur/germany/" className="text-blue-600 font-semibold hover:underline">Germany</Link>
             {' · '}
-            <Link href="/study-abroad/eur/poland/" className="text-blue-600 font-semibold hover:underline">Poland</Link>
-            {' · '}
             <Link href="/study-abroad/czech-republic/" className="text-blue-600 font-semibold hover:underline">Czech Republic</Link>
-            {' · '}
-            <Link href="/study-abroad/romania/" className="text-blue-600 font-semibold hover:underline">Romania</Link>
             {' · '}
             <Link href="/study-abroad/eur/italy/" className="text-blue-600 font-semibold hover:underline">Italy</Link>
             {' · '}

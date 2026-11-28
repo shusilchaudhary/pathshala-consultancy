@@ -17,7 +17,7 @@ export const metadata: Metadata = {
   description: 'Study in Denmark from Nepal 2026: tuition DKK 45k–120k/year, living DKK 6.5k–9.5k/mo. Danish Govt scholarship. Copenhagen, Aarhus. Work 20 hrs/week. 6-mo post-study. Free consultation.',
   keywords: 'study in denmark, study in denmark from nepal, total cost to study in denmark from nepal, study in denmark for nepali students, study in denmark consultancy in nepal, study in denmark from nepal consultancy, study and work in denmark, study in denmark cost, study in denmark for free, denmark student visa process for nepali students, tuition fees in denmark for nepali students 2026, living cost in denmark for students from nepal, scholarship in denmark for nepali students 2026, post study work visa in denmark for nepali students, cheapest universities in denmark for international students, study in denmark without ielts from nepal',
   alternates: {
-    canonical: 'https://www.pathsala.edu.np/study-abroad/eur/denmark/',
+    canonical: 'https://www.pathshalaeducation.edu.np/study-abroad/eur/denmark/',
   },
   robots: {
     index: true,
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     type: 'article',
-    url: 'https://www.pathsala.edu.np/study-abroad/eur/denmark/',
+    url: 'https://www.pathshalaeducation.edu.np/study-abroad/eur/denmark/',
     title: 'Study in Denmark from Nepal 2026 | Cost, Visa & Scholarships',
     description: 'Complete 2026 guide: study in Denmark, tuition, living costs, Danish government scholarship, residence permit. Copenhagen, Aarhus. Free consultation for Nepali students.',
     siteName: 'Pathsala Education Consultancy',
@@ -189,8 +189,8 @@ export default function DenmarkStudyPage() {
         description: denmarkData.description,
         datePublished: '2026-02-17',
         dateModified: '2026-02-17',
-        author: { '@type': 'Organization', name: denmarkData.author.name, url: 'https://www.pathsala.edu.np', description: denmarkData.author.role },
-        publisher: { '@type': 'Organization', name: 'Pathsala Education Consultancy', logo: { '@type': 'ImageObject', url: 'https://www.pathsala.edu.np/assets/pathsala_01.jpeg' } },
+        author: { '@type': 'Organization', name: denmarkData.author.name, url: 'https://www.pathshalaeducation.edu.np', description: denmarkData.author.role },
+        publisher: { '@type': 'Organization', name: 'Pathsala Education Consultancy', logo: { '@type': 'ImageObject', url: 'https://www.pathshalaeducation.edu.np/assets/pathsala_01.jpeg' } },
       },
       {
         '@type': 'FAQPage',
@@ -214,23 +214,23 @@ export default function DenmarkStudyPage() {
       {
         '@type': 'EducationalOrganization',
         name: 'Pathsala Education Consultancy',
-        url: 'https://www.pathsala.edu.np',
+        url: 'https://www.pathshalaeducation.edu.np',
         description: 'Best education consultancy in Nepal for Denmark study abroad',
         knowsAbout: ['Study in Denmark from Nepal', 'Danish Government Scholarship', 'VFS Kathmandu Denmark', 'SIRI residence permit', 'Copenhagen Aarhus DTU KU SDU'],
       },
       {
         '@type': 'BreadcrumbList',
         itemListElement: [
-          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.pathsala.edu.np/' },
-          { '@type': 'ListItem', position: 2, name: 'Study Abroad', item: 'https://www.pathsala.edu.np/study-abroad/' },
-          { '@type': 'ListItem', position: 3, name: 'Europe', item: 'https://www.pathsala.edu.np/study-abroad/eur/' },
-          { '@type': 'ListItem', position: 4, name: 'Denmark', item: 'https://www.pathsala.edu.np/study-abroad/eur/denmark/' },
+          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.pathshalaeducation.edu.np/' },
+          { '@type': 'ListItem', position: 2, name: 'Study Abroad', item: 'https://www.pathshalaeducation.edu.np/study-abroad/' },
+          { '@type': 'ListItem', position: 3, name: 'Europe', item: 'https://www.pathshalaeducation.edu.np/study-abroad/eur/' },
+          { '@type': 'ListItem', position: 4, name: 'Denmark', item: 'https://www.pathshalaeducation.edu.np/study-abroad/eur/denmark/' },
         ],
       },
       {
         '@type': 'Organization',
         name: 'Pathsala Education Consultancy',
-        url: 'https://www.pathsala.edu.np',
+        url: 'https://www.pathshalaeducation.edu.np',
         description: 'QEAC certified study abroad consultancy for Nepali students since 2014. Expert guidance for study in Denmark from Nepal.',
         areaServed: { '@type': 'Country', name: 'Nepal' },
       },
@@ -719,11 +719,7 @@ export default function DenmarkStudyPage() {
             {' · '}
             <Link href="/study-abroad/hungary/" className="text-blue-600 font-semibold hover:underline">Hungary</Link>
             {' · '}
-            <Link href="/study-abroad/eur/poland/" className="text-blue-600 font-semibold hover:underline">Poland</Link>
-            {' · '}
             <Link href="/study-abroad/eur/belgium/" className="text-blue-600 font-semibold hover:underline">Belgium</Link>
-            {' · '}
-            <Link href="/study-abroad/romania/" className="text-blue-600 font-semibold hover:underline">Romania</Link>
             {' · '}
             <Link href="/study-abroad/ireland/" className="text-blue-600 font-semibold hover:underline">Ireland</Link>
             {' · '}

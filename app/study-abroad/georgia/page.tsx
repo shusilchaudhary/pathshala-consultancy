@@ -18,7 +18,7 @@ export const metadata: Metadata = {
   description: 'Study in Georgia from Nepal 2026: tuition $2,500–7,000/yr, living $300–500/mo. D3 visa via India. No IELTS. 1-year post-study. Free consultation Kathmandu.',
   keywords: 'study in georgia, study in georgia from nepal, study in georgia for nepali students, georgia student visa process for nepali students, total cost to study in georgia from nepal, living cost in georgia for international students, study in georgia without ielts from nepal, scholarships in georgia for nepali students, cheapest universities in georgia for international students, study medicine in georgia for nepali students, tbilisi state university nepal, georgia study visa 2026, georgia intake deadline 2026',
   alternates: {
-    canonical: 'https://www.pathsala.edu.np/study-abroad/georgia/',
+    canonical: 'https://www.pathshalaeducation.edu.np/study-abroad/georgia/',
   },
   robots: {
     index: true,
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     type: 'article',
-    url: 'https://www.pathsala.edu.np/study-abroad/georgia/',
+    url: 'https://www.pathshalaeducation.edu.np/study-abroad/georgia/',
     title: 'Study in Georgia from Nepal 2026 | Cost, Visa, Universities & Work Guide',
     description: 'Complete 2026 guide: study in Georgia from Nepal, tuition, living costs, D3 visa, post-study work. Tbilisi, Batumi, Kutaisi. Free consultation Kathmandu.',
     siteName: 'Pathsala Education Consultancy',
@@ -209,14 +209,14 @@ export default function GeorgiaStudyPage() {
     '@graph': [
       {
         '@type': 'Article',
-        '@id': 'https://www.pathsala.edu.np/study-abroad/georgia/#article',
+        '@id': 'https://www.pathshalaeducation.edu.np/study-abroad/georgia/#article',
         headline: 'Study in Georgia from Nepal 2026 – Complete Guide',
         description: georgiaData.description,
         datePublished: '2026-03-04',
         dateModified: '2026-03-04',
-        author: { '@type': 'Organization', name: georgiaData.author.name, url: 'https://www.pathsala.edu.np', description: georgiaData.author.role },
-        publisher: { '@type': 'Organization', name: 'Pathsala Education Consultancy', logo: { '@type': 'ImageObject', url: 'https://www.pathsala.edu.np/assets/pathsala_01.jpeg' } },
-        mainEntityOfPage: { '@type': 'WebPage', '@id': 'https://www.pathsala.edu.np/study-abroad/georgia/' },
+        author: { '@type': 'Organization', name: georgiaData.author.name, url: 'https://www.pathshalaeducation.edu.np', description: georgiaData.author.role },
+        publisher: { '@type': 'Organization', name: 'Pathsala Education Consultancy', logo: { '@type': 'ImageObject', url: 'https://www.pathshalaeducation.edu.np/assets/pathsala_01.jpeg' } },
+        mainEntityOfPage: { '@type': 'WebPage', '@id': 'https://www.pathshalaeducation.edu.np/study-abroad/georgia/' },
         keywords: 'Study in Georgia from Nepal, Georgia student visa, Tbilisi State University, D3 visa, Nepali students Georgia',
         speakable: {
           '@type': 'SpeakableSpecification',
@@ -245,23 +245,23 @@ export default function GeorgiaStudyPage() {
       {
         '@type': 'EducationalOrganization',
         name: 'Pathsala Education Consultancy',
-        url: 'https://www.pathsala.edu.np',
+        url: 'https://www.pathshalaeducation.edu.np',
         description: 'Best education consultancy in Nepal for Georgia study abroad',
         knowsAbout: ['Study in Georgia from Nepal', 'Georgia D3 visa', 'Tbilisi State University', 'Tbilisi State Medical University', 'Ilia State University', 'mfa.gov.ge', 'educationingeorgia.ge', 'psh.gov.ge'],
       },
       {
         '@type': 'BreadcrumbList',
         itemListElement: [
-          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.pathsala.edu.np/' },
-          { '@type': 'ListItem', position: 2, name: 'Study Abroad', item: 'https://www.pathsala.edu.np/study-abroad/' },
-          { '@type': 'ListItem', position: 3, name: 'Europe', item: 'https://www.pathsala.edu.np/study-abroad/eur/' },
-          { '@type': 'ListItem', position: 4, name: 'Georgia', item: 'https://www.pathsala.edu.np/study-abroad/georgia/' },
+          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.pathshalaeducation.edu.np/' },
+          { '@type': 'ListItem', position: 2, name: 'Study Abroad', item: 'https://www.pathshalaeducation.edu.np/study-abroad/' },
+          { '@type': 'ListItem', position: 3, name: 'Europe', item: 'https://www.pathshalaeducation.edu.np/study-abroad/eur/' },
+          { '@type': 'ListItem', position: 4, name: 'Georgia', item: 'https://www.pathshalaeducation.edu.np/study-abroad/georgia/' },
         ],
       },
       {
         '@type': 'Organization',
         name: 'Pathsala Education Consultancy',
-        url: 'https://www.pathsala.edu.np',
+        url: 'https://www.pathshalaeducation.edu.np',
         description: 'QEAC & PIER certified study abroad consultancy for Nepali students since 2014. Expert guidance for study in Georgia from Nepal.',
         areaServed: { '@type': 'Country', name: 'Nepal' },
       },
@@ -370,10 +370,10 @@ export default function GeorgiaStudyPage() {
       <section className="py-16 max-w-4xl mx-auto px-4">
         <h2 className="text-3xl font-bold text-[#001F3F] mb-6">Why Study in Georgia for Nepali Students?</h2>
         <p className="text-lg text-gray-700 mb-4 font-medium">
-          <strong>Quick answer:</strong> Study in Georgia offers affordable tuition, low living costs, no IELTS at most universities, fast visa (10–30 days), and WHO/UNESCO-recognized degrees. Tbilisi, Batumi. Compare with <Link href="/study-abroad/romania/" className="text-blue-600 hover:underline">Romania</Link>, <Link href="/study-abroad/eur/cyprus/" className="text-blue-600 hover:underline">Cyprus</Link>.
+          <strong>Quick answer:</strong> Study in Georgia offers affordable tuition, low living costs, no IELTS at most universities, fast visa (10–30 days), and WHO/UNESCO-recognized degrees. Tbilisi, Batumi. Compare with <Link href="/study-abroad/eur/cyprus/" className="text-blue-600 hover:underline">Cyprus</Link>.
         </p>
         <p className="text-gray-700 mb-4">
-          Study in Georgia for international students attracts those seeking quality education at lower cost. Nepali students from Kathmandu, Lalitpur, Pokhara choose Georgia for medicine, business, IT, and tourism. Gateway between Europe and Asia; hospitable culture; safe environment. Part of <Link href="/study-abroad/eur/" className="text-blue-600 hover:underline">Study in Europe</Link>—compare with <Link href="/study-abroad/romania/" className="text-blue-600 hover:underline">Romania</Link>, <Link href="/study-abroad/hungary/" className="text-blue-600 hover:underline">Hungary</Link>, and <Link href="/study-abroad/eur/cyprus/" className="text-blue-600 hover:underline">Cyprus</Link> for similar affordability.
+          Study in Georgia for international students attracts those seeking quality education at lower cost. Nepali students from Kathmandu, Lalitpur, Pokhara choose Georgia for medicine, business, IT, and tourism. Gateway between Europe and Asia; hospitable culture; safe environment. Part of <Link href="/study-abroad/eur/" className="text-blue-600 hover:underline">Study in Europe</Link>—compare with <Link href="/study-abroad/hungary/" className="text-blue-600 hover:underline">Hungary</Link>, and <Link href="/study-abroad/eur/cyprus/" className="text-blue-600 hover:underline">Cyprus</Link> for similar affordability.
         </p>
       </section>
 
@@ -729,7 +729,7 @@ export default function GeorgiaStudyPage() {
         <div className="max-w-7xl mx-auto px-4">
           <h2 className="text-3xl font-bold text-[#001F3F] mb-8 text-center">Study in Georgia vs Romania – 2026</h2>
           <p className="text-center text-gray-600 mb-6 max-w-2xl mx-auto">
-            Both affordable for Nepali students. Georgia: no IELTS (most), visa via India. Romania: embassy/Kathmandu, MBBS, pilot. Compare with <Link href="/study-abroad/romania/" className="text-blue-600 hover:underline">Romania</Link>.
+            Both affordable for Nepali students. Georgia: no IELTS (most), visa via India. Romania: embassy/Kathmandu, MBBS, pilot. Explore our study abroad guides.
           </p>
           <div className="overflow-x-auto">
             <table className="w-full bg-white rounded-xl shadow-sm">
@@ -787,7 +787,7 @@ export default function GeorgiaStudyPage() {
             </a>
           </div>
           <p className="text-sm text-blue-300">
-            Compare: <Link href="/study-abroad/romania/" className="underline hover:text-white">Romania</Link> · <Link href="/study-abroad/eur/cyprus/" className="underline hover:text-white">Cyprus</Link> · <Link href="/study-abroad/eur/malta/" className="underline hover:text-white">Malta</Link> · <Link href="/study-abroad/hungary/" className="underline hover:text-white">Hungary</Link> · <Link href="/study-abroad/eur/poland/" className="underline hover:text-white">Poland</Link> · <Link href="/scholarships/" className="underline hover:text-white">Scholarships</Link>
+            Compare: <Link href="/study-abroad/eur/cyprus/" className="underline hover:text-white">Cyprus</Link> · <Link href="/study-abroad/eur/malta/" className="underline hover:text-white">Malta</Link> · <Link href="/study-abroad/hungary/" className="underline hover:text-white">Hungary</Link> · <Link href="/scholarships/" className="underline hover:text-white">Scholarships</Link>
           </p>
         </div>
       </section>

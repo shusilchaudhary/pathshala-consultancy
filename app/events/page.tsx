@@ -11,8 +11,8 @@ const eventsSchema = {
     {
       '@type': 'BreadcrumbList',
       itemListElement: [
-        { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.pathsala.edu.np/' },
-        { '@type': 'ListItem', position: 2, name: 'Events', item: 'https://www.pathsala.edu.np/events/' },
+        { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.pathshalaeducation.edu.np/' },
+        { '@type': 'ListItem', position: 2, name: 'Events', item: 'https://www.pathshalaeducation.edu.np/events/' },
       ],
     },
     {

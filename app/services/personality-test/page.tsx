@@ -11,12 +11,12 @@ export const metadata: Metadata = {
   description: 'Personality test for Nepali students to discover best course and country for study abroad. Career assessment Nepal, study abroad career guidance. Free consultation. Top 5 education consultancy.',
   keywords: 'personality test for nepali students, career assessment nepal, best course after +2 nepal, study abroad career guidance, career counselling nepal, best course after 12 nepal',
   alternates: {
-    canonical: 'https://www.pathsala.edu.np/services/personality-test/',
+    canonical: 'https://www.pathshalaeducation.edu.np/services/personality-test/',
   },
   robots: { index: true, follow: true, 'max-snippet': -1, 'max-image-preview': 'large' },
   openGraph: {
     type: 'article',
-    url: 'https://www.pathsala.edu.np/services/personality-test/',
+    url: 'https://www.pathshalaeducation.edu.np/services/personality-test/',
     title: 'Personality Test for Nepali Students | Career & Course Guidance - Pathsala',
     description: 'Discover your best course and country for study abroad. Career assessment for +2 and bachelor graduates in Nepal.',
     siteName: 'Pathsala Education Consultancy',
@@ -108,7 +108,7 @@ export default function PersonalityTestPage() {
         provider: {
           '@type': 'Organization',
           name: 'Pathsala Education Consultancy',
-          url: 'https://www.pathsala.edu.np',
+          url: 'https://www.pathshalaeducation.edu.np',
           address: { '@type': 'PostalAddress', addressLocality: 'Kathmandu', addressCountry: 'NP' },
           telephone: '+9779802377372',
         },
@@ -126,9 +126,9 @@ export default function PersonalityTestPage() {
       {
         '@type': 'BreadcrumbList',
         itemListElement: [
-          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.pathsala.edu.np/' },
-          { '@type': 'ListItem', position: 2, name: 'Services', item: 'https://www.pathsala.edu.np/services/' },
-          { '@type': 'ListItem', position: 3, name: 'Personality Test', item: 'https://www.pathsala.edu.np/services/personality-test/' },
+          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.pathshalaeducation.edu.np/' },
+          { '@type': 'ListItem', position: 2, name: 'Services', item: 'https://www.pathshalaeducation.edu.np/services/' },
+          { '@type': 'ListItem', position: 3, name: 'Personality Test', item: 'https://www.pathshalaeducation.edu.np/services/personality-test/' },
         ],
       },
     ],

@@ -2,10 +2,11 @@
   RewriteEngine On
   RewriteBase /
 
-  # Enforce HTTPS and canonical www.pathsala.edu.np host
+  # Enforce HTTPS and canonical www.pathshalaeducation.edu.np host
   RewriteCond %{HTTPS} !=on [OR]
-  RewriteCond %{HTTP_HOST} ^pathsala\.edu\.np$ [NC]
-  RewriteRule ^(.*)$ https://www.pathsala.edu.np/$1 [R=301,L]
+  RewriteCond %{HTTP_HOST} ^pathshalaeducation\.edu\.np$ [NC,OR]
+  RewriteCond %{HTTP_HOST} ^(www\.)?pathsala\.edu\.np$ [NC]
+  RewriteRule ^(.*)$ https://www.pathshalaeducation.edu.np/$1 [R=301,L]
 
   # Serve existing static files (including sitemap.xml, robots.txt, llms.txt, assets)
   RewriteCond %{REQUEST_FILENAME} -f

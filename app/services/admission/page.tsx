@@ -11,7 +11,7 @@ export const metadata: Metadata = {
   description: 'Admission consultancy in Nepal for study abroad. End-to-end university application support: shortlisting, SOP, LOR, scholarship guidance. Best admission process for Nepali students 2026. Book free consultation.',
   keywords: 'admission consultancy nepal, study abroad admission process nepal, university admission guidance nepali students, admission counselling nepal 2026, study abroad admission consultancy kathmandu',
   alternates: {
-    canonical: 'https://www.pathsala.edu.np/services/admission/',
+    canonical: 'https://www.pathshalaeducation.edu.np/services/admission/',
   },
   robots: {
     index: true,
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     type: 'article',
-    url: 'https://www.pathsala.edu.np/services/admission/',
+    url: 'https://www.pathshalaeducation.edu.np/services/admission/',
     title: 'Admission Counselling for Study Abroad | Nepal University Application - Pathsala',
     description: 'End-to-end admission support for Nepali students. University shortlisting, SOP/LOR, scholarship advisory. high visa success for genuine applicants. Book now.',
     siteName: 'Pathsala Education Consultancy',
@@ -75,7 +75,7 @@ const pageData = {
     },
     {
       question: 'Does admission counselling include scholarship guidance?',
-      answer: 'Yes. Our admission service includes scholarship advisory. We identify DAAD (Germany), Norwegian Quota, Italian DSU, Romanian Government, OeAD (Austria), university-specific awards, and partial scholarships. We assess your eligibility and help you apply alongside your main application. Scholarship deadlines often differ from admission deadlines—early planning helps.',
+      answer: 'Yes. Our admission service includes scholarship advisory. We identify DAAD (Germany), Norwegian Quota, Italian DSU, OeAD (Austria), university-specific awards, and partial scholarships. We assess your eligibility and help you apply alongside your main application. Scholarship deadlines often differ from admission deadlines—early planning helps.',
     },
     {
       question: 'How does visa coordination work with admission services?',
@@ -83,7 +83,7 @@ const pageData = {
     },
     {
       question: 'Which countries do you support for university admission from Nepal?',
-      answer: 'Australia, UK, USA, Canada, Germany, Norway, Austria, Italy, Romania, Slovakia, Japan, South Korea, New Zealand, and more. We specialise in both traditional destinations (AU/UK/USA/CA) and affordable options (Germany tuition-free, Italy DSU, Romania government scholarship) for Nepali students planning 2026 intake.',
+      answer: 'Australia, UK, USA, Canada, Germany, France, Netherlands, Norway, Austria, Italy, Japan, South Korea, New Zealand, and more. We specialise in both traditional destinations (AU/UK/USA/CA) and affordable options (Germany tuition-free, Italy DSU, France) for Nepali students planning 2026 intake.',
     },
     {
       question: 'What documents are needed for university admission abroad?',
@@ -123,8 +123,8 @@ export default function AdmissionPage() {
         provider: {
           '@type': 'Organization',
           name: 'Pathsala Education Consultancy',
-          url: 'https://www.pathsala.edu.np',
-          logo: 'https://www.pathsala.edu.np/assets/pathsala_01.jpeg',
+          url: 'https://www.pathshalaeducation.edu.np',
+          logo: 'https://www.pathshalaeducation.edu.np/assets/pathsala_01.jpeg',
         },
         areaServed: { '@type': 'Country', name: 'Nepal' },
         serviceType: 'University Admission Counselling',
@@ -140,9 +140,9 @@ export default function AdmissionPage() {
       {
         '@type': 'BreadcrumbList',
         itemListElement: [
-          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.pathsala.edu.np/' },
-          { '@type': 'ListItem', position: 2, name: 'Services', item: 'https://www.pathsala.edu.np/services/' },
-          { '@type': 'ListItem', position: 3, name: 'Admission Counselling', item: 'https://www.pathsala.edu.np/services/admission/' },
+          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.pathshalaeducation.edu.np/' },
+          { '@type': 'ListItem', position: 2, name: 'Services', item: 'https://www.pathshalaeducation.edu.np/services/' },
+          { '@type': 'ListItem', position: 3, name: 'Admission Counselling', item: 'https://www.pathshalaeducation.edu.np/services/admission/' },
         ],
       },
     ],
@@ -194,7 +194,7 @@ export default function AdmissionPage() {
           <ul className="text-gray-700 text-sm space-y-1 list-disc list-inside">
             <li>Profile evaluation and university shortlisting</li>
             <li>SOP, LOR, transcript review and guidance</li>
-            <li>Scholarship advisory (DAAD, Norway, Italy, Romania, etc.)</li>
+            <li>Scholarship advisory (DAAD, Norway, Italy, Austria, etc.)</li>
             <li>Visa coordination with our visa team</li>
             <li>Australia, UK, USA, Canada, Europe, Japan, and more</li>
           </ul>
@@ -256,7 +256,7 @@ export default function AdmissionPage() {
             ))}
           </div>
           <p className="text-sm text-gray-600 mt-4">
-            We also support Norway, Austria, Italy, Romania, Slovakia, South Korea, New Zealand, and more. <Link href="/study-abroad/" className="text-blue-600 hover:underline">Explore study abroad destinations</Link>.
+            We also support Norway, Austria, Italy, France, Netherlands, South Korea, New Zealand, and more. <Link href="/study-abroad/" className="text-blue-600 hover:underline">Explore study abroad destinations</Link>.
           </p>
         </div>
       </section>
@@ -268,7 +268,7 @@ export default function AdmissionPage() {
           Our admission service includes scholarship guidance. We identify government and university scholarships that match your profile:
         </p>
         <ul className="space-y-3 text-gray-700">
-          {['DAAD (Germany)', 'Norwegian Quota Scheme', 'Italian Government DSU', 'Romanian Government Scholarship', 'OeAD (Austria)', 'University-specific awards (partial/full)'].map((item, i) => (
+          {['DAAD (Germany)', 'Norwegian Quota Scheme', 'Italian Government DSU', 'Fulbright / Merit Awards (USA)', 'OeAD (Austria)', 'University-specific awards (partial/full)'].map((item, i) => (
             <li key={i} className="flex gap-3">
               <CheckCircle2 className="text-green-600 shrink-0 mt-0.5" size={20} />
               {item}
@@ -316,7 +316,7 @@ export default function AdmissionPage() {
         <h2 className="text-3xl font-bold text-[#001F3F] mb-6">Who Is Admission Counselling For?</h2>
         <ul className="space-y-4 text-gray-700">
           <li className="flex gap-3"><CheckCircle2 className="text-green-600 shrink-0" size={20} /> <span><strong>Nepali students</strong> planning 2026 intake (Bachelor, Master, PhD, Diploma)</span></li>
-          <li className="flex gap-3"><CheckCircle2 className="text-green-600 shrink-0" size={20} /> <span><strong>Scholarship applicants</strong> targeting Germany, Norway, Italy, Romania, Austria</span></li>
+          <li className="flex gap-3"><CheckCircle2 className="text-green-600 shrink-0" size={20} /> <span><strong>Scholarship applicants</strong> targeting Germany, Norway, Italy, Austria</span></li>
           <li className="flex gap-3"><CheckCircle2 className="text-green-600 shrink-0" size={20} /> <span><strong>Parents</strong> who want professional guidance for their child&apos;s university applications</span></li>
           <li className="flex gap-3"><CheckCircle2 className="text-green-600 shrink-0" size={20} /> <span><strong>First-time applicants</strong> unsure about SOP, LOR, deadlines, or country selection</span></li>
           <li className="flex gap-3"><CheckCircle2 className="text-green-600 shrink-0" size={20} /> <span><strong>Career changers</strong> exploring postgraduate options abroad</span></li>

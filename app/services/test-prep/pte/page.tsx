@@ -25,12 +25,12 @@ export const metadata: Metadata = {
   keywords:
     'PTE preparation classes in Nepal, best PTE institute in Kathmandu, PTE course fee in Nepal, PTE preparation near me, how to score 79+ in PTE, PTE vs IELTS which is easier, PTE exam booking Nepal, PTE result time in Nepal, AI scoring PTE practice, PTE mock test free Nepal, PTE for Australia PR from Nepal, computer-based English test Nepal, PTE speaking tips Nepal, how to prepare PTE in 2 weeks, PTE exam format 2026',
   alternates: {
-    canonical: 'https://www.pathsala.edu.np/services/test-prep/pte/',
+    canonical: 'https://www.pathshalaeducation.edu.np/services/test-prep/pte/',
   },
   robots: { index: true, follow: true, 'max-snippet': -1, 'max-image-preview': 'large' },
   openGraph: {
     type: 'article',
-    url: 'https://www.pathsala.edu.np/services/test-prep/pte/',
+    url: 'https://www.pathshalaeducation.edu.np/services/test-prep/pte/',
     title: 'PTE Preparation Nepal | Best PTE Institute Kathmandu - Pathsala',
     description:
       'PTE preparation classes in Nepal. Best PTE institute in Kathmandu. AI scoring practice, mock tests. PTE for Australia PR.',
@@ -231,8 +231,8 @@ export default function PTEPrepPage() {
     '@graph': [
       {
         '@type': 'WebPage',
-        '@id': 'https://www.pathsala.edu.np/services/test-prep/pte/#webpage',
-        url: 'https://www.pathsala.edu.np/services/test-prep/pte/',
+        '@id': 'https://www.pathshalaeducation.edu.np/services/test-prep/pte/#webpage',
+        url: 'https://www.pathshalaeducation.edu.np/services/test-prep/pte/',
         name: 'PTE Preparation Classes in Nepal | Best PTE Institute in Kathmandu - Pathsala',
         description: 'Best PTE institute in Kathmandu. PTE preparation classes in Nepal. Score 79+ for Australia PR. AI scoring, mock tests, 4-phase training.',
         datePublished: '2025-01-15',
@@ -240,7 +240,7 @@ export default function PTEPrepPage() {
         publisher: {
           '@type': 'Organization',
           name: 'Pathsala Education Consultancy',
-          url: 'https://www.pathsala.edu.np',
+          url: 'https://www.pathshalaeducation.edu.np',
         },
       },
       {
@@ -251,7 +251,7 @@ export default function PTEPrepPage() {
         provider: {
           '@type': 'Organization',
           name: 'Pathsala Education Consultancy',
-          url: 'https://www.pathsala.edu.np',
+          url: 'https://www.pathshalaeducation.edu.np',
           telephone: '+9779802377372',
         },
         areaServed: [
@@ -263,11 +263,11 @@ export default function PTEPrepPage() {
       },
       {
         '@type': 'LocalBusiness',
-        '@id': 'https://www.pathsala.edu.np/#baneshwor',
+        '@id': 'https://www.pathshalaeducation.edu.np/#baneshwor',
         name: 'Pathsala Education Consultancy - Best PTE Institute in Kathmandu',
         description:
           'PTE preparation classes in Nepal. Best PTE institute in Kathmandu. PTE course fee in Nepal. PTE preparation near me. PTE for Australia PR from Nepal.',
-        url: 'https://www.pathsala.edu.np/services/test-prep/pte/',
+        url: 'https://www.pathshalaeducation.edu.np/services/test-prep/pte/',
         telephone: '+9779802377372',
         email: 'info@pathsala.edu.np',
         address: [
@@ -315,10 +315,10 @@ export default function PTEPrepPage() {
       {
         '@type': 'BreadcrumbList',
         itemListElement: [
-          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.pathsala.edu.np/' },
-          { '@type': 'ListItem', position: 2, name: 'Services', item: 'https://www.pathsala.edu.np/services/' },
-          { '@type': 'ListItem', position: 3, name: 'Test Prep', item: 'https://www.pathsala.edu.np/services/test-prep/' },
-          { '@type': 'ListItem', position: 4, name: 'PTE Preparation', item: 'https://www.pathsala.edu.np/services/test-prep/pte/' },
+          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.pathshalaeducation.edu.np/' },
+          { '@type': 'ListItem', position: 2, name: 'Services', item: 'https://www.pathshalaeducation.edu.np/services/' },
+          { '@type': 'ListItem', position: 3, name: 'Test Prep', item: 'https://www.pathshalaeducation.edu.np/services/test-prep/' },
+          { '@type': 'ListItem', position: 4, name: 'PTE Preparation', item: 'https://www.pathshalaeducation.edu.np/services/test-prep/pte/' },
         ],
       },
     ],

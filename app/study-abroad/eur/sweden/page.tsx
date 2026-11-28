@@ -17,7 +17,7 @@ export const metadata: Metadata = {
   description: 'Study in Sweden from Nepal 2026: tuition SEK 80k–295k/year, living SEK 8k–12k/mo. Swedish Institute scholarship. Stockholm, Lund, Gothenburg. 12-month post-study. Free consultation.',
   keywords: 'study in sweden, study in sweden from nepal, study in sweden for international students, study in sweden masters, study in sweden scholarships, study in sweden without ielts, can i study nursing in english in sweden, study and work in sweden, study in sweden cost, study in sweden for free, sweden student visa process for nepali students, tuition fees in sweden for nepali students 2026, living cost in sweden for students from nepal, sweden institute scholarship for nepali students, post study work permit in sweden for nepali students, cheapest universities in sweden for international students',
   alternates: {
-    canonical: 'https://www.pathsala.edu.np/study-abroad/eur/sweden/',
+    canonical: 'https://www.pathshalaeducation.edu.np/study-abroad/eur/sweden/',
   },
   robots: {
     index: true,
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     type: 'article',
-    url: 'https://www.pathsala.edu.np/study-abroad/eur/sweden/',
+    url: 'https://www.pathshalaeducation.edu.np/study-abroad/eur/sweden/',
     title: 'Study in Sweden from Nepal 2026 | Cost, Visa & Scholarships',
     description: 'Complete 2026 guide: study in Sweden, tuition, living costs, Swedish Institute scholarship, residence permit. Stockholm, Lund, Gothenburg. Free consultation for Nepali students.',
     siteName: 'Pathsala Education Consultancy',
@@ -195,8 +195,8 @@ export default function SwedenStudyPage() {
         description: swedenData.description,
         datePublished: '2026-02-17',
         dateModified: '2026-02-17',
-        author: { '@type': 'Organization', name: swedenData.author.name, url: 'https://www.pathsala.edu.np', description: swedenData.author.role },
-        publisher: { '@type': 'Organization', name: 'Pathsala Education Consultancy', logo: { '@type': 'ImageObject', url: 'https://www.pathsala.edu.np/assets/pathsala_01.jpeg' } },
+        author: { '@type': 'Organization', name: swedenData.author.name, url: 'https://www.pathshalaeducation.edu.np', description: swedenData.author.role },
+        publisher: { '@type': 'Organization', name: 'Pathsala Education Consultancy', logo: { '@type': 'ImageObject', url: 'https://www.pathshalaeducation.edu.np/assets/pathsala_01.jpeg' } },
       },
       {
         '@type': 'FAQPage',
@@ -220,23 +220,23 @@ export default function SwedenStudyPage() {
       {
         '@type': 'EducationalOrganization',
         name: 'Pathsala Education Consultancy',
-        url: 'https://www.pathsala.edu.np',
+        url: 'https://www.pathshalaeducation.edu.np',
         description: 'Best education consultancy in Nepal for Sweden study abroad',
         knowsAbout: ['Study in Sweden from Nepal', 'Swedish Institute SISGP scholarship', 'universityadmissions.se', 'Sweden residence permit Nepali students', 'KTH Lund Uppsala Stockholm'],
       },
       {
         '@type': 'BreadcrumbList',
         itemListElement: [
-          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.pathsala.edu.np/' },
-          { '@type': 'ListItem', position: 2, name: 'Study Abroad', item: 'https://www.pathsala.edu.np/study-abroad/' },
-          { '@type': 'ListItem', position: 3, name: 'Europe', item: 'https://www.pathsala.edu.np/study-abroad/eur/' },
-          { '@type': 'ListItem', position: 4, name: 'Sweden', item: 'https://www.pathsala.edu.np/study-abroad/eur/sweden/' },
+          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.pathshalaeducation.edu.np/' },
+          { '@type': 'ListItem', position: 2, name: 'Study Abroad', item: 'https://www.pathshalaeducation.edu.np/study-abroad/' },
+          { '@type': 'ListItem', position: 3, name: 'Europe', item: 'https://www.pathshalaeducation.edu.np/study-abroad/eur/' },
+          { '@type': 'ListItem', position: 4, name: 'Sweden', item: 'https://www.pathshalaeducation.edu.np/study-abroad/eur/sweden/' },
         ],
       },
       {
         '@type': 'Organization',
         name: 'Pathsala Education Consultancy',
-        url: 'https://www.pathsala.edu.np',
+        url: 'https://www.pathshalaeducation.edu.np',
         description: 'QEAC certified study abroad consultancy for Nepali students since 2014. Expert guidance for study in Sweden from Nepal.',
         areaServed: { '@type': 'Country', name: 'Nepal' },
       },
@@ -709,7 +709,7 @@ export default function SwedenStudyPage() {
               <Phone size={20} /> WhatsApp
             </a>
           </div>
-          <p className="text-sm text-blue-300">Compare: <Link href="/study-abroad/eur/netherlands/" className="underline hover:text-white">Netherlands</Link> · <Link href="/study-abroad/eur/germany/" className="underline hover:text-white">Germany</Link> · <Link href="/study-abroad/eur/finland/" className="underline hover:text-white">Finland</Link> · <Link href="/study-abroad/hungary/" className="underline hover:text-white">Hungary</Link> · <Link href="/study-abroad/eur/poland/" className="underline hover:text-white">Poland</Link> · <Link href="/study-abroad/eur/belgium/" className="underline hover:text-white">Belgium</Link> · <Link href="/study-abroad/romania/" className="underline hover:text-white">Romania</Link> · <Link href="/study-abroad/ireland/" className="underline hover:text-white">Ireland</Link> · <Link href="/study-abroad/uk/" className="underline hover:text-white">UK</Link> · <Link href="/study-abroad/aus/" className="underline hover:text-white">Australia</Link> · <Link href="/study-abroad/can/" className="underline hover:text-white">Canada</Link> · <Link href="/scholarships/" className="underline hover:text-white">Scholarships</Link></p>
+          <p className="text-sm text-blue-300">Compare: <Link href="/study-abroad/eur/netherlands/" className="underline hover:text-white">Netherlands</Link> · <Link href="/study-abroad/eur/germany/" className="underline hover:text-white">Germany</Link> · <Link href="/study-abroad/eur/finland/" className="underline hover:text-white">Finland</Link> · <Link href="/study-abroad/hungary/" className="underline hover:text-white">Hungary</Link> · <Link href="/study-abroad/eur/belgium/" className="underline hover:text-white">Belgium</Link> · <Link href="/study-abroad/ireland/" className="underline hover:text-white">Ireland</Link> · <Link href="/study-abroad/uk/" className="underline hover:text-white">UK</Link> · <Link href="/study-abroad/aus/" className="underline hover:text-white">Australia</Link> · <Link href="/study-abroad/can/" className="underline hover:text-white">Canada</Link> · <Link href="/scholarships/" className="underline hover:text-white">Scholarships</Link></p>
         </div>
       </section>
 
@@ -725,11 +725,7 @@ export default function SwedenStudyPage() {
             {' · '}
             <Link href="/study-abroad/hungary/" className="text-blue-600 font-semibold hover:underline">Hungary</Link>
             {' · '}
-            <Link href="/study-abroad/eur/poland/" className="text-blue-600 font-semibold hover:underline">Poland</Link>
-            {' · '}
             <Link href="/study-abroad/eur/belgium/" className="text-blue-600 font-semibold hover:underline">Belgium</Link>
-            {' · '}
-            <Link href="/study-abroad/romania/" className="text-blue-600 font-semibold hover:underline">Romania</Link>
             {' · '}
             <Link href="/study-abroad/ireland/" className="text-blue-600 font-semibold hover:underline">Ireland</Link>
             {' · '}

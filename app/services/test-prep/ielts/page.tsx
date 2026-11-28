@@ -27,12 +27,12 @@ export const metadata: Metadata = {
   keywords:
     'IELTS preparation classes in Nepal, best IELTS institute in Kathmandu, free IELTS mock test Nepal, IELTS course fee in Nepal, IELTS preparation near me, how to get 7.5 band in IELTS Nepal, IELTS speaking practice Nepal, IELTS exam format 2026, computer-based IELTS Nepal, IELTS training center in Baneshwor',
   alternates: {
-    canonical: 'https://www.pathsala.edu.np/services/test-prep/ielts/',
+    canonical: 'https://www.pathshalaeducation.edu.np/services/test-prep/ielts/',
   },
   robots: { index: true, follow: true, 'max-snippet': -1, 'max-image-preview': 'large' },
   openGraph: {
     type: 'article',
-    url: 'https://www.pathsala.edu.np/services/test-prep/ielts/',
+    url: 'https://www.pathshalaeducation.edu.np/services/test-prep/ielts/',
     title: 'IELTS Preparation Nepal | Best IELTS Institute Kathmandu - Pathsala',
     description:
       'Best IELTS institute in Kathmandu. IELTS preparation classes in Nepal. Free IELTS mock test Nepal. IELTS training center in Baneshwor.',
@@ -184,8 +184,8 @@ export default function IELTSPrepPage() {
     '@graph': [
       {
         '@type': 'WebPage',
-        '@id': 'https://www.pathsala.edu.np/services/test-prep/ielts/#webpage',
-        url: 'https://www.pathsala.edu.np/services/test-prep/ielts/',
+        '@id': 'https://www.pathshalaeducation.edu.np/services/test-prep/ielts/#webpage',
+        url: 'https://www.pathshalaeducation.edu.np/services/test-prep/ielts/',
         name: 'IELTS Preparation Nepal | Best IELTS Institute Kathmandu - Pathsala',
         description: 'Best IELTS institute in Kathmandu. IELTS preparation classes in Nepal. Free IELTS mock test Nepal. Score 7.5+. IELTS training center in Baneshwor.',
         datePublished: '2025-01-15',
@@ -193,7 +193,7 @@ export default function IELTSPrepPage() {
         publisher: {
           '@type': 'Organization',
           name: 'Pathsala Education Consultancy',
-          url: 'https://www.pathsala.edu.np',
+          url: 'https://www.pathshalaeducation.edu.np',
         },
       },
       {
@@ -204,7 +204,7 @@ export default function IELTSPrepPage() {
         provider: {
           '@type': 'Organization',
           name: 'Pathsala Education Consultancy',
-          url: 'https://www.pathsala.edu.np',
+          url: 'https://www.pathshalaeducation.edu.np',
           telephone: '+9779802377372',
         },
         areaServed: { '@type': 'City', name: 'Kathmandu', containedInPlace: { '@type': 'Country', name: 'Nepal' } },
@@ -212,11 +212,11 @@ export default function IELTSPrepPage() {
       },
       {
         '@type': 'LocalBusiness',
-        '@id': 'https://www.pathsala.edu.np/#baneshwor-ielts',
+        '@id': 'https://www.pathshalaeducation.edu.np/#baneshwor-ielts',
         name: 'Pathsala Education Consultancy - IELTS Training Center in Baneshwor',
         description:
           'Best IELTS institute in Kathmandu. IELTS preparation classes in Nepal. Free IELTS mock test Nepal. IELTS training center in Baneshwor. IELTS preparation near me.',
-        url: 'https://www.pathsala.edu.np/services/test-prep/ielts/',
+        url: 'https://www.pathshalaeducation.edu.np/services/test-prep/ielts/',
         telephone: '+9779802377372',
         email: 'info@pathsala.edu.np',
         address: {
@@ -256,10 +256,10 @@ export default function IELTSPrepPage() {
       {
         '@type': 'BreadcrumbList',
         itemListElement: [
-          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.pathsala.edu.np/' },
-          { '@type': 'ListItem', position: 2, name: 'Services', item: 'https://www.pathsala.edu.np/services/' },
-          { '@type': 'ListItem', position: 3, name: 'Test Prep', item: 'https://www.pathsala.edu.np/services/test-prep/' },
-          { '@type': 'ListItem', position: 4, name: 'IELTS Preparation', item: 'https://www.pathsala.edu.np/services/test-prep/ielts/' },
+          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.pathshalaeducation.edu.np/' },
+          { '@type': 'ListItem', position: 2, name: 'Services', item: 'https://www.pathshalaeducation.edu.np/services/' },
+          { '@type': 'ListItem', position: 3, name: 'Test Prep', item: 'https://www.pathshalaeducation.edu.np/services/test-prep/' },
+          { '@type': 'ListItem', position: 4, name: 'IELTS Preparation', item: 'https://www.pathshalaeducation.edu.np/services/test-prep/ielts/' },
         ],
       },
     ],

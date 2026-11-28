@@ -19,7 +19,7 @@ export const metadata: Metadata = {
   description: 'Study in Greece from Nepal 2026: tuition €1,500–10,000, living €585–1,190/mo. Greek Embassy New Delhi (VAC Kathmandu ceases Jan 2026). Work 15+ hrs/week. 1-year post-study. Free consultation Kathmandu.',
   keywords: 'study in greece, study in greece and italy, study mba in greece, study mba in greece for nepalese, how to study in greece from nepal, greece student visa process for nepali students, tuition fees in greece for nepali students 2026, living cost in greece for students from nepal, cheapest universities in greece for international students, scholarship in greece for nepali students 2026, study in greece without ielts from nepal, can nepali students work in greece while studying, mba in greece for nepali students requirements',
   alternates: {
-    canonical: 'https://www.pathsala.edu.np/study-abroad/greece/',
+    canonical: 'https://www.pathshalaeducation.edu.np/study-abroad/greece/',
   },
   robots: {
     index: true,
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     type: 'article',
-    url: 'https://www.pathsala.edu.np/study-abroad/greece/',
+    url: 'https://www.pathshalaeducation.edu.np/study-abroad/greece/',
     title: 'Study in Greece from Nepal 2026 | Cost, Visa & MBA',
     description: 'Complete 2026 guide: study in Greece, tuition, living costs, work rules, MBA programmes. Athens, Thessaloniki. Compare with Italy. Free consultation.',
     siteName: 'Pathsala Education Consultancy',
@@ -176,8 +176,8 @@ export default function GreeceStudyPage() {
         description: greeceData.description,
         datePublished: '2026-02-24',
         dateModified: '2026-02-24',
-        author: { '@type': 'Organization', name: greeceData.author.name, url: 'https://www.pathsala.edu.np', description: greeceData.author.role },
-        publisher: { '@type': 'Organization', name: 'Pathsala Education Consultancy', logo: { '@type': 'ImageObject', url: 'https://www.pathsala.edu.np/assets/pathsala_01.jpeg' } },
+        author: { '@type': 'Organization', name: greeceData.author.name, url: 'https://www.pathshalaeducation.edu.np', description: greeceData.author.role },
+        publisher: { '@type': 'Organization', name: 'Pathsala Education Consultancy', logo: { '@type': 'ImageObject', url: 'https://www.pathshalaeducation.edu.np/assets/pathsala_01.jpeg' } },
       },
       {
         '@type': 'FAQPage',
@@ -201,16 +201,16 @@ export default function GreeceStudyPage() {
       {
         '@type': 'BreadcrumbList',
         itemListElement: [
-          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.pathsala.edu.np/' },
-          { '@type': 'ListItem', position: 2, name: 'Study Abroad', item: 'https://www.pathsala.edu.np/study-abroad/' },
-          { '@type': 'ListItem', position: 3, name: 'Europe', item: 'https://www.pathsala.edu.np/study-abroad/eur/' },
-          { '@type': 'ListItem', position: 4, name: 'Greece', item: 'https://www.pathsala.edu.np/study-abroad/greece/' },
+          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.pathshalaeducation.edu.np/' },
+          { '@type': 'ListItem', position: 2, name: 'Study Abroad', item: 'https://www.pathshalaeducation.edu.np/study-abroad/' },
+          { '@type': 'ListItem', position: 3, name: 'Europe', item: 'https://www.pathshalaeducation.edu.np/study-abroad/eur/' },
+          { '@type': 'ListItem', position: 4, name: 'Greece', item: 'https://www.pathshalaeducation.edu.np/study-abroad/greece/' },
         ],
       },
       {
         '@type': 'EducationalOrganization',
         name: 'Pathsala Education Consultancy',
-        url: 'https://www.pathsala.edu.np',
+        url: 'https://www.pathshalaeducation.edu.np',
         description: 'Best education consultancy in Nepal for Greece study abroad',
         knowsAbout: ['Study in Greece from Nepal', 'Greek Embassy New Delhi', 'Type D visa Greece', 'MBA in Greece', 'VAC Kathmandu ceases Jan 2026'],
       },
@@ -699,7 +699,7 @@ export default function GreeceStudyPage() {
               <Phone size={20} /> WhatsApp
             </a>
           </div>
-          <p className="text-sm text-blue-300">Compare: <Link href="/study-abroad/eur/italy/" className="underline hover:text-white">Italy</Link> · <Link href="/study-abroad/eur/spain/" className="underline hover:text-white">Spain</Link> · <Link href="/study-abroad/eur/portugal/" className="underline hover:text-white">Portugal</Link> · <Link href="/study-abroad/eur/cyprus/" className="underline hover:text-white">Cyprus</Link> · <Link href="/study-abroad/romania/" className="underline hover:text-white">Romania</Link> · <Link href="/study-abroad/eur/poland/" className="underline hover:text-white">Poland</Link> · <Link href="/study-abroad/eur/germany/" className="underline hover:text-white">Germany</Link> · <Link href="/scholarships/" className="underline hover:text-white">Scholarships</Link></p>
+          <p className="text-sm text-blue-300">Compare: <Link href="/study-abroad/eur/italy/" className="underline hover:text-white">Italy</Link> · <Link href="/study-abroad/eur/spain/" className="underline hover:text-white">Spain</Link> · <Link href="/study-abroad/eur/portugal/" className="underline hover:text-white">Portugal</Link> · <Link href="/study-abroad/eur/cyprus/" className="underline hover:text-white">Cyprus</Link> · <Link href="/study-abroad/eur/germany/" className="underline hover:text-white">Germany</Link> · <Link href="/scholarships/" className="underline hover:text-white">Scholarships</Link></p>
         </div>
       </section>
 
@@ -714,8 +714,6 @@ export default function GreeceStudyPage() {
             <Link href="/study-abroad/eur/portugal/" className="text-blue-600 font-semibold hover:underline">Portugal</Link>
             {' · '}
             <Link href="/study-abroad/eur/cyprus/" className="text-blue-600 font-semibold hover:underline">Cyprus</Link>
-            {' · '}
-            <Link href="/study-abroad/eur/poland/" className="text-blue-600 font-semibold hover:underline">Poland</Link>
             {' · '}
             <Link href="/study-abroad/eur/germany/" className="text-blue-600 font-semibold hover:underline">Germany</Link>
             {' · '}

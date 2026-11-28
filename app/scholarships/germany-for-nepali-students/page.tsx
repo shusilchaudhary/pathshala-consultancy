@@ -11,7 +11,7 @@ export const metadata: Metadata = {
   description: 'Germany scholarships for Nepali students 2026: DAAD €992/mo, Erasmus+, Deutschlandstipendium. Tuition-free public universities. Block account €11,904. Step-by-step application, eligibility, deadlines. Free consultation Kathmandu.',
   keywords: 'germany scholarships for nepali students, scholarships in germany for nepali students, DAAD scholarship nepal, full scholarship germany, scholarship for nepali students in germany, scholarship in germany for bachelor degree, masters scholarship in germany, mba scholarship in germany, how to get scholarship in germany, deutschlandstipendium, erasmus+ nepal, block account germany 2026',
   alternates: {
-    canonical: 'https://www.pathsala.edu.np/scholarships/germany-for-nepali-students/',
+    canonical: 'https://www.pathshalaeducation.edu.np/scholarships/germany-for-nepali-students/',
   },
   robots: {
     index: true,
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     type: 'article',
-    url: 'https://www.pathsala.edu.np/scholarships/germany-for-nepali-students/',
+    url: 'https://www.pathshalaeducation.edu.np/scholarships/germany-for-nepali-students/',
     title: 'Germany Scholarships for Nepali Students 2026 | DAAD, Erasmus+ & Full Funding',
     description: 'Complete 2026 guide: Germany scholarships for Nepali students—DAAD, Erasmus+, Deutschlandstipendium. Tuition-free universities, block account, visa, deadlines.',
     siteName: 'Pathsala Education Consultancy',
@@ -198,14 +198,14 @@ export default function GermanyScholarshipsPage() {
     '@graph': [
       {
         '@type': 'Article',
-        '@id': 'https://www.pathsala.edu.np/scholarships/germany-for-nepali-students/#article',
+        '@id': 'https://www.pathshalaeducation.edu.np/scholarships/germany-for-nepali-students/#article',
         headline: 'Germany Scholarships for Nepali Students 2026 – Complete Guide',
         description: 'DAAD, Erasmus+, Deutschlandstipendium and tuition-free universities. Block account €11,904. Step-by-step application, eligibility, deadlines for Nepali students.',
         datePublished: '2026-02-17',
         dateModified: '2026-03-06',
-        author: { '@type': 'Organization', name: pageData.author.name, url: 'https://www.pathsala.edu.np', description: pageData.author.role },
-        publisher: { '@type': 'Organization', name: 'Pathsala Education Consultancy', logo: { '@type': 'ImageObject', url: 'https://www.pathsala.edu.np/assets/pathsala_01.jpeg' } },
-        mainEntityOfPage: { '@type': 'WebPage', '@id': 'https://www.pathsala.edu.np/scholarships/germany-for-nepali-students/' },
+        author: { '@type': 'Organization', name: pageData.author.name, url: 'https://www.pathshalaeducation.edu.np', description: pageData.author.role },
+        publisher: { '@type': 'Organization', name: 'Pathsala Education Consultancy', logo: { '@type': 'ImageObject', url: 'https://www.pathshalaeducation.edu.np/assets/pathsala_01.jpeg' } },
+        mainEntityOfPage: { '@type': 'WebPage', '@id': 'https://www.pathshalaeducation.edu.np/scholarships/germany-for-nepali-students/' },
         keywords: 'Germany scholarships for Nepali students, DAAD scholarship Nepal, Erasmus+ Nepal, Deutschlandstipendium, tuition-free Germany',
         speakable: { '@type': 'SpeakableSpecification', cssSelector: ['h1', 'h2', '#faqs', '#cost'] },
       },
@@ -220,15 +220,15 @@ export default function GermanyScholarshipsPage() {
       {
         '@type': 'BreadcrumbList',
         itemListElement: [
-          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.pathsala.edu.np/' },
-          { '@type': 'ListItem', position: 2, name: 'Scholarships', item: 'https://www.pathsala.edu.np/scholarships/' },
-          { '@type': 'ListItem', position: 3, name: 'Germany Scholarships for Nepali Students', item: 'https://www.pathsala.edu.np/scholarships/germany-for-nepali-students/' },
+          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.pathshalaeducation.edu.np/' },
+          { '@type': 'ListItem', position: 2, name: 'Scholarships', item: 'https://www.pathshalaeducation.edu.np/scholarships/' },
+          { '@type': 'ListItem', position: 3, name: 'Germany Scholarships for Nepali Students', item: 'https://www.pathshalaeducation.edu.np/scholarships/germany-for-nepali-students/' },
         ],
       },
       {
         '@type': 'Organization',
         name: 'Pathsala Education Consultancy',
-        url: 'https://www.pathsala.edu.np',
+        url: 'https://www.pathshalaeducation.edu.np',
         description: 'QEAC certified study abroad consultancy for Nepali students since 2014.',
         areaServed: { '@type': 'Country', name: 'Nepal' },
       },
@@ -926,7 +926,7 @@ export default function GermanyScholarshipsPage() {
             </Link>
           </div>
           <p className="text-sm text-blue-300">
-            Compare: <Link href="/scholarships/austria-for-nepali-students/" className="underline hover:text-white">Austria</Link> · <Link href="/scholarships/norway-for-nepali-students/" className="underline hover:text-white">Norway</Link> · <Link href="/scholarships/romania-for-nepali-students/" className="underline hover:text-white">Romania</Link> · <Link href="/scholarships/usa-for-nepali-students/" className="underline hover:text-white">USA</Link> · <Link href="/scholarships/italy-for-nepali-students/" className="underline hover:text-white">Italy</Link>
+            Compare: <Link href="/scholarships/austria-for-nepali-students/" className="underline hover:text-white">Austria</Link> · <Link href="/scholarships/norway-for-nepali-students/" className="underline hover:text-white">Norway</Link> · <Link href="/scholarships/usa-for-nepali-students/" className="underline hover:text-white">USA</Link> · <Link href="/scholarships/italy-for-nepali-students/" className="underline hover:text-white">Italy</Link>
           </p>
         </div>
       </section>

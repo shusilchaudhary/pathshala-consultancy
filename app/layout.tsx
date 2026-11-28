@@ -10,7 +10,7 @@ import RoutePrefetcher from '@/components/RoutePrefetcher';
 const inter = Inter({ subsets: ['latin'], display: 'swap', variable: '--font-sans' });
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://www.pathsala.edu.np'),
+  metadataBase: new URL('https://www.pathshalaeducation.edu.np'),
   title: {
     default: 'Pathshala Education Consultancy Nepal | Pathsala Foundation',
     template: '%s | Pathshala Education Consultancy',
@@ -35,11 +35,11 @@ export const metadata: Metadata = {
     google: process.env.NEXT_PUBLIC_GSC_VERIFICATION || undefined,
   },
   alternates: {
-    canonical: 'https://www.pathsala.edu.np/',
+    canonical: 'https://www.pathshalaeducation.edu.np/',
   },
   openGraph: {
     type: 'website',
-    url: 'https://www.pathsala.edu.np/',
+    url: 'https://www.pathshalaeducation.edu.np/',
     title: 'Pathshala Education Consultancy Nepal | Pathsala Foundation',
     description:
       'Pathshala Education (Pathsala Educational Consultancy & Foundation) in Kathmandu. Expert study abroad guidance for Australia, UK, USA, Canada, Japan & Europe.',
@@ -47,10 +47,10 @@ export const metadata: Metadata = {
     locale: 'en_US',
     images: [
       {
-        url: 'https://www.pathsala.edu.np/assets/pathsala_01.jpeg',
+        url: 'https://www.pathshalaeducation.edu.np/assets/pathsala_01.jpeg',
         width: 1200,
         height: 630,
-        alt: 'Pathshala Education Consultancy — Pathsala.edu.np',
+        alt: 'Pathshala Education Consultancy — PathshalaEducation.edu.np',
       },
     ],
   },
@@ -59,7 +59,7 @@ export const metadata: Metadata = {
     title: 'Pathshala Education Consultancy Nepal | Pathsala Foundation',
     description:
       'Pathshala Education (Pathsala Educational Consultancy & Foundation) in Kathmandu. Expert study abroad guidance for Australia, UK, USA, Canada, Japan & Europe.',
-    images: ['https://www.pathsala.edu.np/assets/pathsala_01.jpeg'],
+    images: ['https://www.pathshalaeducation.edu.np/assets/pathsala_01.jpeg'],
   },
   other: {
     'geo.region': 'NP-BA',

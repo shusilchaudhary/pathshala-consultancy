@@ -10,8 +10,8 @@ const successStoriesSchema = {
     {
       '@type': 'BreadcrumbList',
       itemListElement: [
-        { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.pathsala.edu.np/' },
-        { '@type': 'ListItem', position: 2, name: 'Success Stories', item: 'https://www.pathsala.edu.np/success-stories/' },
+        { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.pathshalaeducation.edu.np/' },
+        { '@type': 'ListItem', position: 2, name: 'Success Stories', item: 'https://www.pathshalaeducation.edu.np/success-stories/' },
       ],
     },
     {

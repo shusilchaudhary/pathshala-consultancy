@@ -11,7 +11,7 @@ export const metadata: Metadata = {
   description: 'Scholarship in Italy for Nepali students 2026: DSU regional scholarships, Italian government PhD, study in Italy scholarships. Cost in NPR, visa steps. Public universities with low tuition. Free consultation.',
   keywords: 'scholarship in italy for nepali students, scholarships for international students in italy, study in italy scholarships, scholarship in italy, government phd scholarship in italy, phd scholarships in italy, scholarship in italy for international students',
   alternates: {
-    canonical: 'https://www.pathsala.edu.np/scholarships/italy-for-nepali-students/',
+    canonical: 'https://www.pathshalaeducation.edu.np/scholarships/italy-for-nepali-students/',
   },
   robots: {
     index: true,
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     type: 'article',
-    url: 'https://www.pathsala.edu.np/scholarships/italy-for-nepali-students/',
+    url: 'https://www.pathshalaeducation.edu.np/scholarships/italy-for-nepali-students/',
     title: 'Scholarship in Italy for Nepali Students 2026 | DSU, PhD & Masters',
     description: 'DSU regional scholarships, Italian government PhD. Cost in NPR, visa, residence permit. Nepal-specific guide.',
     siteName: 'Pathsala Education Consultancy',
@@ -115,8 +115,8 @@ export default function ItalyScholarshipsPage() {
         description: 'DSU, government PhD, study in Italy scholarships. Tuition €700–€1,300. Cost in NPR.',
         datePublished: '2026-02-26',
         dateModified: '2026-02-26',
-        author: { '@type': 'Organization', name: pageData.author.name, url: 'https://www.pathsala.edu.np' },
-        publisher: { '@type': 'Organization', name: 'Pathsala Education Consultancy', logo: { '@type': 'ImageObject', url: 'https://www.pathsala.edu.np/assets/pathsala_01.jpeg' } },
+        author: { '@type': 'Organization', name: pageData.author.name, url: 'https://www.pathshalaeducation.edu.np' },
+        publisher: { '@type': 'Organization', name: 'Pathsala Education Consultancy', logo: { '@type': 'ImageObject', url: 'https://www.pathshalaeducation.edu.np/assets/pathsala_01.jpeg' } },
       },
       {
         '@type': 'FAQPage',
@@ -129,9 +129,9 @@ export default function ItalyScholarshipsPage() {
       {
         '@type': 'BreadcrumbList',
         itemListElement: [
-          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.pathsala.edu.np/' },
-          { '@type': 'ListItem', position: 2, name: 'Scholarships', item: 'https://www.pathsala.edu.np/scholarships/' },
-          { '@type': 'ListItem', position: 3, name: 'Scholarship in Italy for Nepali Students', item: 'https://www.pathsala.edu.np/scholarships/italy-for-nepali-students/' },
+          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.pathshalaeducation.edu.np/' },
+          { '@type': 'ListItem', position: 2, name: 'Scholarships', item: 'https://www.pathshalaeducation.edu.np/scholarships/' },
+          { '@type': 'ListItem', position: 3, name: 'Scholarship in Italy for Nepali Students', item: 'https://www.pathshalaeducation.edu.np/scholarships/italy-for-nepali-students/' },
         ],
       },
     ],

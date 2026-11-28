@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   description: 'Study in Austria from Nepal 2026: tuition ~€727/sem, proof €673–€1,217/mo, Austrian Honorary Consulate Kathmandu (Naxal). 12-month post-study permit, Red-White-Red Card. Free consultation Kathmandu.',
   keywords: 'study in austria, study in austria from nepal, requirements for study in austria, can you work while studying in austria, austria post graduate study, study masters in austria, study in austria for international students, study in austria for nepali students, Austria student visa Nepal, OeAD, Vienna university, Austrian embassy Kathmandu',
   alternates: {
-    canonical: 'https://www.pathsala.edu.np/study-abroad/eur/austria/',
+    canonical: 'https://www.pathshalaeducation.edu.np/study-abroad/eur/austria/',
   },
   robots: {
     index: true,
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     type: 'article',
-    url: 'https://www.pathsala.edu.np/study-abroad/eur/austria/',
+    url: 'https://www.pathshalaeducation.edu.np/study-abroad/eur/austria/',
     title: 'Study in Austria from Nepal 2026 | Cost, Visa & Work',
     description: 'Complete 2026 guide: study in Austria, tuition, living costs, work rules, post-study permit. Compare with Germany, Spain, Italy, Netherlands, Poland.',
     siteName: 'Pathsala Education Consultancy',
@@ -166,7 +166,6 @@ const comparisonData = [
   { country: 'Austria', countrySlug: null, tuition: '€727/sem', living: '€950–€1,100/mo', work: '20 hrs/week', psw: '12 months' },
   { country: 'Germany', countrySlug: '/study-abroad/eur/germany/', tuition: '€0 (most)', living: '€11,904/year', work: '20 hrs/week', psw: '18 months' },
   { country: 'Netherlands', countrySlug: '/study-abroad/eur/netherlands/', tuition: '€6,000–€20,000', living: '€1,000–€1,700/mo', work: '16 hrs or Jun–Aug', psw: '12 months' },
-  { country: 'Poland', countrySlug: '/study-abroad/eur/poland/', tuition: '€2,000–€18,000', living: '€500–€900/mo', work: '20 hrs or breaks', psw: '9 months' },
   { country: 'Spain', countrySlug: '/study-abroad/eur/spain/', tuition: '€2,700–€9,300', living: '€800–€1,200/mo', work: '30 hrs/week', psw: '—' },
   { country: 'Italy', countrySlug: '/study-abroad/eur/italy/', tuition: '€1,000–€5,000', living: '€800–€1,500/mo', work: '20 hrs/week', psw: '—' },
 ];
@@ -191,14 +190,14 @@ export default function AustriaStudyPage() {
         description: austriaData.description,
         datePublished: '2026-02-17',
         dateModified: '2026-02-17',
-        author: { '@type': 'Organization', name: austriaData.author.name, url: 'https://www.pathsala.edu.np', description: austriaData.author.role },
-        publisher: { '@type': 'Organization', name: 'Pathsala Education Consultancy', logo: { '@type': 'ImageObject', url: 'https://www.pathsala.edu.np/assets/pathsala_01.jpeg' } },
+        author: { '@type': 'Organization', name: austriaData.author.name, url: 'https://www.pathshalaeducation.edu.np', description: austriaData.author.role },
+        publisher: { '@type': 'Organization', name: 'Pathsala Education Consultancy', logo: { '@type': 'ImageObject', url: 'https://www.pathshalaeducation.edu.np/assets/pathsala_01.jpeg' } },
       },
       {
         '@type': 'EducationalOrganization',
         name: 'Pathsala Education Consultancy',
         description: 'Best education consultancy in Nepal for Austria study abroad',
-        url: 'https://www.pathsala.edu.np',
+        url: 'https://www.pathshalaeducation.edu.np',
         knowsAbout: ['Study in Austria from Nepal', 'OeAD', 'Austrian Honorary Consulate Kathmandu', 'Study in Austria without IELTS', 'Red-White-Red Card', 'Requirements for study in Austria'],
       },
       {
@@ -223,10 +222,10 @@ export default function AustriaStudyPage() {
       {
         '@type': 'BreadcrumbList',
         itemListElement: [
-          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.pathsala.edu.np/' },
-          { '@type': 'ListItem', position: 2, name: 'Study Abroad', item: 'https://www.pathsala.edu.np/study-abroad/' },
-          { '@type': 'ListItem', position: 3, name: 'Europe', item: 'https://www.pathsala.edu.np/study-abroad/eur/' },
-          { '@type': 'ListItem', position: 4, name: 'Austria', item: 'https://www.pathsala.edu.np/study-abroad/eur/austria/' },
+          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.pathshalaeducation.edu.np/' },
+          { '@type': 'ListItem', position: 2, name: 'Study Abroad', item: 'https://www.pathshalaeducation.edu.np/study-abroad/' },
+          { '@type': 'ListItem', position: 3, name: 'Europe', item: 'https://www.pathshalaeducation.edu.np/study-abroad/eur/' },
+          { '@type': 'ListItem', position: 4, name: 'Austria', item: 'https://www.pathshalaeducation.edu.np/study-abroad/eur/austria/' },
         ],
       },
     ],
@@ -333,7 +332,7 @@ export default function AustriaStudyPage() {
       <section className="py-16 max-w-4xl mx-auto px-4">
         <h2 className="text-3xl font-bold text-[#001F3F] mb-6">Why Study in Austria in 2026?</h2>
         <p className="text-lg text-gray-700 mb-4 font-medium">
-          <strong>Quick answer:</strong> Affordable public tuition (~€727/semester), 350+ English programmes, work 20 hrs/week, 12-month post-study permit. University of Vienna, TU Wien, WU Vienna. Compare with <Link href="/study-abroad/eur/germany/" className="text-blue-600 hover:underline">Germany</Link>, <Link href="/study-abroad/eur/spain/" className="text-blue-600 hover:underline">Spain</Link>, <Link href="/study-abroad/eur/italy/" className="text-blue-600 hover:underline">Italy</Link>, <Link href="/study-abroad/eur/netherlands/" className="text-blue-600 hover:underline">Netherlands</Link>, or <Link href="/study-abroad/eur/poland/" className="text-blue-600 hover:underline">Poland</Link>.
+          <strong>Quick answer:</strong> Affordable public tuition (~€727/semester), 350+ English programmes, work 20 hrs/week, 12-month post-study permit. University of Vienna, TU Wien, WU Vienna. Compare with <Link href="/study-abroad/eur/germany/" className="text-blue-600 hover:underline">Germany</Link>, <Link href="/study-abroad/eur/spain/" className="text-blue-600 hover:underline">Spain</Link>, <Link href="/study-abroad/eur/italy/" className="text-blue-600 hover:underline">Italy</Link>, <Link href="/study-abroad/eur/netherlands/" className="text-blue-600 hover:underline">Netherlands</Link>.
         </p>
         <p className="text-gray-700 mb-4">
           Study in Austria for international students offers strong universities in Vienna, Salzburg, and Linz. Austria post graduate study and study masters in Austria are popular. Explore <Link href="/scholarships/" className="text-blue-600 hover:underline">scholarships</Link>.
@@ -764,7 +763,7 @@ export default function AustriaStudyPage() {
               <Phone size={20} /> WhatsApp
             </a>
           </div>
-          <p className="text-sm text-blue-300">Compare: <Link href="/study-abroad/eur/germany/" className="underline hover:text-white">Germany</Link> · <Link href="/study-abroad/eur/netherlands/" className="underline hover:text-white">Netherlands</Link> · <Link href="/study-abroad/eur/poland/" className="underline hover:text-white">Poland</Link> · <Link href="/study-abroad/eur/spain/" className="underline hover:text-white">Spain</Link> · <Link href="/study-abroad/eur/italy/" className="underline hover:text-white">Italy</Link> · <Link href="/study-abroad/uk/" className="underline hover:text-white">UK</Link> · <Link href="/study-abroad/aus/" className="underline hover:text-white">Australia</Link> · <Link href="/study-abroad/can/" className="underline hover:text-white">Canada</Link> · <Link href="/scholarships/" className="underline hover:text-white">Scholarships</Link></p>
+          <p className="text-sm text-blue-300">Compare: <Link href="/study-abroad/eur/germany/" className="underline hover:text-white">Germany</Link> · <Link href="/study-abroad/eur/netherlands/" className="underline hover:text-white">Netherlands</Link> · <Link href="/study-abroad/eur/spain/" className="underline hover:text-white">Spain</Link> · <Link href="/study-abroad/eur/italy/" className="underline hover:text-white">Italy</Link> · <Link href="/study-abroad/uk/" className="underline hover:text-white">UK</Link> · <Link href="/study-abroad/aus/" className="underline hover:text-white">Australia</Link> · <Link href="/study-abroad/can/" className="underline hover:text-white">Canada</Link> · <Link href="/scholarships/" className="underline hover:text-white">Scholarships</Link></p>
         </div>
       </section>
 
@@ -775,8 +774,6 @@ export default function AustriaStudyPage() {
             <Link href="/study-abroad/eur/germany/" className="text-blue-600 font-semibold hover:underline">Germany</Link>
             {' · '}
             <Link href="/study-abroad/eur/netherlands/" className="text-blue-600 font-semibold hover:underline">Netherlands</Link>
-            {' · '}
-            <Link href="/study-abroad/eur/poland/" className="text-blue-600 font-semibold hover:underline">Poland</Link>
             {' · '}
             <Link href="/study-abroad/eur/spain/" className="text-blue-600 font-semibold hover:underline">Spain</Link>
             {' · '}

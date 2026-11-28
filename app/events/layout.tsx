@@ -5,12 +5,12 @@ export const metadata: Metadata = {
   description: 'Study abroad events in Nepal by Pathshala Education Consultancy (Pathsala Foundation): Australia info sessions, visa workshops & university fairs in Baneshwor, Kathmandu.',
   keywords: 'pathshala education, pathshala consultancy, study abroad events nepal, visa workshop kathmandu, university info session, pathsala events',
   alternates: {
-    canonical: 'https://www.pathsala.edu.np/events/',
+    canonical: 'https://www.pathshalaeducation.edu.np/events/',
   },
   openGraph: {
     title: 'Events & Workshops | Pathshala Education Consultancy',
     description: 'Info sessions, visa workshops, study abroad fairs. Kathmandu, Baneshwor.',
-    url: 'https://www.pathsala.edu.np/events/',
+    url: 'https://www.pathshalaeducation.edu.np/events/',
   },
 };
 

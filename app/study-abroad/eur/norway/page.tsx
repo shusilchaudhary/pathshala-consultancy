@@ -17,7 +17,7 @@ export const metadata: Metadata = {
   description: 'Study in Norway from Nepal 2026: tuition NOK 80k–400k/year (non-EU from 2023), living NOK 12k–18k/mo. Oslo, Bergen, Trondheim. Work 20 hrs/week. 1-year post-study. Free consultation.',
   keywords: 'study in norway, study in norway from nepal, cost to study in norway, study in norway for international students, study in norway from nepal requirements, study in norway masters, study in norway in english bachelor, study in norway requirements, how much does it cost to study in norway, norway student visa process for nepali students, tuition fees in norway for nepali students 2026, living cost in norway for students from nepal, post study work visa in norway for nepali students, cheapest universities in norway for international students, study masters in norway for nepali students',
   alternates: {
-    canonical: 'https://www.pathsala.edu.np/study-abroad/eur/norway/',
+    canonical: 'https://www.pathshalaeducation.edu.np/study-abroad/eur/norway/',
   },
   robots: {
     index: true,
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     type: 'article',
-    url: 'https://www.pathsala.edu.np/study-abroad/eur/norway/',
+    url: 'https://www.pathshalaeducation.edu.np/study-abroad/eur/norway/',
     title: 'Study in Norway from Nepal 2026 | Cost, Visa & Tuition Guide',
     description: 'Complete 2026 guide: study in Norway, tuition policy (non-EU from 2023), living costs, residence permit. Oslo, Bergen, Trondheim. Free consultation for Nepali students.',
     siteName: 'Pathsala Education Consultancy',
@@ -208,8 +208,8 @@ export default function NorwayStudyPage() {
         description: norwayData.description,
         datePublished: '2026-02-17',
         dateModified: '2026-02-17',
-        author: { '@type': 'Organization', name: norwayData.author.name, url: 'https://www.pathsala.edu.np', description: norwayData.author.role },
-        publisher: { '@type': 'Organization', name: 'Pathsala Education Consultancy', logo: { '@type': 'ImageObject', url: 'https://www.pathsala.edu.np/assets/pathsala_01.jpeg' } },
+        author: { '@type': 'Organization', name: norwayData.author.name, url: 'https://www.pathshalaeducation.edu.np', description: norwayData.author.role },
+        publisher: { '@type': 'Organization', name: 'Pathsala Education Consultancy', logo: { '@type': 'ImageObject', url: 'https://www.pathshalaeducation.edu.np/assets/pathsala_01.jpeg' } },
       },
       {
         '@type': 'FAQPage',
@@ -233,23 +233,23 @@ export default function NorwayStudyPage() {
       {
         '@type': 'EducationalOrganization',
         name: 'Pathsala Education Consultancy',
-        url: 'https://www.pathsala.edu.np',
+        url: 'https://www.pathshalaeducation.edu.np',
         description: 'Best education consultancy in Nepal for Norway study abroad',
         knowsAbout: ['Study in Norway from Nepal', 'Norway residence permit', 'VFS Kathmandu Norway', 'udi.no', 'University of Oslo NTNU Bergen'],
       },
       {
         '@type': 'BreadcrumbList',
         itemListElement: [
-          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.pathsala.edu.np/' },
-          { '@type': 'ListItem', position: 2, name: 'Study Abroad', item: 'https://www.pathsala.edu.np/study-abroad/' },
-          { '@type': 'ListItem', position: 3, name: 'Europe', item: 'https://www.pathsala.edu.np/study-abroad/eur/' },
-          { '@type': 'ListItem', position: 4, name: 'Norway', item: 'https://www.pathsala.edu.np/study-abroad/eur/norway/' },
+          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.pathshalaeducation.edu.np/' },
+          { '@type': 'ListItem', position: 2, name: 'Study Abroad', item: 'https://www.pathshalaeducation.edu.np/study-abroad/' },
+          { '@type': 'ListItem', position: 3, name: 'Europe', item: 'https://www.pathshalaeducation.edu.np/study-abroad/eur/' },
+          { '@type': 'ListItem', position: 4, name: 'Norway', item: 'https://www.pathshalaeducation.edu.np/study-abroad/eur/norway/' },
         ],
       },
       {
         '@type': 'Organization',
         name: 'Pathsala Education Consultancy',
-        url: 'https://www.pathsala.edu.np',
+        url: 'https://www.pathshalaeducation.edu.np',
         description: 'QEAC & PIER certified study abroad consultancy for Nepali students since 2014. Expert guidance for study in Norway from Nepal.',
         areaServed: { '@type': 'Country', name: 'Nepal' },
       },
@@ -736,7 +736,7 @@ export default function NorwayStudyPage() {
             </a>
           </div>
           <p className="text-sm text-blue-300">
-            Compare: <Link href="/study-abroad/eur/finland/" className="underline hover:text-white">Finland</Link> · <Link href="/study-abroad/eur/sweden/" className="underline hover:text-white">Sweden</Link> · <Link href="/study-abroad/eur/denmark/" className="underline hover:text-white">Denmark</Link> · <Link href="/study-abroad/eur/netherlands/" className="underline hover:text-white">Netherlands</Link> · <Link href="/study-abroad/eur/germany/" className="underline hover:text-white">Germany</Link> · <Link href="/study-abroad/hungary/" className="underline hover:text-white">Hungary</Link> · <Link href="/study-abroad/eur/poland/" className="underline hover:text-white">Poland</Link> · <Link href="/study-abroad/eur/belgium/" className="underline hover:text-white">Belgium</Link> · <Link href="/study-abroad/romania/" className="underline hover:text-white">Romania</Link> · <Link href="/study-abroad/ireland/" className="underline hover:text-white">Ireland</Link> · <Link href="/study-abroad/uk/" className="underline hover:text-white">UK</Link> · <Link href="/study-abroad/aus/" className="underline hover:text-white">Australia</Link> · <Link href="/study-abroad/can/" className="underline hover:text-white">Canada</Link> · <Link href="/scholarships/" className="underline hover:text-white">Scholarships</Link>
+            Compare: <Link href="/study-abroad/eur/finland/" className="underline hover:text-white">Finland</Link> · <Link href="/study-abroad/eur/sweden/" className="underline hover:text-white">Sweden</Link> · <Link href="/study-abroad/eur/denmark/" className="underline hover:text-white">Denmark</Link> · <Link href="/study-abroad/eur/netherlands/" className="underline hover:text-white">Netherlands</Link> · <Link href="/study-abroad/eur/germany/" className="underline hover:text-white">Germany</Link> · <Link href="/study-abroad/hungary/" className="underline hover:text-white">Hungary</Link> · <Link href="/study-abroad/eur/belgium/" className="underline hover:text-white">Belgium</Link> · <Link href="/study-abroad/ireland/" className="underline hover:text-white">Ireland</Link> · <Link href="/study-abroad/uk/" className="underline hover:text-white">UK</Link> · <Link href="/study-abroad/aus/" className="underline hover:text-white">Australia</Link> · <Link href="/study-abroad/can/" className="underline hover:text-white">Canada</Link> · <Link href="/scholarships/" className="underline hover:text-white">Scholarships</Link>
           </p>
         </div>
       </section>
@@ -755,11 +755,7 @@ export default function NorwayStudyPage() {
             {' · '}
             <Link href="/study-abroad/hungary/" className="text-blue-600 font-semibold hover:underline">Hungary</Link>
             {' · '}
-            <Link href="/study-abroad/eur/poland/" className="text-blue-600 font-semibold hover:underline">Poland</Link>
-            {' · '}
             <Link href="/study-abroad/eur/belgium/" className="text-blue-600 font-semibold hover:underline">Belgium</Link>
-            {' · '}
-            <Link href="/study-abroad/romania/" className="text-blue-600 font-semibold hover:underline">Romania</Link>
             {' · '}
             <Link href="/study-abroad/ireland/" className="text-blue-600 font-semibold hover:underline">Ireland</Link>
             {' · '}

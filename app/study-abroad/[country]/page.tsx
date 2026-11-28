@@ -45,7 +45,7 @@ const australiaData = {
   modifiedDate: '2026-02-17',
   author: {
     name: 'Pathsala Education Consultancy',
-    url: 'https://www.pathsala.edu.np',
+    url: 'https://www.pathshalaeducation.edu.np',
     jobTitle: 'QEAC Certified Education Consultant'
   },
   cities: [
@@ -220,12 +220,12 @@ export async function generateMetadata(): Promise<Metadata> {
     description: australiaData.metaDescription,
     keywords: australiaData.keywords.join(', '),
     alternates: {
-      canonical: 'https://www.pathsala.edu.np/study-abroad/aus/',
+      canonical: 'https://www.pathshalaeducation.edu.np/study-abroad/aus/',
     },
     openGraph: {
       title: 'Study in Australia from Nepal 2026 | Cost, Visa & PR Guide',
       description: australiaData.metaDescription,
-      url: 'https://www.pathsala.edu.np/study-abroad/aus/',
+      url: 'https://www.pathshalaeducation.edu.np/study-abroad/aus/',
       siteName: 'Pathsala Education Consultancy',
       locale: 'en_US',
       type: 'article',
@@ -234,7 +234,7 @@ export async function generateMetadata(): Promise<Metadata> {
       authors: [australiaData.author.url],
       images: [
         {
-          url: 'https://www.pathsala.edu.np/assets/adelaide.jpg',
+          url: 'https://www.pathshalaeducation.edu.np/assets/adelaide.jpg',
           width: 1200,
           height: 630,
           alt: 'Study in Australia from Nepal 2026 - Complete Guide by Pathsala',
@@ -245,7 +245,7 @@ export async function generateMetadata(): Promise<Metadata> {
       card: 'summary_large_image',
       title: 'Study in Australia from Nepal 2026 | Cost, Visa & PR Guide',
       description: australiaData.metaDescription,
-      images: ['https://www.pathsala.edu.np/assets/adelaide.jpg'],
+      images: ['https://www.pathshalaeducation.edu.np/assets/adelaide.jpg'],
       creator: '@pathsalaedu',
     },
     robots: {
@@ -271,7 +271,7 @@ export default function AustraliaPage() {
         '@type': 'Article',
         headline: 'Study in Australia from Nepal 2026 | Complete Cost, Visa & PR Guide',
         description: data.metaDescription,
-        image: 'https://www.pathsala.edu.np/assets/adelaide.jpg',
+        image: 'https://www.pathshalaeducation.edu.np/assets/adelaide.jpg',
         datePublished: data.publishedDate,
         dateModified: data.modifiedDate,
         author: {
@@ -285,12 +285,12 @@ export default function AustraliaPage() {
           name: 'Pathsala Education Consultancy',
           logo: {
             '@type': 'ImageObject',
-            url: 'https://www.pathsala.edu.np/assets/pathsala_01.jpeg',
+            url: 'https://www.pathshalaeducation.edu.np/assets/pathsala_01.jpeg',
           },
         },
         mainEntityOfPage: {
           '@type': 'WebPage',
-          '@id': 'https://www.pathsala.edu.np/study-abroad/aus/',
+          '@id': 'https://www.pathshalaeducation.edu.np/study-abroad/aus/',
         },
         about: {
           '@type': 'Thing',
@@ -311,8 +311,8 @@ export default function AustraliaPage() {
       {
         '@type': 'EducationalOrganization',
         name: 'Pathsala Education Consultancy',
-        url: 'https://www.pathsala.edu.np',
-        logo: 'https://www.pathsala.edu.np/assets/pathsala_01.jpeg',
+        url: 'https://www.pathshalaeducation.edu.np',
+        logo: 'https://www.pathshalaeducation.edu.np/assets/pathsala_01.jpeg',
         description: 'QEAC certified education consultancy helping Nepali students study in Australia. High visa success rate for genuine applicants, 5+ years experience, 1,500+ students placed.',
         knowsAbout: ['Study in Australia from Nepal', 'Subclass 500', '485 visa', 'Genuine Student', 'AL3', 'Australia student visa from nepal'],
         address: [
@@ -377,9 +377,9 @@ export default function AustraliaPage() {
       {
         '@type': 'BreadcrumbList',
         itemListElement: [
-          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.pathsala.edu.np/' },
-          { '@type': 'ListItem', position: 2, name: 'Study Abroad', item: 'https://www.pathsala.edu.np/study-abroad/' },
-          { '@type': 'ListItem', position: 3, name: 'Study in Australia from Nepal', item: 'https://www.pathsala.edu.np/study-abroad/aus/' },
+          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.pathshalaeducation.edu.np/' },
+          { '@type': 'ListItem', position: 2, name: 'Study Abroad', item: 'https://www.pathshalaeducation.edu.np/study-abroad/' },
+          { '@type': 'ListItem', position: 3, name: 'Study in Australia from Nepal', item: 'https://www.pathshalaeducation.edu.np/study-abroad/aus/' },
         ],
       },
       {
@@ -407,7 +407,7 @@ export default function AustraliaPage() {
           position: s.step,
           name: s.title,
           text: s.desc,
-          url: `https://www.pathsala.edu.np/study-abroad/aus/#step-${s.step}`,
+          url: `https://www.pathshalaeducation.edu.np/study-abroad/aus/#step-${s.step}`,
         })),
       },
     ],

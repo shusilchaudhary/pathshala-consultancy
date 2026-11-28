@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   description: 'Study in Germany from Nepal 2026: free tuition, blocked account €11,904, visa via German Embassy Kathmandu. uni-assist, Fintiba. 18-month job-seeker visa. PR pathway. Free consultation Kathmandu.',
   keywords: 'study in germany, study in germany from nepal, total cost to study in germany from nepal, how to get pr in germany after study, study in germany consultancy in nepal, study in germany without ielts, study masters in germany, study mbbs in germany from nepal, advantages of studying in germany, computer science study in germany',
   alternates: {
-    canonical: 'https://www.pathsala.edu.np/study-abroad/eur/germany/',
+    canonical: 'https://www.pathshalaeducation.edu.np/study-abroad/eur/germany/',
   },
   robots: {
     index: true,
@@ -33,7 +33,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     type: 'article',
-    url: 'https://www.pathsala.edu.np/study-abroad/eur/germany/',
+    url: 'https://www.pathshalaeducation.edu.np/study-abroad/eur/germany/',
     title: 'Study in Germany from Nepal 2026 | Free Tuition & Blocked Account',
     description: 'Complete 2026 guide: study in Germany from Nepal, free public universities, blocked account €11,904, job-seeker visa, PR pathway. DAAD, Make it in Germany.',
     siteName: 'Pathsala Education Consultancy',
@@ -172,14 +172,14 @@ export default function GermanyStudyPage() {
         description: germanyData.description,
         datePublished: '2026-02-17',
         dateModified: '2026-02-17',
-        author: { '@type': 'Organization', name: germanyData.author.name, url: 'https://www.pathsala.edu.np', description: germanyData.author.role },
-        publisher: { '@type': 'Organization', name: 'Pathsala Education Consultancy', logo: { '@type': 'ImageObject', url: 'https://www.pathsala.edu.np/assets/pathsala_01.jpeg' } },
+        author: { '@type': 'Organization', name: germanyData.author.name, url: 'https://www.pathshalaeducation.edu.np', description: germanyData.author.role },
+        publisher: { '@type': 'Organization', name: 'Pathsala Education Consultancy', logo: { '@type': 'ImageObject', url: 'https://www.pathshalaeducation.edu.np/assets/pathsala_01.jpeg' } },
       },
       {
         '@type': 'EducationalOrganization',
         name: 'Pathsala Education Consultancy',
         description: 'Best education consultancy in Nepal for Germany study abroad',
-        url: 'https://www.pathsala.edu.np',
+        url: 'https://www.pathshalaeducation.edu.np',
         knowsAbout: ['Study in Germany from Nepal', 'Blocked account', 'uni-assist', 'DAAD', 'Job-seeker visa', 'German Embassy Kathmandu', 'Sperrkonto'],
       },
       {
@@ -204,10 +204,10 @@ export default function GermanyStudyPage() {
       {
         '@type': 'BreadcrumbList',
         itemListElement: [
-          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.pathsala.edu.np/' },
-          { '@type': 'ListItem', position: 2, name: 'Study Abroad', item: 'https://www.pathsala.edu.np/study-abroad/' },
-          { '@type': 'ListItem', position: 3, name: 'Europe', item: 'https://www.pathsala.edu.np/study-abroad/eur/' },
-          { '@type': 'ListItem', position: 4, name: 'Germany', item: 'https://www.pathsala.edu.np/study-abroad/eur/germany/' },
+          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.pathshalaeducation.edu.np/' },
+          { '@type': 'ListItem', position: 2, name: 'Study Abroad', item: 'https://www.pathshalaeducation.edu.np/study-abroad/' },
+          { '@type': 'ListItem', position: 3, name: 'Europe', item: 'https://www.pathshalaeducation.edu.np/study-abroad/eur/' },
+          { '@type': 'ListItem', position: 4, name: 'Germany', item: 'https://www.pathshalaeducation.edu.np/study-abroad/eur/germany/' },
         ],
       },
     ],
@@ -651,8 +651,6 @@ export default function GermanyStudyPage() {
         <div className="max-w-4xl mx-auto px-4 text-center">
           <h2 className="text-2xl font-bold text-[#001F3F] mb-6">Explore Other European Destinations</h2>
           <div className="flex flex-wrap justify-center gap-4">
-            <Link href="/study-abroad/romania/" className="bg-white px-6 py-3 rounded-xl border border-gray-100 shadow-sm hover:shadow-md transition-all font-medium text-gray-700">Study in Romania</Link>
-            <Link href="/study-abroad/eur/poland/" className="bg-white px-6 py-3 rounded-xl border border-gray-100 shadow-sm hover:shadow-md transition-all font-medium text-gray-700">Study in Poland</Link>
             <Link href="/study-abroad/eur/netherlands/" className="bg-white px-6 py-3 rounded-xl border border-gray-100 shadow-sm hover:shadow-md transition-all font-medium text-gray-700">Study in Netherlands</Link>
             <Link href="/study-abroad/eur/belgium/" className="bg-white px-6 py-3 rounded-xl border border-gray-100 shadow-sm hover:shadow-md transition-all font-medium text-gray-700">Study in Belgium</Link>
           </div>

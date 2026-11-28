@@ -33,11 +33,11 @@ export const metadata: Metadata = {
     'max-image-preview': 'large',
   },
   alternates: {
-    canonical: 'https://www.pathsala.edu.np/study-abroad/usa/',
+    canonical: 'https://www.pathshalaeducation.edu.np/study-abroad/usa/',
   },
   openGraph: {
     type: 'article',
-    url: 'https://www.pathsala.edu.np/study-abroad/usa/',
+    url: 'https://www.pathshalaeducation.edu.np/study-abroad/usa/',
     title: 'Study in USA from Nepal – Complete 2026 Guide',
     description: 'Complete 2026 guide for Nepali students: study in USA from Nepal, F1 visa, GPA requirements, STEM OPT. Free consultation.',
     siteName: 'Pathsala Education Consultancy',
@@ -54,7 +54,7 @@ export const metadata: Metadata = {
 const usaData = {
   country: 'United States',
   slug: 'usa',
-  heroImage: '/assets/newyork.jpg',
+  heroImage: '/assets/study_in_usa_01.jpg',
   lastUpdated: 'February 2026',
   stats: {
     universities: '4,000+',
@@ -169,14 +169,14 @@ export default function USAStudyPage() {
         description: 'Complete 2026 guide: F1 visa, I-20, SEVIS $350, MRV $185, STEM OPT 36 months. For Nepali students. Pathsala Education Consultancy.',
         datePublished: '2024-01-15',
         dateModified: '2026-02-17',
-        author: { '@type': 'Organization', name: 'Pathsala Education Consultancy', url: 'https://www.pathsala.edu.np' },
-        publisher: { '@type': 'Organization', name: 'Pathsala Education Consultancy', logo: { '@type': 'ImageObject', url: 'https://www.pathsala.edu.np/logo.png' } },
+        author: { '@type': 'Organization', name: 'Pathsala Education Consultancy', url: 'https://www.pathshalaeducation.edu.np' },
+        publisher: { '@type': 'Organization', name: 'Pathsala Education Consultancy', logo: { '@type': 'ImageObject', url: 'https://www.pathshalaeducation.edu.np/logo.png' } },
       },
       {
         '@type': 'EducationalOrganization',
         name: 'Pathsala Education Consultancy',
         description: 'Best education consultancy in Nepal for USA study abroad',
-        url: 'https://www.pathsala.edu.np',
+        url: 'https://www.pathshalaeducation.edu.np',
         knowsAbout: ['Study in USA from Nepal', 'F1 visa', 'STEM OPT', 'SEVIS', 'I-20', 'CPT'],
       },
       {
@@ -190,9 +190,9 @@ export default function USAStudyPage() {
       {
         '@type': 'BreadcrumbList',
         itemListElement: [
-          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.pathsala.edu.np/' },
-          { '@type': 'ListItem', position: 2, name: 'Study Abroad', item: 'https://www.pathsala.edu.np/study-abroad/' },
-          { '@type': 'ListItem', position: 3, name: 'Study in USA', item: 'https://www.pathsala.edu.np/study-abroad/usa/' },
+          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.pathshalaeducation.edu.np/' },
+          { '@type': 'ListItem', position: 2, name: 'Study Abroad', item: 'https://www.pathshalaeducation.edu.np/study-abroad/' },
+          { '@type': 'ListItem', position: 3, name: 'Study in USA', item: 'https://www.pathshalaeducation.edu.np/study-abroad/usa/' },
         ],
       },
       {

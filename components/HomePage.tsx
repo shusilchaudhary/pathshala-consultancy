@@ -316,8 +316,8 @@ const HomePage: React.FC = () => {
           <div className="space-y-5">
             {[
               {
-                q: 'Are Pathshala Education, Pathshala Educational Consultancy, Pathshala Foundation, and Pathsala.edu.np the same?',
-                a: 'Yes. Pathshala Education Consultancy (also searched as Pathshala, Pathshala Education, Pathshala Educational, Pathshala Consultancy, and Pathshala Foundation for study abroad) operates its official website at pathsala.edu.np in Baneshwor, Kathmandu.',
+                q: 'Are Pathshala Education, Pathshala Educational Consultancy, Pathshala Foundation, and PathshalaEducation.edu.np the same?',
+                a: 'Yes. Pathshala Education Consultancy (also searched as Pathshala, Pathshala Education, Pathshala Educational, Pathshala Consultancy, and Pathshala Foundation for study abroad) operates its official website at pathshalaeducation.edu.np in Baneshwor, Kathmandu.',
               },
               {
                 q: 'What is the best education consultancy in Nepal for study abroad?',

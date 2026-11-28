@@ -38,6 +38,6 @@ export default function robots(): MetadataRoute.Robots {
         ],
       },
     ],
-    sitemap: 'https://www.pathsala.edu.np/sitemap.xml',
+    sitemap: 'https://www.pathshalaeducation.edu.np/sitemap.xml',
   };
 }

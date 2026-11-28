@@ -12,12 +12,12 @@ export const metadata: Metadata = {
   description: 'Contact Pathshala Education Consultancy (Pathsala Educational & Foundation) in Baneshwor, Kathmandu. Call +977-9802377372 for a free study abroad consultation. Sun-Fri 9AM-6PM.',
   keywords: 'contact pathshala, pathshala education, pathshala consultancy, pathshala kathmandu, contact pathsala, education consultancy contact nepal',
   alternates: {
-    canonical: 'https://www.pathsala.edu.np/contact/',
+    canonical: 'https://www.pathshalaeducation.edu.np/contact/',
   },
   openGraph: {
     title: 'Contact Pathshala Education Consultancy | Baneshwor, Kathmandu',
     description: 'Call +977-9802377372 or visit Baneshwor, Kathmandu for a free study abroad consultation.',
-    url: 'https://www.pathsala.edu.np/contact/',
+    url: 'https://www.pathshalaeducation.edu.np/contact/',
   },
 };
 
@@ -27,16 +27,16 @@ const contactSchema = {
     {
       '@type': 'BreadcrumbList',
       itemListElement: [
-        { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.pathsala.edu.np/' },
-        { '@type': 'ListItem', position: 2, name: 'Contact Us', item: 'https://www.pathsala.edu.np/contact/' },
+        { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.pathshalaeducation.edu.np/' },
+        { '@type': 'ListItem', position: 2, name: 'Contact Us', item: 'https://www.pathshalaeducation.edu.np/contact/' },
       ],
     },
     {
       '@type': 'LocalBusiness',
-      '@id': 'https://www.pathsala.edu.np/#contact',
+      '@id': 'https://www.pathshalaeducation.edu.np/#contact',
       name: 'Pathshala Education Consultancy',
       alternateName: ['Pathsala Education Consultancy', 'Pathshala Education', 'Pathshala Consultancy', 'Pathshala Foundation'],
-      url: 'https://www.pathsala.edu.np',
+      url: 'https://www.pathshalaeducation.edu.np',
       telephone: '+977-9802377372',
       email: 'info@pathsala.edu.np',
       address: {

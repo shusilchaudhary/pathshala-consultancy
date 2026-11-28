@@ -11,7 +11,7 @@ export const metadata: Metadata = {
   description: 'Scholarships in USA for Nepali students 2026: Fulbright, merit-based, full scholarship for international students. F1 visa, SAT, cost in NPR. Free consultation.',
   keywords: 'scholarships for international students in usa, scholarships in usa, full scholarship for nepali students in usa, universities in usa for international students with scholarship, full scholarships for international students in usa, how to get full scholarship in usa for international students, mbbs in usa with scholarship, scholarship for master degree in usa, scholarship for masters in usa, undergraduate scholarships for international students in usa',
   alternates: {
-    canonical: 'https://www.pathsala.edu.np/scholarships/usa-for-nepali-students/',
+    canonical: 'https://www.pathshalaeducation.edu.np/scholarships/usa-for-nepali-students/',
   },
   robots: {
     index: true,
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     type: 'article',
-    url: 'https://www.pathsala.edu.np/scholarships/usa-for-nepali-students/',
+    url: 'https://www.pathshalaeducation.edu.np/scholarships/usa-for-nepali-students/',
     title: 'Scholarships in USA for Nepali Students 2026 | Fulbright & Full Funding',
     description: 'Complete guide: scholarships in USA, Fulbright, F1 visa, SAT, cost in NPR. Nepal-specific application steps.',
     siteName: 'Pathsala Education Consultancy',
@@ -110,8 +110,8 @@ export default function USAScholarshipsPage() {
         description: 'Fulbright, merit scholarships, full funding. F1 visa, SAT, cost in NPR. Free consultation.',
         datePublished: '2026-02-17',
         dateModified: '2026-02-17',
-        author: { '@type': 'Organization', name: pageData.author.name, url: 'https://www.pathsala.edu.np' },
-        publisher: { '@type': 'Organization', name: 'Pathsala Education Consultancy', logo: { '@type': 'ImageObject', url: 'https://www.pathsala.edu.np/assets/pathsala_01.jpeg' } },
+        author: { '@type': 'Organization', name: pageData.author.name, url: 'https://www.pathshalaeducation.edu.np' },
+        publisher: { '@type': 'Organization', name: 'Pathsala Education Consultancy', logo: { '@type': 'ImageObject', url: 'https://www.pathshalaeducation.edu.np/assets/pathsala_01.jpeg' } },
       },
       {
         '@type': 'FAQPage',
@@ -124,9 +124,9 @@ export default function USAScholarshipsPage() {
       {
         '@type': 'BreadcrumbList',
         itemListElement: [
-          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.pathsala.edu.np/' },
-          { '@type': 'ListItem', position: 2, name: 'Scholarships', item: 'https://www.pathsala.edu.np/scholarships/' },
-          { '@type': 'ListItem', position: 3, name: 'Scholarships in USA for Nepali Students', item: 'https://www.pathsala.edu.np/scholarships/usa-for-nepali-students/' },
+          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.pathshalaeducation.edu.np/' },
+          { '@type': 'ListItem', position: 2, name: 'Scholarships', item: 'https://www.pathshalaeducation.edu.np/scholarships/' },
+          { '@type': 'ListItem', position: 3, name: 'Scholarships in USA for Nepali Students', item: 'https://www.pathshalaeducation.edu.np/scholarships/usa-for-nepali-students/' },
         ],
       },
     ],
@@ -139,7 +139,7 @@ export default function USAScholarshipsPage() {
       {/* Hero */}
       <section className="relative min-h-[500px] flex items-center justify-center overflow-hidden">
         <div className="absolute inset-0">
-          <Image src="/assets/newyork.jpg" alt="Scholarships in USA for Nepali students - Fulbright, merit, study abroad 2026" fill className="object-cover" priority sizes="100vw" />
+          <Image src="/assets/study_in_usa_01.jpg" alt="Scholarships in USA for Nepali students - Fulbright, merit, study abroad 2026" fill className="object-cover" priority sizes="100vw" />
           <div className="absolute inset-0 bg-gradient-to-r from-[#001F3F]/95 via-[#001F3F]/85 to-[#001F3F]/70" />
         </div>
         <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">

@@ -12,7 +12,7 @@ export default function ContactFormNative({ redirectPath = '/contact/' }: { redi
   const email = process.env.NEXT_PUBLIC_CONTACT_EMAIL || 'info@pathsala.edu.np';
   const nextUrl = typeof window !== 'undefined'
     ? `${window.location.origin}${redirectPath}?submitted=1`
-    : `https://www.pathsala.edu.np${redirectPath}?submitted=1`;
+    : `https://www.pathshalaeducation.edu.np${redirectPath}?submitted=1`;
 
   return (
     <div className="space-y-5">

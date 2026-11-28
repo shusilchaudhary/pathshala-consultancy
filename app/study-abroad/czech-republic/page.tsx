@@ -20,7 +20,7 @@ export const metadata: Metadata = {
   description: 'Study in Czech Republic from Nepal 2026: tuition free in Czech, €0–15,000 in English. Proof ~€500/mo. Czech Embassy New Delhi (not Kathmandu). No work-hour limit. Free consultation Kathmandu.',
   keywords: 'study in Czech Republic from Nepal, Czech Republic student visa for Nepali students, universities in Czech Republic for international students English, cheapest universities in Czech Republic, tuition fees in Czech Republic for international students 2026, living cost in Czech Republic for students, how to apply to Czech universities from Nepal, English taught bachelor master programs Czech Republic, work while studying in Czech Republic rules 2026, application deadlines Czech universities 2026 2027, long term visa vs residence permit Czechia students, recognition of Nepali degree in Czech Republic, cheapest cities to live in Czech Republic as a student',
   alternates: {
-    canonical: 'https://www.pathsala.edu.np/study-abroad/czech-republic/',
+    canonical: 'https://www.pathshalaeducation.edu.np/study-abroad/czech-republic/',
   },
   robots: {
     index: true,
@@ -30,7 +30,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     type: 'article',
-    url: 'https://www.pathsala.edu.np/study-abroad/czech-republic/',
+    url: 'https://www.pathshalaeducation.edu.np/study-abroad/czech-republic/',
     title: 'Study in Czech Republic from Nepal 2026 | Cost, Visa & Work',
     description: 'Complete 2026 guide: study in Czech Republic, tuition, living costs, work rules, post-study pathway. Charles University, CTU, Masaryk. Apply from Nepal.',
     siteName: 'Pathsala Education Consultancy',
@@ -155,7 +155,6 @@ const tuitionTable = [
 
 const comparisonData = [
   { country: 'Czech Republic', countrySlug: null, tuition: '€0–€15,000', living: '€400–€800/mo', work: 'No hour limit', psw: 'Job-search permit' },
-  { country: 'Poland', countrySlug: '/study-abroad/eur/poland/', tuition: '€2,000–€18,000', living: '€500–€900/mo', work: '20 hrs or full-time breaks', psw: '9 months' },
   { country: 'Germany', countrySlug: '/study-abroad/eur/germany/', tuition: '€0 (most)', living: '€11,904/year', work: '20 hrs/week', psw: '18 months' },
   { country: 'Austria', countrySlug: '/study-abroad/eur/austria/', tuition: '€727/sem', living: '€950–€1,100/mo', work: '20 hrs/week', psw: '12 months' },
   { country: 'Netherlands', countrySlug: '/study-abroad/eur/netherlands/', tuition: '€6,000–€20,000', living: '€1,000–€1,700/mo', work: '16 hrs or Jun–Aug', psw: '12 months' },
@@ -183,8 +182,8 @@ export default function CzechRepublicStudyPage() {
         description: czechData.description,
         datePublished: '2026-02-24',
         dateModified: '2026-02-24',
-        author: { '@type': 'Organization', name: czechData.author.name, url: 'https://www.pathsala.edu.np', description: czechData.author.role },
-        publisher: { '@type': 'Organization', name: 'Pathsala Education Consultancy', logo: { '@type': 'ImageObject', url: 'https://www.pathsala.edu.np/assets/pathsala_01.jpeg' } },
+        author: { '@type': 'Organization', name: czechData.author.name, url: 'https://www.pathshalaeducation.edu.np', description: czechData.author.role },
+        publisher: { '@type': 'Organization', name: 'Pathsala Education Consultancy', logo: { '@type': 'ImageObject', url: 'https://www.pathshalaeducation.edu.np/assets/pathsala_01.jpeg' } },
       },
       {
         '@type': 'FAQPage',
@@ -208,17 +207,17 @@ export default function CzechRepublicStudyPage() {
       {
         '@type': 'BreadcrumbList',
         itemListElement: [
-          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.pathsala.edu.np/' },
-          { '@type': 'ListItem', position: 2, name: 'Study Abroad', item: 'https://www.pathsala.edu.np/study-abroad/' },
-          { '@type': 'ListItem', position: 3, name: 'Europe', item: 'https://www.pathsala.edu.np/study-abroad/eur/' },
-          { '@type': 'ListItem', position: 4, name: 'Czech Republic', item: 'https://www.pathsala.edu.np/study-abroad/czech-republic/' },
+          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.pathshalaeducation.edu.np/' },
+          { '@type': 'ListItem', position: 2, name: 'Study Abroad', item: 'https://www.pathshalaeducation.edu.np/study-abroad/' },
+          { '@type': 'ListItem', position: 3, name: 'Europe', item: 'https://www.pathshalaeducation.edu.np/study-abroad/eur/' },
+          { '@type': 'ListItem', position: 4, name: 'Czech Republic', item: 'https://www.pathshalaeducation.edu.np/study-abroad/czech-republic/' },
         ],
       },
       {
         '@type': 'EducationalOrganization',
         name: 'Pathsala Education Consultancy',
         description: 'Best education consultancy in Nepal for Czech Republic study abroad',
-        url: 'https://www.pathsala.edu.np',
+        url: 'https://www.pathshalaeducation.edu.np',
         knowsAbout: ['Study in Czech Republic from Nepal', 'Czech Embassy New Delhi', 'Nostrification Czech Republic', 'Study in Czech language free', 'Work while studying Czech Republic'],
       },
     ],
@@ -324,7 +323,7 @@ export default function CzechRepublicStudyPage() {
       <section className="py-16 max-w-4xl mx-auto px-4">
         <h2 className="text-3xl font-bold text-[#001F3F] mb-6">Why Study in Czech Republic in 2026?</h2>
         <p className="text-lg text-gray-700 mb-4 font-medium">
-          <strong>Quick answer:</strong> Free tuition in Czech; affordable English programmes €0–€15,000, living €400–€800/month. No work-hour limit for students. Charles University, Czech Technical University (CTU), Masaryk University. Compare with <Link href="/study-abroad/eur/poland/" className="text-blue-600 hover:underline">Poland</Link>, <Link href="/study-abroad/eur/germany/" className="text-blue-600 hover:underline">Germany</Link>, <Link href="/study-abroad/eur/austria/" className="text-blue-600 hover:underline">Austria</Link>, or <Link href="/study-abroad/eur/netherlands/" className="text-blue-600 hover:underline">Netherlands</Link>.
+          <strong>Quick answer:</strong> Free tuition in Czech; affordable English programmes €0–€15,000, living €400–€800/month. No work-hour limit for students. Charles University, Czech Technical University (CTU), Masaryk University. Compare with <Link href="/study-abroad/eur/germany/" className="text-blue-600 hover:underline">Germany</Link>, <Link href="/study-abroad/eur/austria/" className="text-blue-600 hover:underline">Austria</Link>, or <Link href="/study-abroad/eur/netherlands/" className="text-blue-600 hover:underline">Netherlands</Link>.
         </p>
         <p className="text-gray-700 mb-4">
           Cost of studying in Czech Republic is lower than Netherlands or UK. Nepali students choose Czech for engineering, medicine, and business. Erasmus+ and university scholarships available. Explore <Link href="/scholarships/" className="text-blue-600 hover:underline">scholarships</Link>.
@@ -336,7 +335,7 @@ export default function CzechRepublicStudyPage() {
         <div className="max-w-7xl mx-auto px-4">
           <h2 className="text-3xl font-bold text-[#001F3F] mb-4">Tuition Fees in Czech Republic for International Students 2026</h2>
           <p className="text-lg text-gray-700 mb-4 font-medium">
-            <strong>Quick answer:</strong> First year €5,000–€25,000 (NPR 7–36 lakhs). Tuition €0–€15,000/year; free if studying in Czech. Living €400–€800/month. Brno and Ostrava are among the cheapest cities to live in Czech Republic as a student. 1 EUR ≈ 143 NPR (Feb 2026). Compare with <Link href="/study-abroad/eur/poland/" className="text-blue-600 hover:underline">Poland</Link>, <Link href="/study-abroad/eur/germany/" className="text-blue-600 hover:underline">Germany</Link>, <Link href="/study-abroad/eur/netherlands/" className="text-blue-600 hover:underline">Netherlands</Link>.
+            <strong>Quick answer:</strong> First year €5,000–€25,000 (NPR 7–36 lakhs). Tuition €0–€15,000/year; free if studying in Czech. Living €400–€800/month. Brno and Ostrava are among the cheapest cities to live in Czech Republic as a student. 1 EUR ≈ 143 NPR (Feb 2026). Compare with <Link href="/study-abroad/eur/germany/" className="text-blue-600 hover:underline">Germany</Link>, <Link href="/study-abroad/eur/netherlands/" className="text-blue-600 hover:underline">Netherlands</Link>.
           </p>
           <p className="text-gray-600 text-sm mb-6 max-w-3xl">
             <strong>Definition:</strong> The cost of studying in Czech Republic for Nepali students includes tuition (€0–€15,000/year; free in Czech), living expenses (€400–€800/month), health insurance, and airfare. It is lower than Netherlands, UK, or Australia. (Source: <a href="https://www.studyin.cz/plan-your-studies/tuition-fees/" target="_blank" rel="noreferrer" className="text-blue-600 hover:underline">studyin.cz</a>)
@@ -722,7 +721,7 @@ export default function CzechRepublicStudyPage() {
               Book Free Consultation
             </Link>
           </div>
-          <p className="text-sm text-blue-300">Compare: <Link href="/study-abroad/eur/poland/" className="underline hover:text-white">Poland</Link> · <Link href="/study-abroad/eur/germany/" className="underline hover:text-white">Germany</Link> · <Link href="/study-abroad/eur/austria/" className="underline hover:text-white">Austria</Link> · <Link href="/study-abroad/eur/netherlands/" className="underline hover:text-white">Netherlands</Link> · <Link href="/study-abroad/eur/spain/" className="underline hover:text-white">Spain</Link> · <Link href="/study-abroad/eur/italy/" className="underline hover:text-white">Italy</Link> · <Link href="/study-abroad/eur/portugal/" className="underline hover:text-white">Portugal</Link> · <Link href="/study-abroad/eur/switzerland/" className="underline hover:text-white">Switzerland</Link> · <Link href="/study-abroad/uk/" className="underline hover:text-white">UK</Link> · <Link href="/study-abroad/aus/" className="underline hover:text-white">Australia</Link> · <Link href="/study-abroad/can/" className="underline hover:text-white">Canada</Link> · <Link href="/scholarships/" className="underline hover:text-white">Scholarships</Link></p>
+          <p className="text-sm text-blue-300">Compare: <Link href="/study-abroad/eur/germany/" className="underline hover:text-white">Germany</Link> · <Link href="/study-abroad/eur/austria/" className="underline hover:text-white">Austria</Link> · <Link href="/study-abroad/eur/netherlands/" className="underline hover:text-white">Netherlands</Link> · <Link href="/study-abroad/eur/spain/" className="underline hover:text-white">Spain</Link> · <Link href="/study-abroad/eur/italy/" className="underline hover:text-white">Italy</Link> · <Link href="/study-abroad/eur/portugal/" className="underline hover:text-white">Portugal</Link> · <Link href="/study-abroad/eur/switzerland/" className="underline hover:text-white">Switzerland</Link> · <Link href="/study-abroad/uk/" className="underline hover:text-white">UK</Link> · <Link href="/study-abroad/aus/" className="underline hover:text-white">Australia</Link> · <Link href="/study-abroad/can/" className="underline hover:text-white">Canada</Link> · <Link href="/scholarships/" className="underline hover:text-white">Scholarships</Link></p>
         </div>
       </section>
 
@@ -730,8 +729,6 @@ export default function CzechRepublicStudyPage() {
       <section className="py-12 bg-white border-t border-gray-100">
         <div className="max-w-7xl mx-auto px-4 text-center">
           <p className="text-gray-600 mb-4">
-            <Link href="/study-abroad/eur/poland/" className="text-blue-600 font-semibold hover:underline">Poland</Link>
-            {' · '}
             <Link href="/study-abroad/eur/germany/" className="text-blue-600 font-semibold hover:underline">Germany</Link>
             {' · '}
             <Link href="/study-abroad/eur/austria/" className="text-blue-600 font-semibold hover:underline">Austria</Link>

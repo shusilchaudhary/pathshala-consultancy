@@ -171,7 +171,7 @@ const Navbar: React.FC = () => {
             <Link href="/">
               <Image
                 src="/assets/pathsala_01.jpeg"
-                alt="Pathshala Education Consultancy — Pathsala.edu.np"
+                alt="Pathshala Education Consultancy — PathshalaEducation.edu.np"
                 width={190}
                 height={180}
                 className="h-[70px] w-auto object-contain transition-all"

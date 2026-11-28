@@ -26,12 +26,12 @@ export const metadata: Metadata = {
   keywords:
     'German language classes in Itahari, German language course in Nepal, German language institute in Itahari, A1 German course in Nepal, German language training near me, German language preparation for Germany, German language course fee in Nepal, learn German for study in Germany, Goethe exam preparation Nepal, German language certification Nepal, German A1 A2 B1 classes in Nepal, German language for Germany student visa',
   alternates: {
-    canonical: 'https://www.pathsala.edu.np/services/test-prep/german/',
+    canonical: 'https://www.pathshalaeducation.edu.np/services/test-prep/german/',
   },
   robots: { index: true, follow: true, 'max-snippet': -1, 'max-image-preview': 'large' },
   openGraph: {
     type: 'article',
-    url: 'https://www.pathsala.edu.np/services/test-prep/german/',
+    url: 'https://www.pathshalaeducation.edu.np/services/test-prep/german/',
     title: 'German Language Classes Itahari | German Course Nepal - Pathsala',
     description: 'German language classes in Itahari. German language course in Nepal. A1–B2. Goethe exam preparation. German for Germany student visa.',
     siteName: 'Pathsala Education Consultancy',
@@ -167,8 +167,8 @@ export default function GermanLanguagePage() {
     '@graph': [
       {
         '@type': 'WebPage',
-        '@id': 'https://www.pathsala.edu.np/services/test-prep/german/#webpage',
-        url: 'https://www.pathsala.edu.np/services/test-prep/german/',
+        '@id': 'https://www.pathshalaeducation.edu.np/services/test-prep/german/#webpage',
+        url: 'https://www.pathshalaeducation.edu.np/services/test-prep/german/',
         name: 'German Language Classes in Itahari | German Course Nepal - Pathsala',
         description: 'German language classes in Itahari. German language course in Nepal. A1–B2. Goethe exam preparation. German for Germany student visa.',
         datePublished: '2025-01-15',
@@ -176,7 +176,7 @@ export default function GermanLanguagePage() {
         publisher: {
           '@type': 'Organization',
           name: 'Pathsala Education Consultancy',
-          url: 'https://www.pathsala.edu.np',
+          url: 'https://www.pathshalaeducation.edu.np',
         },
       },
       {
@@ -186,7 +186,7 @@ export default function GermanLanguagePage() {
         provider: {
           '@type': 'Organization',
           name: 'Pathsala Education Consultancy',
-          url: 'https://www.pathsala.edu.np',
+          url: 'https://www.pathshalaeducation.edu.np',
           telephone: '+977980003731',
         },
         areaServed: { '@type': 'City', name: 'Itahari', containedInPlace: { '@type': 'Country', name: 'Nepal' } },
@@ -194,10 +194,10 @@ export default function GermanLanguagePage() {
       },
       {
         '@type': 'LocalBusiness',
-        '@id': 'https://www.pathsala.edu.np/#itahari-german',
+        '@id': 'https://www.pathshalaeducation.edu.np/#itahari-german',
         name: 'Pathsala Education Consultancy - German Language Institute in Itahari',
         description: 'German language classes in Itahari. German language course in Nepal. A1 A2 B1 German. Goethe exam preparation Nepal.',
-        url: 'https://www.pathsala.edu.np/services/test-prep/german/',
+        url: 'https://www.pathshalaeducation.edu.np/services/test-prep/german/',
         telephone: '+977980003731',
         email: 'info@pathsala.edu.np',
         address: {
@@ -236,10 +236,10 @@ export default function GermanLanguagePage() {
       {
         '@type': 'BreadcrumbList',
         itemListElement: [
-          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.pathsala.edu.np/' },
-          { '@type': 'ListItem', position: 2, name: 'Services', item: 'https://www.pathsala.edu.np/services/' },
-          { '@type': 'ListItem', position: 3, name: 'Test Prep', item: 'https://www.pathsala.edu.np/services/test-prep/' },
-          { '@type': 'ListItem', position: 4, name: 'German Language', item: 'https://www.pathsala.edu.np/services/test-prep/german/' },
+          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.pathshalaeducation.edu.np/' },
+          { '@type': 'ListItem', position: 2, name: 'Services', item: 'https://www.pathshalaeducation.edu.np/services/' },
+          { '@type': 'ListItem', position: 3, name: 'Test Prep', item: 'https://www.pathshalaeducation.edu.np/services/test-prep/' },
+          { '@type': 'ListItem', position: 4, name: 'German Language', item: 'https://www.pathshalaeducation.edu.np/services/test-prep/german/' },
         ],
       },
     ],

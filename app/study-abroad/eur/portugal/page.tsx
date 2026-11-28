@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   description: 'Study in Portugal from Nepal 2026: tuition €3,000–7,000, proof €920/mo, Portuguese Honorary Consulate Kathmandu. Nursing in English, no IELTS options. Free consultation Kathmandu.',
   keywords: 'study in portugal, study in portugal from nepal, study in portugal cost, requirement to study in portugal, study in portugal without ielts, study nursing in portugal in english, study in portugal fdiploma, requirement to study in portugal for nepali, can i get transfer in study from poland to portugal, Portugal student visa Nepal',
   alternates: {
-    canonical: 'https://www.pathsala.edu.np/study-abroad/eur/portugal/',
+    canonical: 'https://www.pathshalaeducation.edu.np/study-abroad/eur/portugal/',
   },
   robots: {
     index: true,
@@ -33,7 +33,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     type: 'article',
-    url: 'https://www.pathsala.edu.np/study-abroad/eur/portugal/',
+    url: 'https://www.pathshalaeducation.edu.np/study-abroad/eur/portugal/',
     title: 'Study in Portugal from Nepal 2026 | Cost, Visa & Nursing',
     description: 'Complete 2026 guide: study in Portugal, tuition, nursing, IELTS waiver, transfer from Poland. Compare with Spain, Italy, Poland.',
     siteName: 'Pathsala Education Consultancy',
@@ -160,7 +160,6 @@ const comparisonData = [
   { country: 'Portugal', countrySlug: null, tuition: '€3,000–€7,000', living: '€600–€1,000/mo', work: '20 hrs/week', psw: '—' },
   { country: 'Spain', countrySlug: '/study-abroad/eur/spain/', tuition: '€2,700–€9,300', living: '€800–€1,200/mo', work: '30 hrs/week', psw: '—' },
   { country: 'Italy', countrySlug: '/study-abroad/eur/italy/', tuition: '€1,000–€5,000', living: '€800–€1,500/mo', work: '20 hrs/week', psw: '—' },
-  { country: 'Poland', countrySlug: '/study-abroad/eur/poland/', tuition: '€2,000–€18,000', living: '€500–€900/mo', work: '20 hrs or breaks', psw: '9 months' },
   { country: 'Netherlands', countrySlug: '/study-abroad/eur/netherlands/', tuition: '€6,000–€20,000', living: '€1,000–€1,700/mo', work: '16 hrs or Jun–Aug', psw: '12 months' },
   { country: 'Austria', countrySlug: '/study-abroad/eur/austria/', tuition: '€727/sem', living: '€950–€1,100/mo', work: '20 hrs/week', psw: '12 months' },
   { country: 'Switzerland', countrySlug: '/study-abroad/eur/switzerland/', tuition: 'CHF 700–2,200/sem', living: 'CHF 1,400–2,200/mo', work: '15 hrs/week', psw: '6 months' },
@@ -186,14 +185,14 @@ export default function PortugalStudyPage() {
         description: portugalData.description,
         datePublished: '2026-02-17',
         dateModified: '2026-02-17',
-        author: { '@type': 'Organization', name: portugalData.author.name, url: 'https://www.pathsala.edu.np', description: portugalData.author.role },
-        publisher: { '@type': 'Organization', name: 'Pathsala Education Consultancy', logo: { '@type': 'ImageObject', url: 'https://www.pathsala.edu.np/assets/pathsala_01.jpeg' } },
+        author: { '@type': 'Organization', name: portugalData.author.name, url: 'https://www.pathshalaeducation.edu.np', description: portugalData.author.role },
+        publisher: { '@type': 'Organization', name: 'Pathsala Education Consultancy', logo: { '@type': 'ImageObject', url: 'https://www.pathshalaeducation.edu.np/assets/pathsala_01.jpeg' } },
       },
       {
         '@type': 'EducationalOrganization',
         name: 'Pathsala Education Consultancy',
         description: 'Best education consultancy in Nepal for Portugal study abroad',
-        url: 'https://www.pathsala.edu.np',
+        url: 'https://www.pathshalaeducation.edu.np',
         knowsAbout: ['Study in Portugal from Nepal', 'DGES', 'Portuguese Honorary Consulate Kathmandu', 'Study nursing in Portugal in English', 'Study in Portugal without IELTS', 'Transfer from Poland to Portugal'],
       },
       {
@@ -218,10 +217,10 @@ export default function PortugalStudyPage() {
       {
         '@type': 'BreadcrumbList',
         itemListElement: [
-          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.pathsala.edu.np/' },
-          { '@type': 'ListItem', position: 2, name: 'Study Abroad', item: 'https://www.pathsala.edu.np/study-abroad/' },
-          { '@type': 'ListItem', position: 3, name: 'Europe', item: 'https://www.pathsala.edu.np/study-abroad/eur/' },
-          { '@type': 'ListItem', position: 4, name: 'Portugal', item: 'https://www.pathsala.edu.np/study-abroad/eur/portugal/' },
+          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.pathshalaeducation.edu.np/' },
+          { '@type': 'ListItem', position: 2, name: 'Study Abroad', item: 'https://www.pathshalaeducation.edu.np/study-abroad/' },
+          { '@type': 'ListItem', position: 3, name: 'Europe', item: 'https://www.pathshalaeducation.edu.np/study-abroad/eur/' },
+          { '@type': 'ListItem', position: 4, name: 'Portugal', item: 'https://www.pathshalaeducation.edu.np/study-abroad/eur/portugal/' },
         ],
       },
     ],
@@ -327,7 +326,7 @@ export default function PortugalStudyPage() {
       <section className="py-16 max-w-4xl mx-auto px-4">
         <h2 className="text-3xl font-bold text-[#001F3F] mb-6">Why Study in Portugal in 2026?</h2>
         <p className="text-lg text-gray-700 mb-4 font-medium">
-          <strong>Quick answer:</strong> Affordable study in Portugal cost vs Northern Europe, warm climate, study nursing in Portugal in English options, study in Portugal without IELTS at some universities. Compare with <Link href="/study-abroad/eur/spain/" className="text-blue-600 hover:underline">Spain</Link>, <Link href="/study-abroad/eur/italy/" className="text-blue-600 hover:underline">Italy</Link>, <Link href="/study-abroad/eur/poland/" className="text-blue-600 hover:underline">Poland</Link>, <Link href="/study-abroad/eur/netherlands/" className="text-blue-600 hover:underline">Netherlands</Link>, <Link href="/study-abroad/eur/austria/" className="text-blue-600 hover:underline">Austria</Link>, <Link href="/study-abroad/eur/switzerland/" className="text-blue-600 hover:underline">Switzerland</Link>. Explore <Link href="/scholarships/" className="text-blue-600 hover:underline">scholarships</Link>.
+          <strong>Quick answer:</strong> Affordable study in Portugal cost vs Northern Europe, warm climate, study nursing in Portugal in English options, study in Portugal without IELTS at some universities. Compare with <Link href="/study-abroad/eur/spain/" className="text-blue-600 hover:underline">Spain</Link>, <Link href="/study-abroad/eur/italy/" className="text-blue-600 hover:underline">Italy</Link>, <Link href="/study-abroad/eur/netherlands/" className="text-blue-600 hover:underline">Netherlands</Link>, <Link href="/study-abroad/eur/austria/" className="text-blue-600 hover:underline">Austria</Link>, <Link href="/study-abroad/eur/switzerland/" className="text-blue-600 hover:underline">Switzerland</Link>. Explore <Link href="/scholarships/" className="text-blue-600 hover:underline">scholarships</Link>.
         </p>
       </section>
 
@@ -336,7 +335,7 @@ export default function PortugalStudyPage() {
         <div className="max-w-7xl mx-auto px-4">
           <h2 className="text-3xl font-bold text-[#001F3F] mb-4">Study in Portugal Cost</h2>
           <p className="text-lg text-gray-700 mb-4 font-medium">
-            <strong>Quick answer:</strong> First year €9,000–€18,000 (NPR 13–26 lakhs). Tuition €3,000–€7,000/year; living €600–€1,000/month. Lisbon and Porto higher; Coimbra, Braga more affordable. 1 EUR ≈ 143 NPR. Compare with <Link href="/study-abroad/eur/spain/" className="text-blue-600 hover:underline">Spain</Link>, <Link href="/study-abroad/eur/italy/" className="text-blue-600 hover:underline">Italy</Link>, <Link href="/study-abroad/eur/poland/" className="text-blue-600 hover:underline">Poland</Link>.
+            <strong>Quick answer:</strong> First year €9,000–€18,000 (NPR 13–26 lakhs). Tuition €3,000–€7,000/year; living €600–€1,000/month. Lisbon and Porto higher; Coimbra, Braga more affordable. 1 EUR ≈ 143 NPR. Compare with <Link href="/study-abroad/eur/spain/" className="text-blue-600 hover:underline">Spain</Link>, <Link href="/study-abroad/eur/italy/" className="text-blue-600 hover:underline">Italy</Link>.
           </p>
           <p className="text-gray-600 text-sm mb-6 max-w-3xl">
             <strong>Definition:</strong> The study in Portugal cost for Nepali students includes tuition (€3,000–€7,000/year at public or €3,500–€10,000+ at private), living (€600–€1,000/month), health insurance, and airfare.
@@ -512,7 +511,7 @@ export default function PortugalStudyPage() {
             <strong>Quick answer:</strong> Yes. No automatic EU credit recognition—each institution decides. Contact target Portuguese university; provide transcripts, syllabi. DGES handles foreign qualification recognition. Bologna compatibility aids transfer.
           </p>
           <p className="text-gray-700 mb-4">
-            Can I get transfer in study from Poland to Portugal? Yes. DGES (Directorate General for Higher Education) ENIC/NARIC Centre processes recognition. Apply to Portuguese university with Polish credits; they will evaluate. Compare <Link href="/study-abroad/eur/poland/" className="text-blue-600 hover:underline">Poland</Link> vs Portugal before deciding.
+            Can I get transfer in study from Poland to Portugal? Yes. DGES (Directorate General for Higher Education) ENIC/NARIC Centre processes recognition. Apply to Portuguese university with Polish credits; they will evaluate. Compare  vs Portugal before deciding.
           </p>
         </div>
       </section>
@@ -763,7 +762,7 @@ export default function PortugalStudyPage() {
               <Phone size={20} /> WhatsApp
             </a>
           </div>
-          <p className="text-sm text-blue-300">Compare: <Link href="/study-abroad/eur/spain/" className="underline hover:text-white">Spain</Link> · <Link href="/study-abroad/eur/italy/" className="underline hover:text-white">Italy</Link> · <Link href="/study-abroad/eur/poland/" className="underline hover:text-white">Poland</Link> · <Link href="/study-abroad/eur/netherlands/" className="underline hover:text-white">Netherlands</Link> · <Link href="/study-abroad/eur/germany/" className="underline hover:text-white">Germany</Link> · <Link href="/study-abroad/eur/austria/" className="underline hover:text-white">Austria</Link> · <Link href="/study-abroad/eur/switzerland/" className="underline hover:text-white">Switzerland</Link> · <Link href="/study-abroad/uk/" className="underline hover:text-white">UK</Link> · <Link href="/study-abroad/aus/" className="underline hover:text-white">Australia</Link> · <Link href="/study-abroad/can/" className="underline hover:text-white">Canada</Link> · <Link href="/scholarships/" className="underline hover:text-white">Scholarships</Link></p>
+          <p className="text-sm text-blue-300">Compare: <Link href="/study-abroad/eur/spain/" className="underline hover:text-white">Spain</Link> · <Link href="/study-abroad/eur/italy/" className="underline hover:text-white">Italy</Link> · <Link href="/study-abroad/eur/netherlands/" className="underline hover:text-white">Netherlands</Link> · <Link href="/study-abroad/eur/germany/" className="underline hover:text-white">Germany</Link> · <Link href="/study-abroad/eur/austria/" className="underline hover:text-white">Austria</Link> · <Link href="/study-abroad/eur/switzerland/" className="underline hover:text-white">Switzerland</Link> · <Link href="/study-abroad/uk/" className="underline hover:text-white">UK</Link> · <Link href="/study-abroad/aus/" className="underline hover:text-white">Australia</Link> · <Link href="/study-abroad/can/" className="underline hover:text-white">Canada</Link> · <Link href="/scholarships/" className="underline hover:text-white">Scholarships</Link></p>
         </div>
       </section>
 
@@ -774,8 +773,6 @@ export default function PortugalStudyPage() {
             <Link href="/study-abroad/eur/spain/" className="text-blue-600 font-semibold hover:underline">Spain</Link>
             {' · '}
             <Link href="/study-abroad/eur/italy/" className="text-blue-600 font-semibold hover:underline">Italy</Link>
-            {' · '}
-            <Link href="/study-abroad/eur/poland/" className="text-blue-600 font-semibold hover:underline">Poland</Link>
             {' · '}
             <Link href="/study-abroad/eur/germany/" className="text-blue-600 font-semibold hover:underline">Germany</Link>
             {' · '}

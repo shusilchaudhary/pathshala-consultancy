@@ -11,12 +11,12 @@ export const metadata: Metadata = {
   description: 'Student visa service in Nepal for USA, UK, Germany, Australia, Canada & Europe. F1 visa, UK student visa consultancy, document support, interview prep. Best student visa consultancy in Nepal. Free consultation.',
   keywords: 'student visa service, student visa service in nepal, student visa consultancy in nepal, student visa assistance, visa processing service for students, f1 visa service in nepal, uk student visa consultancy, germany student visa service, australia student visa assistance',
   alternates: {
-    canonical: 'https://www.pathsala.edu.np/services/student-visa-service-nepal/',
+    canonical: 'https://www.pathshalaeducation.edu.np/services/student-visa-service-nepal/',
   },
   robots: { index: true, follow: true, 'max-snippet': -1, 'max-image-preview': 'large' },
   openGraph: {
     type: 'article',
-    url: 'https://www.pathsala.edu.np/services/student-visa-service-nepal/',
+    url: 'https://www.pathshalaeducation.edu.np/services/student-visa-service-nepal/',
     title: 'Student Visa Service Nepal | Best Visa Consultancy for Nepali Students 2026',
     description: 'F1, UK, Germany, Australia student visa assistance from Kathmandu. Document support, interview prep. Free consultation.',
     siteName: 'Pathsala Education Consultancy',
@@ -45,7 +45,7 @@ const pageData = {
     { name: 'Germany', visa: 'National D', path: '/study-abroad/eur/germany/', highlights: 'Blocked account, APS (if applicable), appointment at embassy' },
     { name: 'Australia', visa: 'Subclass 500', path: '/study-abroad/aus/', highlights: 'GTE, health insurance, ImmiAccount' },
     { name: 'Canada', visa: 'Study Permit', path: '/study-abroad/can/', highlights: 'SDS or regular, biometrics, IRCC portal' },
-    { name: 'Europe', visa: 'Schengen / National', path: '/study-abroad/eur/', highlights: 'Norway, Italy, Austria, Romania—country-specific' },
+    { name: 'Europe', visa: 'Schengen / National', path: '/study-abroad/eur/', highlights: 'Germany, France, Norway, Italy, Austria—country-specific' },
   ],
   commonDocs: [
     'Valid passport (minimum 6 months validity)',
@@ -114,7 +114,7 @@ export default function StudentVisaServiceNepalPage() {
         provider: {
           '@type': 'Organization',
           name: 'Pathsala Education Consultancy',
-          url: 'https://www.pathsala.edu.np',
+          url: 'https://www.pathshalaeducation.edu.np',
           address: { '@type': 'PostalAddress', addressLocality: 'Kathmandu', addressCountry: 'NP' },
           telephone: '+9779802377372',
         },
@@ -132,9 +132,9 @@ export default function StudentVisaServiceNepalPage() {
       {
         '@type': 'BreadcrumbList',
         itemListElement: [
-          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.pathsala.edu.np/' },
-          { '@type': 'ListItem', position: 2, name: 'Services', item: 'https://www.pathsala.edu.np/services/' },
-          { '@type': 'ListItem', position: 3, name: 'Student Visa Service Nepal', item: 'https://www.pathsala.edu.np/services/student-visa-service-nepal/' },
+          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.pathshalaeducation.edu.np/' },
+          { '@type': 'ListItem', position: 2, name: 'Services', item: 'https://www.pathshalaeducation.edu.np/services/' },
+          { '@type': 'ListItem', position: 3, name: 'Student Visa Service Nepal', item: 'https://www.pathshalaeducation.edu.np/services/student-visa-service-nepal/' },
         ],
       },
     ],

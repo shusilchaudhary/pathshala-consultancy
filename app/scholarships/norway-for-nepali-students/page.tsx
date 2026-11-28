@@ -11,7 +11,7 @@ export const metadata: Metadata = {
   description: 'Scholarship in Norway for Nepali students 2026: Norwegian Quota Scheme, BI Presidential, PhD in Norway scholarship. How to get scholarship in Norway. Masters degree in Norway with scholarship. Cost in NPR, residence permit. Free consultation.',
   keywords: 'scholarship in norway for nepali students, how to apply for scholarship in norway, how to get scholarship in norway, masters degree in norway with scholarship, phd in norway scholarship, cosopo scholarship in norway, forestry master degree scholarship in norway, forestry scholarship in norway, full scholarships university in norway, international scholarship to study in norway',
   alternates: {
-    canonical: 'https://www.pathsala.edu.np/scholarships/norway-for-nepali-students/',
+    canonical: 'https://www.pathshalaeducation.edu.np/scholarships/norway-for-nepali-students/',
   },
   robots: {
     index: true,
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     type: 'article',
-    url: 'https://www.pathsala.edu.np/scholarships/norway-for-nepali-students/',
+    url: 'https://www.pathshalaeducation.edu.np/scholarships/norway-for-nepali-students/',
     title: 'Scholarship in Norway for Nepali Students 2026 | Quota, PhD, Masters',
     description: 'How to get scholarship in Norway. Norwegian Quota, BI Presidential, PhD. Cost in NPR, residence permit. Nepal-specific visa guide.',
     siteName: 'Pathsala Education Consultancy',
@@ -114,8 +114,8 @@ export default function NorwayScholarshipsPage() {
         description: 'Norwegian Quota, BI Presidential, PhD. Tuition policy, cost in NPR, residence permit.',
         datePublished: '2026-02-26',
         dateModified: '2026-02-26',
-        author: { '@type': 'Organization', name: pageData.author.name, url: 'https://www.pathsala.edu.np' },
-        publisher: { '@type': 'Organization', name: 'Pathsala Education Consultancy', logo: { '@type': 'ImageObject', url: 'https://www.pathsala.edu.np/assets/pathsala_01.jpeg' } },
+        author: { '@type': 'Organization', name: pageData.author.name, url: 'https://www.pathshalaeducation.edu.np' },
+        publisher: { '@type': 'Organization', name: 'Pathsala Education Consultancy', logo: { '@type': 'ImageObject', url: 'https://www.pathshalaeducation.edu.np/assets/pathsala_01.jpeg' } },
       },
       {
         '@type': 'FAQPage',
@@ -128,9 +128,9 @@ export default function NorwayScholarshipsPage() {
       {
         '@type': 'BreadcrumbList',
         itemListElement: [
-          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.pathsala.edu.np/' },
-          { '@type': 'ListItem', position: 2, name: 'Scholarships', item: 'https://www.pathsala.edu.np/scholarships/' },
-          { '@type': 'ListItem', position: 3, name: 'Scholarship in Norway for Nepali Students', item: 'https://www.pathsala.edu.np/scholarships/norway-for-nepali-students/' },
+          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.pathshalaeducation.edu.np/' },
+          { '@type': 'ListItem', position: 2, name: 'Scholarships', item: 'https://www.pathshalaeducation.edu.np/scholarships/' },
+          { '@type': 'ListItem', position: 3, name: 'Scholarship in Norway for Nepali Students', item: 'https://www.pathshalaeducation.edu.np/scholarships/norway-for-nepali-students/' },
         ],
       },
     ],

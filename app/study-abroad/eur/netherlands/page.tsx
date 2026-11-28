@@ -22,7 +22,7 @@ export const metadata: Metadata = {
   description: 'Study in Netherlands from Nepal 2026: tuition €6,000–20,000, proof €13,800 (IND). Orientation Year 12 months. Holland Scholarship €5,000. University applies to IND. Free consultation Kathmandu.',
   keywords: 'study in netherlands, study in netherlands from nepal, study in netherlands requirements, study in netherlands cost, scholarships to study in netherlands, post study work visa in netherlands, study in netherlands for free, is studying in netherlands free, study in netherlands without ielts, study in netherland from nepal, Orientation Year Netherlands, zoekjaar, Netherlands student visa Nepal, Holland Scholarship',
   alternates: {
-    canonical: 'https://www.pathsala.edu.np/study-abroad/eur/netherlands/',
+    canonical: 'https://www.pathshalaeducation.edu.np/study-abroad/eur/netherlands/',
   },
   robots: {
     index: true,
@@ -32,7 +32,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     type: 'article',
-    url: 'https://www.pathsala.edu.np/study-abroad/eur/netherlands/',
+    url: 'https://www.pathshalaeducation.edu.np/study-abroad/eur/netherlands/',
     title: 'Study in Netherlands from Nepal 2026 | Cost, Visa & Scholarships',
     description: 'Complete 2026 guide: study in Netherlands, tuition, living costs, Orientation Year visa, Holland Scholarship. Compare with Germany, Spain, Italy.',
     siteName: 'Pathsala Education Consultancy',
@@ -182,14 +182,14 @@ export default function NetherlandsStudyPage() {
         description: netherlandsData.description,
         datePublished: '2026-02-17',
         dateModified: '2026-02-17',
-        author: { '@type': 'Organization', name: netherlandsData.author.name, url: 'https://www.pathsala.edu.np', description: netherlandsData.author.role },
-        publisher: { '@type': 'Organization', name: 'Pathsala Education Consultancy', logo: { '@type': 'ImageObject', url: 'https://www.pathsala.edu.np/assets/pathsala_01.jpeg' } },
+        author: { '@type': 'Organization', name: netherlandsData.author.name, url: 'https://www.pathshalaeducation.edu.np', description: netherlandsData.author.role },
+        publisher: { '@type': 'Organization', name: 'Pathsala Education Consultancy', logo: { '@type': 'ImageObject', url: 'https://www.pathshalaeducation.edu.np/assets/pathsala_01.jpeg' } },
       },
       {
         '@type': 'EducationalOrganization',
         name: 'Pathsala Education Consultancy',
         description: 'Best education consultancy in Nepal for Netherlands study abroad',
-        url: 'https://www.pathsala.edu.np',
+        url: 'https://www.pathshalaeducation.edu.np',
         knowsAbout: ['Study in Netherlands from Nepal', 'Orientation Year', 'zoekjaar', 'IND', 'Holland Scholarship', 'Study in Netherlands without IELTS'],
       },
       {
@@ -214,10 +214,10 @@ export default function NetherlandsStudyPage() {
       {
         '@type': 'BreadcrumbList',
         itemListElement: [
-          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.pathsala.edu.np/' },
-          { '@type': 'ListItem', position: 2, name: 'Study Abroad', item: 'https://www.pathsala.edu.np/study-abroad/' },
-          { '@type': 'ListItem', position: 3, name: 'Europe', item: 'https://www.pathsala.edu.np/study-abroad/eur/' },
-          { '@type': 'ListItem', position: 4, name: 'Netherlands', item: 'https://www.pathsala.edu.np/study-abroad/eur/netherlands/' },
+          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.pathshalaeducation.edu.np/' },
+          { '@type': 'ListItem', position: 2, name: 'Study Abroad', item: 'https://www.pathshalaeducation.edu.np/study-abroad/' },
+          { '@type': 'ListItem', position: 3, name: 'Europe', item: 'https://www.pathshalaeducation.edu.np/study-abroad/eur/' },
+          { '@type': 'ListItem', position: 4, name: 'Netherlands', item: 'https://www.pathshalaeducation.edu.np/study-abroad/eur/netherlands/' },
         ],
       },
     ],

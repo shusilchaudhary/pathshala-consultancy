@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   description: 'Study in France from Nepal 2026: total cost, visa process, Eiffel scholarship, study without IELTS. Public tuition €2,895-3,941. Free consultation in Kathmandu.',
   keywords: 'study in france, study in france from nepal, total cost to study in france from nepal, can i study in france without ielts, post study work permit in france, study abroad in france, study french in france, study in france cost, study in france for free, study in france from nepal consultancy',
   alternates: {
-    canonical: 'https://www.pathsala.edu.np/study-abroad/eur/fr/',
+    canonical: 'https://www.pathshalaeducation.edu.np/study-abroad/eur/fr/',
   },
   robots: {
     index: true,
@@ -35,7 +35,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     type: 'article',
-    url: 'https://www.pathsala.edu.np/study-abroad/eur/fr/',
+    url: 'https://www.pathshalaeducation.edu.np/study-abroad/eur/fr/',
     title: 'Study in France from Nepal 2026 | Cost, Visa & Scholarships',
     description: 'Complete 2026 guide for Nepali students: study in France, tuition, living costs, Eiffel Excellence Scholarship, visa process, APS post-study work.',
     siteName: 'Pathsala Education Consultancy',
@@ -184,14 +184,14 @@ export default function FranceStudyPage() {
         description: franceData.description,
         datePublished: '2026-02-17',
         dateModified: '2026-02-17',
-        author: { '@type': 'Organization', name: franceData.author.name, url: 'https://www.pathsala.edu.np', description: franceData.author.role },
-        publisher: { '@type': 'Organization', name: 'Pathsala Education Consultancy', logo: { '@type': 'ImageObject', url: 'https://www.pathsala.edu.np/assets/pathsala_01.jpeg' } },
+        author: { '@type': 'Organization', name: franceData.author.name, url: 'https://www.pathshalaeducation.edu.np', description: franceData.author.role },
+        publisher: { '@type': 'Organization', name: 'Pathsala Education Consultancy', logo: { '@type': 'ImageObject', url: 'https://www.pathshalaeducation.edu.np/assets/pathsala_01.jpeg' } },
       },
       {
         '@type': 'EducationalOrganization',
         name: 'Pathsala Education Consultancy',
         description: 'Best education consultancy in Nepal for France study abroad',
-        url: 'https://www.pathsala.edu.np',
+        url: 'https://www.pathshalaeducation.edu.np',
         knowsAbout: ['Study in France from Nepal', 'Études en France', 'Campus France', 'VLS-TS', 'APS post-study work', 'Eiffel scholarship'],
       },
       {
@@ -205,10 +205,10 @@ export default function FranceStudyPage() {
       {
         '@type': 'BreadcrumbList',
         itemListElement: [
-          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.pathsala.edu.np/' },
-          { '@type': 'ListItem', position: 2, name: 'Study Abroad', item: 'https://www.pathsala.edu.np/study-abroad/' },
-          { '@type': 'ListItem', position: 3, name: 'Europe', item: 'https://www.pathsala.edu.np/study-abroad/eur/' },
-          { '@type': 'ListItem', position: 4, name: 'France', item: 'https://www.pathsala.edu.np/study-abroad/eur/fr/' },
+          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.pathshalaeducation.edu.np/' },
+          { '@type': 'ListItem', position: 2, name: 'Study Abroad', item: 'https://www.pathshalaeducation.edu.np/study-abroad/' },
+          { '@type': 'ListItem', position: 3, name: 'Europe', item: 'https://www.pathshalaeducation.edu.np/study-abroad/eur/' },
+          { '@type': 'ListItem', position: 4, name: 'France', item: 'https://www.pathshalaeducation.edu.np/study-abroad/eur/fr/' },
         ],
       },
       {

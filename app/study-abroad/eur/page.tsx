@@ -8,12 +8,12 @@ export const metadata: Metadata = {
   description: 'Study in Europe from Nepal with Pathshala Education Consultancy (Pathsala Foundation): Germany, France, UK, Netherlands, Italy, Spain. Tuition, living costs & scholarships.',
   keywords: 'pathshala education, pathshala consultancy, study in europe from nepal, study in germany, study in france, europe scholarships nepal',
   alternates: {
-    canonical: 'https://www.pathsala.edu.np/study-abroad/eur/',
+    canonical: 'https://www.pathshalaeducation.edu.np/study-abroad/eur/',
   },
   openGraph: {
     title: 'Study in Europe | Pathshala Education Consultancy',
-    description: '27 European countries: tuition, living costs, scholarships.',
-    url: 'https://www.pathsala.edu.np/study-abroad/eur/',
+    description: 'Top 10 Tier-1 European destinations: UK, France, Germany, Spain, Italy, Netherlands, Austria, Switzerland, Ireland, and Norway.',
+    url: 'https://www.pathshalaeducation.edu.np/study-abroad/eur/',
   },
 };
 
@@ -23,9 +23,9 @@ const eurSchema = {
     {
       '@type': 'BreadcrumbList',
       itemListElement: [
-        { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.pathsala.edu.np/' },
-        { '@type': 'ListItem', position: 2, name: 'Study Abroad', item: 'https://www.pathsala.edu.np/study-abroad/' },
-        { '@type': 'ListItem', position: 3, name: 'Study in Europe', item: 'https://www.pathsala.edu.np/study-abroad/eur/' },
+        { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.pathshalaeducation.edu.np/' },
+        { '@type': 'ListItem', position: 2, name: 'Study Abroad', item: 'https://www.pathshalaeducation.edu.np/study-abroad/' },
+        { '@type': 'ListItem', position: 3, name: 'Study in Europe', item: 'https://www.pathshalaeducation.edu.np/study-abroad/eur/' },
       ],
     },
     {
@@ -36,7 +36,7 @@ const eurSchema = {
           name: 'Which European countries can Nepali students study in?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'UK, Germany, France, Spain, Italy, Netherlands, Austria, Switzerland, Ireland, Belgium, Sweden, Poland, Czech Republic, Portugal, Denmark, Finland, Norway, Hungary, Greece, Romania, Luxembourg, Georgia, Malta, Cyprus, Latvia, Lithuania, Slovakia. Pathsala guides students to all.',
+            text: 'Pathshala Education Consultancy focuses on the top 10 Tier-1 European destinations for Nepali students: UK, France, Germany, Spain, Italy, Netherlands, Austria, Switzerland, Ireland, and Norway.',
           },
         },
         {
@@ -44,7 +44,7 @@ const eurSchema = {
           name: 'Is it cheaper to study in Europe than UK or USA?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'Germany, Norway, Austria offer low or free tuition at public universities. France, Italy, Poland are also affordable. UK and Switzerland cost more. Book a free consultation for country-specific costs.',
+            text: 'Germany, Norway, and Austria offer low or free tuition at public universities. France, Italy, and Spain are also affordable. UK and Switzerland cost more. Book a free consultation for country-specific costs.',
           },
         },
       ],
@@ -52,37 +52,18 @@ const eurSchema = {
   ],
 };
 
-// 24 top European countries by international student numbers (descending) - OECD/UNESCO/QS 2023-24
-// Images from /assets - europe.jpg used as fallback for countries without dedicated images
-// detailHref: link for "View details" - omit for countries that go to consultation
+// Top 10 Tier-1 European destinations for Nepali students
 const europeanCountries = [
   { name: 'United Kingdom', slug: 'uk', students: 732285, image: '/assets/london.jpg', detailHref: '/study-abroad/uk/' as const },
-  { name: 'Germany', slug: 'germany', students: 367578, image: '/assets/germany.webp', detailHref: '/study-abroad/eur/germany/' as const },
   { name: 'France', slug: 'france', students: 412000, image: '/assets/europe.jpg', detailHref: '/study-abroad/eur/fr/' as const },
+  { name: 'Germany', slug: 'germany', students: 367578, image: '/assets/germany.webp', detailHref: '/study-abroad/eur/germany/' as const },
   { name: 'Spain', slug: 'spain', students: 285000, image: '/assets/madrid.webp', detailHref: '/study-abroad/eur/spain/' as const },
   { name: 'Italy', slug: 'italy', students: 268000, image: '/assets/italy.webp', detailHref: '/study-abroad/eur/italy/' as const },
   { name: 'Netherlands', slug: 'netherlands', students: 122000, image: '/assets/amsterdam.webp', detailHref: '/study-abroad/eur/netherlands/' as const },
   { name: 'Austria', slug: 'austria', students: 78000, image: '/assets/europe.jpg', detailHref: '/study-abroad/eur/austria/' as const },
   { name: 'Switzerland', slug: 'switzerland', students: 72000, image: '/assets/swizerland.webp', detailHref: '/study-abroad/eur/switzerland/' as const },
   { name: 'Ireland', slug: 'ireland', students: 45000, image: '/assets/ireland.webp', detailHref: '/study-abroad/ireland/' as const },
-  { name: 'Belgium', slug: 'belgium', students: 44000, image: '/assets/belgium.webp', detailHref: '/study-abroad/eur/belgium/' as const },
-  { name: 'Sweden', slug: 'sweden', students: 41000, image: '/assets/sweden.webp', detailHref: '/study-abroad/eur/sweden/' as const },
-  { name: 'Poland', slug: 'poland', students: 86000, image: '/assets/europe.jpg', detailHref: '/study-abroad/eur/poland/' as const },
-  { name: 'Czech Republic', slug: 'czech-republic', students: 50000, image: '/assets/europe.jpg', detailHref: '/study-abroad/czech-republic/' as const },
-  { name: 'Portugal', slug: 'portugal', students: 52000, image: '/assets/portugal.webp', detailHref: '/study-abroad/eur/portugal/' as const },
-  { name: 'Denmark', slug: 'denmark', students: 38000, image: '/assets/denmark.webp', detailHref: '/study-abroad/eur/denmark/' as const },
-  { name: 'Finland', slug: 'finland', students: 32000, image: '/assets/europe.jpg', detailHref: '/study-abroad/eur/finland/' as const },
   { name: 'Norway', slug: 'norway', students: 28000, image: '/assets/norway.webp', detailHref: '/study-abroad/eur/norway/' as const },
-  { name: 'Hungary', slug: 'hungary', students: 45000, image: '/assets/hungary.webp', detailHref: '/study-abroad/hungary/' as const },
-  { name: 'Greece', slug: 'greece', students: 48000, image: '/assets/greece.jpg', detailHref: '/study-abroad/greece/' as const },
-  { name: 'Romania', slug: 'romania', students: 42000, image: '/assets/romania.jpg', detailHref: '/study-abroad/romania/' as const },
-  { name: 'Luxembourg', slug: 'luxembourg', students: 9500, image: '/assets/luxembourg.webp', detailHref: '/study-abroad/eur/luxembourg/' as const },
-  { name: 'Georgia', slug: 'georgia', students: 25000, image: '/assets/europe.jpg', detailHref: '/study-abroad/georgia/' as const },
-  { name: 'Malta', slug: 'malta', students: 12500, image: '/assets/malta.jpg', detailHref: '/study-abroad/eur/malta/' as const },
-  { name: 'Cyprus', slug: 'cyprus', students: 28000, image: '/assets/cyprus.jpg', detailHref: '/study-abroad/eur/cyprus/' as const },
-  { name: 'Latvia', slug: 'latvia', students: 12000, image: '/assets/latvia.jpg', detailHref: '/study-abroad/eur/latvia/' as const },
-  { name: 'Lithuania', slug: 'lithuania', students: 8000, image: '/assets/lithuania.jpg', detailHref: '/study-abroad/eur/lithuania/' as const },
-  { name: 'Slovakia', slug: 'slovakia', students: 25000, image: '/assets/slovakia_image_01.jpg', detailHref: '/study-abroad/eur/slovakia/' as const },
 ];
 
 // Sort by student count descending

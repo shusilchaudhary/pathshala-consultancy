@@ -29,11 +29,11 @@ export const metadata: Metadata = {
     'max-image-preview': 'large',
   },
   alternates: {
-    canonical: 'https://www.pathsala.edu.np/study-abroad/kr/',
+    canonical: 'https://www.pathshalaeducation.edu.np/study-abroad/kr/',
   },
   openGraph: {
     type: 'article',
-    url: 'https://www.pathsala.edu.np/study-abroad/kr/',
+    url: 'https://www.pathshalaeducation.edu.np/study-abroad/kr/',
     title: 'Study in South Korea from Nepal – 2026 Complete Guide',
     description: 'Complete 2026 guide for Nepali students: study in South Korea, GKS scholarship, D-2 visa. Free consultation in Kathmandu.',
     siteName: 'Pathsala Education Consultancy',
@@ -182,14 +182,14 @@ export default function SouthKoreaStudyPage() {
         description: 'Complete 2026 guide: GKS scholarship, D-2 visa, TOPIK, ₩4.27M national tuition. For Nepali students. Pathsala Education Consultancy.',
         datePublished: '2024-01-15',
         dateModified: '2026-02-17',
-        author: { '@type': 'Organization', name: 'Pathsala Education Consultancy', url: 'https://www.pathsala.edu.np' },
-        publisher: { '@type': 'Organization', name: 'Pathsala Education Consultancy', logo: { '@type': 'ImageObject', url: 'https://www.pathsala.edu.np/logo.png' } },
+        author: { '@type': 'Organization', name: 'Pathsala Education Consultancy', url: 'https://www.pathshalaeducation.edu.np' },
+        publisher: { '@type': 'Organization', name: 'Pathsala Education Consultancy', logo: { '@type': 'ImageObject', url: 'https://www.pathshalaeducation.edu.np/logo.png' } },
       },
       {
         '@type': 'EducationalOrganization',
         name: 'Pathsala Education Consultancy',
         description: 'Best education consultancy in Nepal for South Korea study abroad',
-        url: 'https://www.pathsala.edu.np',
+        url: 'https://www.pathshalaeducation.edu.np',
         knowsAbout: ['Study in South Korea from Nepal', 'GKS scholarship', 'D-2 visa', 'TOPIK', 'Korean Embassy Kathmandu'],
       },
       {
@@ -203,9 +203,9 @@ export default function SouthKoreaStudyPage() {
       {
         '@type': 'BreadcrumbList',
         itemListElement: [
-          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.pathsala.edu.np/' },
-          { '@type': 'ListItem', position: 2, name: 'Study Abroad', item: 'https://www.pathsala.edu.np/study-abroad/' },
-          { '@type': 'ListItem', position: 3, name: 'Study in South Korea', item: 'https://www.pathsala.edu.np/study-abroad/kr/' },
+          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.pathshalaeducation.edu.np/' },
+          { '@type': 'ListItem', position: 2, name: 'Study Abroad', item: 'https://www.pathshalaeducation.edu.np/study-abroad/' },
+          { '@type': 'ListItem', position: 3, name: 'Study in South Korea', item: 'https://www.pathshalaeducation.edu.np/study-abroad/kr/' },
         ],
       },
       {

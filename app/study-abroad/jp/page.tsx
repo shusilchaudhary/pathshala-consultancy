@@ -31,11 +31,11 @@ export const metadata: Metadata = {
     'max-image-preview': 'large',
   },
   alternates: {
-    canonical: 'https://www.pathsala.edu.np/study-abroad/jp/',
+    canonical: 'https://www.pathshalaeducation.edu.np/study-abroad/jp/',
   },
   openGraph: {
     type: 'article',
-    url: 'https://www.pathsala.edu.np/study-abroad/jp/',
+    url: 'https://www.pathshalaeducation.edu.np/study-abroad/jp/',
     title: 'Study in Japan from Nepal – 2026 Complete Guide',
     description: 'Complete 2026 guide for Nepali students: study in Japan, MEXT, JLPT, SGU programs. Free consultation in Kathmandu.',
     siteName: 'Pathsala Education Consultancy',
@@ -186,14 +186,14 @@ export default function JapanStudyPage() {
         description: 'Complete 2026 guide: MEXT, JLPT, COE, ¥818K national tuition, SGU English programs. For Nepali students. Pathsala Education Consultancy.',
         datePublished: '2024-01-15',
         dateModified: '2026-02-17',
-        author: { '@type': 'Organization', name: 'Pathsala Education Consultancy', url: 'https://www.pathsala.edu.np' },
-        publisher: { '@type': 'Organization', name: 'Pathsala Education Consultancy', logo: { '@type': 'ImageObject', url: 'https://www.pathsala.edu.np/logo.png' } },
+        author: { '@type': 'Organization', name: 'Pathsala Education Consultancy', url: 'https://www.pathshalaeducation.edu.np' },
+        publisher: { '@type': 'Organization', name: 'Pathsala Education Consultancy', logo: { '@type': 'ImageObject', url: 'https://www.pathshalaeducation.edu.np/logo.png' } },
       },
       {
         '@type': 'EducationalOrganization',
         name: 'Pathsala Education Consultancy',
         description: 'Best education consultancy in Nepal for Japan study abroad',
-        url: 'https://www.pathsala.edu.np',
+        url: 'https://www.pathshalaeducation.edu.np',
         knowsAbout: ['Study in Japan from Nepal', 'MEXT scholarship', 'JLPT', 'COE', 'SGU', 'Certificate of Eligibility'],
       },
       {
@@ -207,9 +207,9 @@ export default function JapanStudyPage() {
       {
         '@type': 'BreadcrumbList',
         itemListElement: [
-          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.pathsala.edu.np/' },
-          { '@type': 'ListItem', position: 2, name: 'Study Abroad', item: 'https://www.pathsala.edu.np/study-abroad/' },
-          { '@type': 'ListItem', position: 3, name: 'Study in Japan', item: 'https://www.pathsala.edu.np/study-abroad/jp/' },
+          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.pathshalaeducation.edu.np/' },
+          { '@type': 'ListItem', position: 2, name: 'Study Abroad', item: 'https://www.pathshalaeducation.edu.np/study-abroad/' },
+          { '@type': 'ListItem', position: 3, name: 'Study in Japan', item: 'https://www.pathshalaeducation.edu.np/study-abroad/jp/' },
         ],
       },
       {

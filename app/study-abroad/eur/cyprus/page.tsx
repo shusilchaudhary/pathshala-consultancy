@@ -19,7 +19,7 @@ export const metadata: Metadata = {
   description: 'Study in Cyprus from Nepal 2026: tuition €3k–15k/year, living €700–1,100/mo. Nicosia, Limassol. Work 20 hrs/week. 12-mo post-study. Realistic PR. Free consultation.',
   keywords: 'study in cyprus, study in cyprus from nepal, study in cyprus cost, how much does it cost to study in cyprus, study in cyprus for nepali students, study in cyprus for international students, study masters in cyprus, study in cyprus without ielts, pr in cyprus after study, cyprus student visa process for nepali students, total cost to study in cyprus from nepal 2026, living cost in cyprus for students from nepal, nursing study in cyprus for nepali students, cheapest universities in cyprus for international students, cyprus study visa success rate from nepal',
   alternates: {
-    canonical: 'https://www.pathsala.edu.np/study-abroad/eur/cyprus/',
+    canonical: 'https://www.pathshalaeducation.edu.np/study-abroad/eur/cyprus/',
   },
   robots: {
     index: true,
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     type: 'article',
-    url: 'https://www.pathsala.edu.np/study-abroad/eur/cyprus/',
+    url: 'https://www.pathshalaeducation.edu.np/study-abroad/eur/cyprus/',
     title: 'Study in Cyprus from Nepal 2026 | Cost, Visa & PR Guide',
     description: 'Complete 2026 guide: study in Cyprus, tuition, living costs, residence permit, PR. Nicosia, Limassol. Free consultation for Nepali students.',
     siteName: 'Pathsala Education Consultancy',
@@ -49,7 +49,7 @@ export const metadata: Metadata = {
 const cyprusData = {
   country: 'Cyprus',
   slug: 'cyprus',
-  heroImage: '/assets/cyprus.jpg',
+  heroImage: '/assets/europe.jpg',
   lastUpdated: 'February 2026',
   description: 'Cyprus hosts 28,000+ international students. 3 public and 9 private universities, 40+ institutions. Tuition €3,000–€15,000/year; living €700–€1,100/month. Work 20 hrs/week (after 6 months). 12-month post-study to seek employment (master\'s+). PR via employment or investment. Nicosia, Limassol.',
   stats: {
@@ -204,8 +204,8 @@ export default function CyprusStudyPage() {
         description: cyprusData.description,
         datePublished: '2026-02-17',
         dateModified: '2026-02-17',
-        author: { '@type': 'Organization', name: cyprusData.author.name, url: 'https://www.pathsala.edu.np', description: cyprusData.author.role },
-        publisher: { '@type': 'Organization', name: 'Pathsala Education Consultancy', logo: { '@type': 'ImageObject', url: 'https://www.pathsala.edu.np/assets/pathsala_01.jpeg' } },
+        author: { '@type': 'Organization', name: cyprusData.author.name, url: 'https://www.pathshalaeducation.edu.np', description: cyprusData.author.role },
+        publisher: { '@type': 'Organization', name: 'Pathsala Education Consultancy', logo: { '@type': 'ImageObject', url: 'https://www.pathshalaeducation.edu.np/assets/pathsala_01.jpeg' } },
       },
       {
         '@type': 'FAQPage',
@@ -229,23 +229,23 @@ export default function CyprusStudyPage() {
       {
         '@type': 'EducationalOrganization',
         name: 'Pathsala Education Consultancy',
-        url: 'https://www.pathsala.edu.np',
+        url: 'https://www.pathshalaeducation.edu.np',
         description: 'Best education consultancy in Nepal for Cyprus study abroad',
         knowsAbout: ['Study in Cyprus from Nepal', 'Cyprus residence permit', 'mip.gov.cy', 'University of Nicosia CUT EUC', 'studyincyprus.org.cy'],
       },
       {
         '@type': 'BreadcrumbList',
         itemListElement: [
-          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.pathsala.edu.np/' },
-          { '@type': 'ListItem', position: 2, name: 'Study Abroad', item: 'https://www.pathsala.edu.np/study-abroad/' },
-          { '@type': 'ListItem', position: 3, name: 'Europe', item: 'https://www.pathsala.edu.np/study-abroad/eur/' },
-          { '@type': 'ListItem', position: 4, name: 'Cyprus', item: 'https://www.pathsala.edu.np/study-abroad/eur/cyprus/' },
+          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.pathshalaeducation.edu.np/' },
+          { '@type': 'ListItem', position: 2, name: 'Study Abroad', item: 'https://www.pathshalaeducation.edu.np/study-abroad/' },
+          { '@type': 'ListItem', position: 3, name: 'Europe', item: 'https://www.pathshalaeducation.edu.np/study-abroad/eur/' },
+          { '@type': 'ListItem', position: 4, name: 'Cyprus', item: 'https://www.pathshalaeducation.edu.np/study-abroad/eur/cyprus/' },
         ],
       },
       {
         '@type': 'Organization',
         name: 'Pathsala Education Consultancy',
-        url: 'https://www.pathsala.edu.np',
+        url: 'https://www.pathshalaeducation.edu.np',
         description: 'QEAC certified study abroad consultancy for Nepali students since 2014. Expert guidance for study in Cyprus from Nepal.',
         areaServed: { '@type': 'Country', name: 'Nepal' },
       },
@@ -396,7 +396,7 @@ export default function CyprusStudyPage() {
       <section className="py-16 max-w-4xl mx-auto px-4">
         <h2 className="text-3xl font-bold text-[#001F3F] mb-6">Why Study in Cyprus for Nepali Students?</h2>
         <p className="text-lg text-gray-700 mb-4 font-medium">
-          <strong>Quick answer:</strong> Study in Cyprus offers 350+ English programmes, EU-recognized degrees, affordable living vs Western Europe, work 20 hrs/week, and 12-month post-study. Nicosia, Limassol. Compare with <Link href="/study-abroad/romania/" className="text-blue-600 hover:underline">Romania</Link>, <Link href="/study-abroad/greece/" className="text-blue-600 hover:underline">Greece</Link>.
+          <strong>Quick answer:</strong> Study in Cyprus offers 350+ English programmes, EU-recognized degrees, affordable living vs Western Europe, work 20 hrs/week, and 12-month post-study. Nicosia, Limassol. Compare with <Link href="/study-abroad/greece/" className="text-blue-600 hover:underline">Greece</Link>.
         </p>
         <p className="text-gray-700 mb-4">
           Study in Cyprus for international students attracts those seeking EU degrees at lower cost. Nepali students from Kathmandu, Lalitpur, Pokhara, and across Nepal choose Cyprus for business, nursing, engineering, and hospitality. Study in cyprus for nepali students—EU member, Schengen-adjacent, year-round sunshine.
@@ -694,7 +694,7 @@ export default function CyprusStudyPage() {
         <div className="max-w-7xl mx-auto px-4">
           <h2 className="text-3xl font-bold text-[#001F3F] mb-8 text-center">Study in Cyprus vs Romania – 2026</h2>
           <p className="text-center text-gray-600 mb-6 max-w-2xl mx-auto">
-            Both EU destinations for Nepali students. Cyprus: higher living, 12-month post-study. Romania: lower cost, MBBS, pilot. Compare with <Link href="/study-abroad/romania/" className="text-blue-600 hover:underline">Romania</Link>.
+            Both EU destinations for Nepali students. Cyprus: higher living, 12-month post-study. Romania: lower cost, MBBS, pilot. Explore our study abroad guides.
           </p>
           <div className="overflow-x-auto">
             <table className="w-full bg-white rounded-xl shadow-sm">
@@ -752,7 +752,7 @@ export default function CyprusStudyPage() {
             </a>
           </div>
           <p className="text-sm text-blue-300">
-            Compare: <Link href="/study-abroad/romania/" className="underline hover:text-white">Romania</Link> · <Link href="/study-abroad/greece/" className="underline hover:text-white">Greece</Link> · <Link href="/study-abroad/eur/denmark/" className="underline hover:text-white">Denmark</Link> · <Link href="/study-abroad/eur/finland/" className="underline hover:text-white">Finland</Link> · <Link href="/study-abroad/hungary/" className="underline hover:text-white">Hungary</Link> · <Link href="/study-abroad/eur/poland/" className="underline hover:text-white">Poland</Link> · <Link href="/study-abroad/eur/belgium/" className="underline hover:text-white">Belgium</Link> · <Link href="/study-abroad/ireland/" className="underline hover:text-white">Ireland</Link> · <Link href="/study-abroad/uk/" className="underline hover:text-white">UK</Link> · <Link href="/study-abroad/aus/" className="underline hover:text-white">Australia</Link> · <Link href="/study-abroad/can/" className="underline hover:text-white">Canada</Link> · <Link href="/scholarships/" className="underline hover:text-white">Scholarships</Link>
+            Compare: <Link href="/study-abroad/greece/" className="underline hover:text-white">Greece</Link> · <Link href="/study-abroad/eur/denmark/" className="underline hover:text-white">Denmark</Link> · <Link href="/study-abroad/eur/finland/" className="underline hover:text-white">Finland</Link> · <Link href="/study-abroad/hungary/" className="underline hover:text-white">Hungary</Link> · <Link href="/study-abroad/eur/belgium/" className="underline hover:text-white">Belgium</Link> · <Link href="/study-abroad/ireland/" className="underline hover:text-white">Ireland</Link> · <Link href="/study-abroad/uk/" className="underline hover:text-white">UK</Link> · <Link href="/study-abroad/aus/" className="underline hover:text-white">Australia</Link> · <Link href="/study-abroad/can/" className="underline hover:text-white">Canada</Link> · <Link href="/scholarships/" className="underline hover:text-white">Scholarships</Link>
           </p>
         </div>
       </section>
@@ -773,11 +773,7 @@ export default function CyprusStudyPage() {
             {' · '}
             <Link href="/study-abroad/hungary/" className="text-blue-600 font-semibold hover:underline">Hungary</Link>
             {' · '}
-            <Link href="/study-abroad/eur/poland/" className="text-blue-600 font-semibold hover:underline">Poland</Link>
-            {' · '}
             <Link href="/study-abroad/eur/belgium/" className="text-blue-600 font-semibold hover:underline">Belgium</Link>
-            {' · '}
-            <Link href="/study-abroad/romania/" className="text-blue-600 font-semibold hover:underline">Romania</Link>
             {' · '}
             <Link href="/study-abroad/ireland/" className="text-blue-600 font-semibold hover:underline">Ireland</Link>
             {' · '}
